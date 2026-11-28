@@ -1,0 +1,28 @@
+{
+  "event_id": "07-a5c6f47144b3f8f3",
+  "category": "SALUD",
+  "risk": "high",
+  "canonical_title": "Medidas recomendadas con base en el nivel de plomo en la sangre - Centers for Disease Control and Prevention | CDC (.gov)",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "cdc.gov"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Medidas recomendadas con base en el nivel de plomo en la sangre - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSk5IdkhkRWtlMGZXT2FITzZVdUUzOWc4dzUtZnJ5bGZGQ0dlUFFSU3doQjQ1ZEMtcVFRT1YxMmVBQUZwZktoLTh1eHotVGpnODNVd1hDOFVZZEJxcEEwTUZ3ZXlZMndlRFp0bFNqd1Yxd1I4dnhVcE9NcjltS1RTLXFlemt0Zk5hN0Y0NnRLSnNUbGtDbFdtNVJ6M2k5R3VMMnZoVVV2QUg2RDJrMFY2NG1sVFV2WWtB?oc=5",
+      "domain": "cdc.gov",
+      "publisher": "Centers for Disease Control and Prevention | CDC (.gov)",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 28 Nov 2026 02:35:14 GMT",
+      "primary_hint": false,
+      "excerpt": "Medidas recomendadas con base en el nivel de plomo en la sangre Centers for Disease Control and Prevention | CDC (.gov)"
+    }
+  ]
+}

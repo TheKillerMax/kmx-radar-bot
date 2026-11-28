@@ -1,0 +1,40 @@
+{
+  "event_id": "05-9e3944ed94ab7820",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "5.0-Magnitude Earthquake Shakes California Coast Near Los Angeles; Emergency Protocols Activated - Revista Merca2.0",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "democrata.es",
+    "merca20.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "5.0-Magnitude Earthquake Shakes California Coast Near Los Angeles; Emergency Protocols Activated - Revista Merca2.0",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaHh1N0l4ZmFuYVVUNlc4djhfcUNlanduRDg0SHVYS3k0WERXZm5RV19fWHItYnk0M2tidWNjYW41T2tubW1zY3JhaXBzWGpTdUdIMnZGcnFZd25uY2JJNGxsSDFwZlJUWXU1aHlmZHN3ZktIbGtNWlFaZ2sxajVfOVpkYW9MYkRXU0JQTHJ3eDJOaEhSZDd4Nm5lWi1EVEZjSnJuSDdrWUNabVFJN2kwTVg3TzBMV3ZoVVNBLQ?oc=5",
+      "domain": "merca20.com",
+      "publisher": "Revista Merca2.0",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 28 Nov 2026 19:03:24 GMT",
+      "primary_hint": false,
+      "excerpt": "5.0-Magnitude Earthquake Shakes California Coast Near Los Angeles; Emergency Protocols Activated Revista Merca2.0"
+    },
+    {
+      "title": "A magnitude 5 earthquake shakes the Los Angeles area - Demócrata",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbmg3WGt5SDRMaDkxVTVVdGVldnpKRXBCMlpGcTJPRkJVSkxOSnlaeFVjTWZVU1dKLWptRk8zdmlRbG5FanRtM1A2OS1DODRpWDV2VVBxWGs4eGFLSVVycG1qUm4xRHBhSU0xZzNTZ0Izb2hDajNkd09fbTd2RXV2OS1LTEtZOG1QOWRjWUdJNFZqRzU4NzJNQ0YxcElMQ1BT0gGgAUFVX3lxTFBuaDdYa3lINExoOTFVNVV0ZWV2ekpFcEIyWkZxMk9GQlVKTE5KeVp4VWNNZlVTV0otam1GTzN2aVFsbkVqdG0zUDY5LUM4NGlYNXZVUHFYazh4YUtJVXJwbWpSbjFEcGFJTTFnM1NnQjNvaENqM2R3T19tN3ZFdXY5LUtMS1k4bVA5ZGNZR0k0VmpHNTg3Mk1DRjFwSUxDUFM?oc=5",
+      "domain": "democrata.es",
+      "publisher": "Demócrata",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 28 Nov 2026 18:28:38 GMT",
+      "primary_hint": false,
+      "excerpt": "A magnitude 5 earthquake shakes the Los Angeles area Demócrata"
+    }
+  ]
+}

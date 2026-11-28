@@ -1,0 +1,28 @@
+{
+  "event_id": "06-3022a8eeb21709de",
+  "category": "MUNDO",
+  "risk": "high",
+  "canonical_title": "A realistic proposal for the EU's next long-term budget - Council, European Union",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "consilium.europa.eu"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "A realistic proposal for the EU's next long-term budget - Council, European Union",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ2w0RGxSa1lDTGxRY1RJa2tpTTJsVkpnWHZReG5WbjRKZUVWRUpBdTZxRGNYcVZFbUxSUlp0Ml9NUmMxX2NSWFRFUGphNXBuVzB1eGtWWkxEdjZJd2RXeDdiZVZxZDNrRUJEQU9vU0s1ZFRLaEVfOTMwaG5fMWF3djhxajlXMVhHN28xenJ5LWMwckcxenZsOVY2LTFDejJEZVlXc19KLTdpUndsZ0Z3aTExaWstSDQ?oc=5",
+      "domain": "consilium.europa.eu",
+      "publisher": "Council, European Union",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 28 Nov 2026 10:13:58 GMT",
+      "primary_hint": false,
+      "excerpt": "A realistic proposal for the EU's next long-term budget Council, European Union"
+    }
+  ]
+}

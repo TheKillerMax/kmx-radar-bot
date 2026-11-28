@@ -1,0 +1,40 @@
+{
+  "event_id": "01-ba5c6bc6e9218b68",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "California Earthquake Today: Magnitude 5.0 Quake Strikes Off Manhattan Beach, USGS Reports - Depor",
+  "intake_status": "EN DESARROLLO",
+  "verification_signal": 0.6,
+  "primary_source_present": true,
+  "independent_domains": [
+    "depor.com",
+    "earthquake.usgs.gov"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.77,
+  "sources": [
+    {
+      "title": "California Earthquake Today: Magnitude 5.0 Quake Strikes Off Manhattan Beach, USGS Reports - Depor",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOXzdQMG9kUFR1dDkzeW5FV3hPdTkyRndicUxQdFdXSHhabDU2TUxuYnRvWkhVeWYtV05PNUtGZU1LWEU2UWZhTXhlR1FjcmV0NFNJVUZjcGxuYVJodXRQbnFQVGFxLUdWTmlLNmhYemh3Z1RKbEVxd053Rl81amV0TXlnNk9MeXdLcWt4eHNyQjhNQjJVUW5UWkNqQXF0ZHNOT29lWjZpV0p6eE8xMWtKMjdjQ0RySDRsQVQ4UC0wUHZVYjdVLWQ4WTM0b18wbU5qcHk3aUN4YndZd0Z3UXY4YtIB9AFBVV95cUxPR0YzWkpJNFBoZk9ybzFGLUtkcDJyTU96SnBfTWdUVENiTXduaDBOZHFLZHdNT0daSnhDUkotSldwTW0wVTVyTkRHek9VYmY1bnEtR3dOam9LYU4yU3pGWWhnRzR1bXQ5RzZNWk9fZ3BlMlhQYkFPeFphYU84R0tkVkpmc2l0aHVFb3hnS09PLTl0NmRmN0p3dW1sa3JWMGtYOVc2YkI4VXowZ21laGVkSFhXc216a0pIVFdIUjJ1UHZLa0loVVZTWmpERy1wOUFtNUptZ3lRQWZoSWQ4eHBkVW9va2xCVV9xRXpOcUlab21KdkhG?oc=5",
+      "domain": "depor.com",
+      "publisher": "Depor",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 28 Nov 2026 17:55:07 GMT",
+      "primary_hint": false,
+      "excerpt": "California Earthquake Today: Magnitude 5.0 Quake Strikes Off Manhattan Beach, USGS Reports Depor"
+    },
+    {
+      "title": "M 5.0 - 5 km SW of Manhattan Beach, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
+      "domain": "earthquake.usgs.gov",
+      "publisher": "USGS Significant Earthquakes",
+      "language": "en",
+      "source_country": "",
+      "seen_at": "2026-11-28T21:40:44.133Z",
+      "primary_hint": true,
+      "excerpt": "PAGER - GREEN ShakeMap - V DYFI? - VI Time 2026-11-28 17:30:29 UTC 2026-11-28 17:30:29 UTC at epicenter Location 33.857°N 118.460°W Depth 12.82 km (7.97 mi)"
+    }
+  ]
+}
