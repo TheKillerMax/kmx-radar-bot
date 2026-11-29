@@ -1,8 +1,8 @@
 {
-  "event_id": "02-4a707ca331c29b01",
+  "event_id": "04-42ee9beafdf2a876",
   "category": "MUNDO",
   "risk": "medium",
-  "canonical_title": "M 6.7 - 62 km NNW of Yelizovo, Russia",
+  "canonical_title": "M 4.0 - 5 km WSW of Hermosa Beach, CA",
   "intake_status": "SIN CONFIRMAR",
   "verification_signal": 0.305,
   "primary_source_present": true,
@@ -14,15 +14,15 @@
   "rank_signal": 0.44,
   "sources": [
     {
-      "title": "M 6.7 - 62 km NNW of Yelizovo, Russia",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p",
+      "title": "M 4.0 - 5 km WSW of Hermosa Beach, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168",
       "domain": "earthquake.usgs.gov",
       "publisher": "USGS Significant Earthquakes",
       "language": "en",
       "source_country": "",
-      "seen_at": "2026-11-28T17:21:56.715Z",
+      "seen_at": "2026-11-29T21:35:32.812Z",
       "primary_hint": true,
-      "excerpt": "PAGER - GREEN ShakeMap - IV Time 2026-11-28 13:15:07 UTC 2026-11-28 13:15:07 UTC at epicenter Location 53.705°N 157.993°E Depth 191.00 km (118.68 mi)"
+      "excerpt": "PAGER - GREEN ShakeMap - V DYFI? - IV Time 2026-11-29 04:08:59 UTC 2026-11-29 04:08:59 UTC at epicenter Location 33.850°N 118.455°W Depth 12.35 km (7.67 mi)"
     }
   ]
 }

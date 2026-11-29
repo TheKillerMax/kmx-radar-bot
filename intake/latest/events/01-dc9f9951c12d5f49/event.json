@@ -1,0 +1,40 @@
+{
+  "event_id": "01-dc9f9951c12d5f49",
+  "category": "MUNDO",
+  "risk": "high",
+  "canonical_title": "Israel's Eisenkot downplays unity government option after meeting Netanyahu - TradingView",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "es.tradingview.com",
+    "lanacion.com.ar"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Israel's Eisenkot downplays unity government option after meeting Netanyahu - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbFhMd042YXlXdjViRGRKU1NJaFhydGdGUHJ3bXJLR1Rjamx4VUN4NXZvTHZRVXRpTFduYlBKVmx6OFIxRmhmSUpOTDhTMEgzOEZ1aG9WU003c2NWQjRQVC00bW9jR2FRbVc0dHAwZ0I5WVBBTUI3XzhuMGtjOG4yeU8wc3hHYjhuRjAwdklYZmRhdzJ5T0JHUzBxeXdyRktST2FFcUJoNHgzajl3WEZrVjR1Tm94dG5ZQWtjci0wTDhjVWNSR0RsejA3YUJEQzljaWFxTUhZZG1aMWJUV1lpX2tBWEpHOHlWelZGa0FQcnhOblNVLXc?oc=5",
+      "domain": "es.tradingview.com",
+      "publisher": "TradingView",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 29 Nov 2026 13:31:53 GMT",
+      "primary_hint": false,
+      "excerpt": "Israel's Eisenkot downplays unity government option after meeting Netanyahu TradingView"
+    },
+    {
+      "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government - La Nación",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSzIwNjNKTlNXanY5aTUwODYwOVN1OW9CNFRGdTl0SEMxT1RQdEhuZ2x3SWJhOUpBNkYwRHNOV1BHY01DZmpXVC1LVmYxc1RoSlhZbThfSkY5WS1SMFMxOURDTmV1SUotdl9mN1NoY2UydnA4TjUwUGtIQklod1Q3R0FPTjNRMVlBS3daNEE4ajdDR1lYdWlTNl9NN0dqcFpPNnVIcFJCd0lMSGZkRnU1WldfcXM5Vkk?oc=5",
+      "domain": "lanacion.com.ar",
+      "publisher": "La Nación",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 29 Nov 2026 17:05:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government La Nación"
+    }
+  ]
+}

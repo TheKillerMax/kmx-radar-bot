@@ -1,0 +1,30 @@
+{
+  "event_id": "12-25e3608a61db6313",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "El error de US$ 1,5 billones de la junta directiva de Nvidia que ayudó a traer de vuelta a Jensen Huang - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "El error de US$ 1,5 billones de la junta directiva de Nvidia que ayudó a traer de vuelta a Jensen Huang - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM3ZIRUZuQVBMUzF0S1FXNHZrOHBjV0JHVUs5UVFFc1A4UWZEcHJESkJQZ0tCUF9WUVE2N2NIWUxjaVpuM1hFc05lYU1faUh2cndsVE80eXZZN2M1bHg1aXBTb0lrZklHQ1E0LWp5M0cyTVc5VlZDMGhHMms2Zl8zMlMwX3ZvSUhMeklIaERvWFgzVF9JZ3puUkt5WUJPQlFfR3Y2TzFCZHpjYVV3UzdkOFZ1S2IxODgyWUYwag?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 23 Nov 2026 23:11:00 GMT",
+      "primary_hint": false,
+      "excerpt": "El error de US$ 1,5 billones de la junta directiva de Nvidia que ayudó a traer de vuelta a Jensen Huang CNN en Español El congresista Ro Khanna planea interrogar al director ejecutivo de Nvidia sobre cómo China obtuvo chips de inteligencia artificial Telemundo Jensen Huang sigue bajo escrutinio: se enfrentará a un interrogatorio en el Congreso tras su regreso a Nvidia Univision Capitalismo de Estado a la estadounidense: cómo Trump normaliza la injerencia en las grandes empresas EL PAÍS Las lecciones que el regreso de Jensen Huang a Nvidia le enseña a Xi Jinping sobre cómo tratar a Trump BBC"
+    }
+  ]
+}
