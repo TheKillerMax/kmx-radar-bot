@@ -1,0 +1,28 @@
+{
+  "event_id": "04-6f658e8865a57d55",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "M 7.4 - 295 km ESE of Attu Station, Alaska",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "earthquake.usgs.gov"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "M 7.4 - 295 km ESE of Attu Station, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
+      "domain": "earthquake.usgs.gov",
+      "publisher": "USGS Significant Earthquakes",
+      "language": "en",
+      "source_country": "",
+      "seen_at": "2026-11-30T09:17:46.309Z",
+      "primary_hint": true,
+      "excerpt": "PAGER - GREEN ShakeMap - VIII DYFI? - IV Time 2026-11-30 03:07:41 UTC 2026-11-30 03:07:41 UTC at epicenter Location 51.769°N 177.149°E Depth 10.00 km (6.21 mi)"
+    }
+  ]
+}

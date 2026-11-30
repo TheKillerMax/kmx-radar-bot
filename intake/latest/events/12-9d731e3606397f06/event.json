@@ -1,0 +1,30 @@
+{
+  "event_id": "12-9d731e3606397f06",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Reguladores federales cierran banco de Indiana con activos de US$ 6.000 millones, la mayor quiebra bancaria en más de 2 años - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Reguladores federales cierran banco de Indiana con activos de US$ 6.000 millones, la mayor quiebra bancaria en más de 2 años - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTmNscUxTNmxRUXgxTFdaOE9lemJuVXdfdkd5ZjU5SkRQTTdmV3U2NEEzU19ncmpKZEd5ZkxJM3NQczhyT000ckJhRVJLX1JsWnExR2JsTlYxOGFSNTE2a0x1MDg2T2Zzb1hLMzZVN3FjbV8tSVlQaWdzc1JfTjlYR0otVlMzRzRnNXJPbm9KMThpYU9NX0I1aXFVOGk0WU5o?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 28 Nov 2026 03:08:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Reguladores federales cierran banco de Indiana con activos de US$ 6.000 millones, la mayor quiebra bancaria en más de 2 años CNN en Español Regulador interviene United Fidelity Bank; es la mayor quiebra bancaria de EEUU desde 2024 AP News United Fidelity Bank cierra operaciones: qué deben saber sus clientes Univision Cierran un banco con sucursales en Florida y casi 6,000 millones de dólares en activos: ¿qué pasará con el... CiberCuba Quiebra un banco y cierran sus oficinas en Florida ¿Qué pasará con sus clientes? Periódico Cubano"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "event_id": "06-ae11e7ee943c0dce",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Pedro Sánchez dimite como secretario general del PSOE tras la derrota electoral - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Pedro Sánchez dimite como secretario general del PSOE tras la derrota electoral - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMTJaVEE2QW0tV21HS3l5bXBZS2RJdlh6SHFHbmI3akJWUjBCRjdyY05tMU9FaTEwZWpwVDI3VHVjMDgyODFwYkwxSjRNVnlxYzgzNEFqcDNONjBOSjNON3ZwcTZxSVVvN3FuaU1zTXFSTEJkM1cwNVpVRW85Y3B4cjVzOWttYVE1bk5mQ0YyZXk?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 30 Nov 2026 11:46:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Pedro Sánchez dimite como secretario general del PSOE tras la derrota electoral CNN en Español El presidente español Pedro Sánchez dimite como líder socialista tras su derrota electoral San Antonio Express-News Feijóo pide “respeto” y “pasar página” tras la dimisión de Sánchez | Elecciones generales | España EL PAÍS Pedro Sánchez dimite: elecciones generales y última hora de la dimisión del presidente del PSOE, hoy en directo El Confidencial Pedro Sánchez dimite como líder del PSOE y no será diputado tras la derrota electoral en España France 24"
+    }
+  ]
+}

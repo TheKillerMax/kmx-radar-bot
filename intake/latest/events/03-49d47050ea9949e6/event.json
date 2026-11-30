@@ -1,0 +1,40 @@
+{
+  "event_id": "03-49d47050ea9949e6",
+  "category": "SALUD",
+  "risk": "high",
+  "canonical_title": "OMS ratifica apoyo a Venezuela para fortalecer producción de vacunas y acceso a medicamentos - Globovisión",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "eluniversal.com",
+    "globovision.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "OMS ratifica apoyo a Venezuela para fortalecer producción de vacunas y acceso a medicamentos - Globovisión",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeU44dV9KYlJVTkJrTGtZcHgzaXRHT25RRF94aWlpeXk1N19UdDNNbm1VSGxWdVhtLTRvNExxQzFtWUZpa3ZpUTkzTENXb0s4WGNkeE41UHRRWGR6QjF2SzVma0JtcjdvNmlHeU9OME05Z1NubVZsbzVmVXNFa2dEb3ZVdVJyNzM0bnlXMldjaUt5WHZmd1RDc0w1SkVLTEo5LW1JbUE5c3hHTGhscnVsUUUwZ2l0ejF0OGZnSml2NTVsX2FiUEEzTkxZeTRaNm5W?oc=5",
+      "domain": "globovision.com",
+      "publisher": "Globovisión",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 29 Nov 2026 20:46:09 GMT",
+      "primary_hint": false,
+      "excerpt": "OMS ratifica apoyo a Venezuela para fortalecer producción de vacunas y acceso a medicamentos Globovisión"
+    },
+    {
+      "title": "OMS reafirma apoyo a Venezuela para fortalecer producción de medicamentos y regulación sanitaria - EL UNIVERSAL",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd2RzcFg5QlVtb2E2YW9rVHhaTnRPbHA5b0ROd2pPT0RnX094blI5NUZHVGd0ZUxWNWtCMGo2NXJiTFNtelVlY0x4aXhjLTFNUlhjNkhoTXU1SDV1MnEwazFYOE9PQ2pMMy00eEdodU1qM0JWNW5QSXoyUjV3R2w3R0VoUk9MQXlSQldRU2V0b1JMejV0MkxueWt2UGJxbnI3RHRVUEtxU0tmbHE5RUdZMXVuM215bkdKQTIyakJuN25lYl9GX1BvdXotNm5fTWFpRHJNYnJ3?oc=5",
+      "domain": "eluniversal.com",
+      "publisher": "EL UNIVERSAL",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 29 Nov 2026 21:01:14 GMT",
+      "primary_hint": false,
+      "excerpt": "OMS reafirma apoyo a Venezuela para fortalecer producción de medicamentos y regulación sanitaria EL UNIVERSAL"
+    }
+  ]
+}
