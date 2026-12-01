@@ -1,0 +1,28 @@
+{
+  "event_id": "10-5ec87f2f0e10ccea",
+  "category": "SALUD",
+  "risk": "high",
+  "canonical_title": "Shamonda: la EFSA y el ECDC evalúan los riesgos para la salud animal y la salud pública - EFSA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "efsa.europa.eu"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Shamonda: la EFSA y el ECDC evalúan los riesgos para la salud animal y la salud pública - EFSA",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUnRhRU94NTR0M0R2SWY3di1JS05jdVRIMTJIczZjdDhuLVJ6RWVWM05TYUJRLWhSdXQ5YjZqWUJuSF9RbGJBQUFFdEhvNmpacXdrX3ZHSERhdF9ZY0VLU3lxckRKbmM0X2RldnBzWE9UV0R1QmZEb0wzRmxmY3RsV0hVb2pyUGRQbHk1MWRtVl9PVkZ5RnpoNW9QYw?oc=5",
+      "domain": "efsa.europa.eu",
+      "publisher": "EFSA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 30 Nov 2026 12:00:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Shamonda: la EFSA y el ECDC evalúan los riesgos para la salud animal y la salud pública EFSA"
+    }
+  ]
+}
