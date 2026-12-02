@@ -1,0 +1,28 @@
+{
+  "event_id": "07-47afa4f19435526b",
+  "category": "MUNDO",
+  "risk": "high",
+  "canonical_title": "Ceremonia de entrega del Reconocimiento a la Buena Gestión Municipal 2026 01/12/2026 - Senado de la Nación Argentina",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "senado.gob.ar"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Ceremonia de entrega del Reconocimiento a la Buena Gestión Municipal 2026 01/12/2026 - Senado de la Nación Argentina",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pa1Q1ZklnS3UtTkhNcWp2ekFCVWlDeW1PaGsyTV9KbU9aSkZycm5tYlhlQnRwNGQycDFRZ0dQeUljMW1jSDUxUm5sWl9yY01HN01KdmEzNnoyMEd3LVg1Sm5mZUYtUQ?oc=5",
+      "domain": "senado.gob.ar",
+      "publisher": "Senado de la Nación Argentina",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 01 Dec 2026 22:06:10 GMT",
+      "primary_hint": false,
+      "excerpt": "Ceremonia de entrega del Reconocimiento a la Buena Gestión Municipal 2026 01/12/2026 Senado de la Nación Argentina"
+    }
+  ]
+}

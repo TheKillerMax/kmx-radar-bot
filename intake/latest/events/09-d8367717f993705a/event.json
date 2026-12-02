@@ -1,0 +1,28 @@
+{
+  "event_id": "09-d8367717f993705a",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Spacewalk Training at the NBL - NASA (.gov)",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "nasa.gov"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Spacewalk Training at the NBL - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LWm5QSm0taWV0LUZ2elZVU01hLXQtVXFsNFlBV1lSSEpiRHo0cjBQU203Yl9talE1NHJFX25fcDBQejBiRVhrRHh3ZjhCbm5kY3QxTWVUYUNPTmZlbElvLXIyNXA5d0RKdmc?oc=5",
+      "domain": "nasa.gov",
+      "publisher": "NASA (.gov)",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 01 Dec 2026 08:06:38 GMT",
+      "primary_hint": false,
+      "excerpt": "Spacewalk Training at the NBL NASA (.gov)"
+    }
+  ]
+}

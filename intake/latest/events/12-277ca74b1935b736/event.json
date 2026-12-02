@@ -1,0 +1,28 @@
+{
+  "event_id": "12-277ca74b1935b736",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "M 5.2 - 33 km WSW of Nanwalek, Alaska",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "earthquake.usgs.gov"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "M 5.2 - 33 km WSW of Nanwalek, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh",
+      "domain": "earthquake.usgs.gov",
+      "publisher": "USGS Significant Earthquakes",
+      "language": "en",
+      "source_country": "",
+      "seen_at": "2026-12-02T05:36:40.650Z",
+      "primary_hint": true,
+      "excerpt": "ShakeMap - IV DYFI? - V Time 2026-12-02 02:57:25 UTC 2026-12-02 02:57:25 UTC at epicenter Location 59.243°N 152.470°W Depth 69.70 km (43.31 mi)"
+    }
+  ]
+}

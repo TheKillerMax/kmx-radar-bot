@@ -1,0 +1,40 @@
+{
+  "event_id": "02-d8b4c7f96d49e34e",
+  "category": "TECH",
+  "risk": "low",
+  "canonical_title": "Central AI Technology Group firma un acuerdo marco en España con Pulso Arguto - TradingView",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "es.tradingview.com",
+    "tradingview.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Central AI Technology Group firma un acuerdo marco en España con Pulso Arguto - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DdTliTU0xYlV0YkF5Ym5yTjM0dnQ2c2FIYXo4QThYdHVmS2VFSURrMHVCSG5zNG9iQmxxdmJjRTJVWWw2RDFIS085Y3BmaVB4STVSZjYtQkkzUG10NnZDSk13djR3LWlaLU9CX09n?oc=5",
+      "domain": "tradingview.com",
+      "publisher": "TradingView",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 02 Dec 2026 01:11:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Central AI Technology Group firma un acuerdo marco en España con Pulso Arguto TradingView"
+    },
+    {
+      "title": "Central AI Technology Group firma un acuerdo marco en España con Pulso Arguto - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Wb05RblBiYkZLLXEzelB4Mmw1QU1Ib0pYWm9QYTlmV0ZSeUJ1cmNsMnFKdExlYjlNZHdSSFduc05nNVBQeUc0bWh5b243VHRFcGhtdWh4UjltX2tWdm9EOUJ1Q3Ixb3FJYjg5Zg?oc=5",
+      "domain": "es.tradingview.com",
+      "publisher": "TradingView",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 02 Dec 2026 01:11:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Central AI Technology Group firma un acuerdo marco en España con Pulso Arguto TradingView"
+    }
+  ]
+}
