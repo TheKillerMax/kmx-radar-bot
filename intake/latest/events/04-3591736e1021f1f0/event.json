@@ -1,0 +1,52 @@
+{
+  "event_id": "04-3591736e1021f1f0",
+  "category": "ECONOMÍA",
+  "risk": "medium",
+  "canonical_title": "Caso Ueno Bank: imputaron a Santiago Peña por presunto enriquecimiento ilícito - Diario Mendoza Today",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.495,
+  "primary_source_present": false,
+  "independent_domains": [
+    "diarioneuquino.com.ar",
+    "insularfm.cl",
+    "mendozatoday.com.ar"
+  ],
+  "high_trust_domains": [],
+  "article_count": 3,
+  "rank_signal": 0.6,
+  "sources": [
+    {
+      "title": "Caso Ueno Bank: imputaron a Santiago Peña por presunto enriquecimiento ilícito - Diario Mendoza Today",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN2hfQTBueFhlZV9mUmJxMWJVRm85UnZ6Tm05WjlGb05vUmlUYWt3eVl2U2M0d2xHN21JZ0pLNzJ6QU11cGRaaFFyUXVqSmd1TEpRUVlvbGVBc0NPWjh0SVFoaThwbjVVNUUyYl9hTVFYRURBVTB4SGpVMXBmcWFhTV9VLVNST0J5MEEwN3FlRi1FcVlHM1dtSzZsVWZLU0YwV1k4Zk5ZYjFQeFZuZVpv0gGvAUFVX3lxTFA3aF9BMG54WGVlX2ZSYnExYlVGbzlSdnpObTlaOUZvTm9SaVRha3d5WXZTYzR3bEc3bUlnSks3MnpBTXVwZFpoUXJRdWpKZ3VMSlFRWW9sZUFzQ09aOHRJUWhpOHBuNVU1RTJiX2FNUVhFREFVMHhIalUxcGZxYWFNX1UtU1JPQnkwQTA3cWVGLUVxWUczV21LNmxVZktTRjBXWThmTlliMVB4Vm5lWm8?oc=5",
+      "domain": "mendozatoday.com.ar",
+      "publisher": "Diario Mendoza Today",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 03 Dec 2026 09:58:16 GMT",
+      "primary_hint": false,
+      "excerpt": "Caso Ueno Bank: imputaron a Santiago Peña por presunto enriquecimiento ilícito Diario Mendoza Today"
+    },
+    {
+      "title": "La Fiscalía de Paraguay imputó a Santiago Peña y su esposa por enriquecimiento ilícito en el escándalo de Ueno Bank - Diario Neuquino",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSXZhV2FVbmQtTVluQkQ5bTJhWWFFRnpwSVhHVldzMUlISmpvN2ttMXZxaWZCWmVDZXhGZ2xTN1NEX2xVSlUzeVFnVW8weGxqLURGendRb2ZPZUZUNmpNbVJ4cHFfYXF2elN2X2ZiVWNOSDNFT2ZBUjN0SDd6OVpaeUZmdGIzSzhpQWFWRWhoWThhVDZkNkFGMVNHd1R4UDEwODdXSmpBamxqVXB0ajVBRzB0czF0Y2tnZTNKR3lGUXRocUlHUzZwT2xpWnZReThFVTdjcGRORVEwckhXaExZ?oc=5",
+      "domain": "diarioneuquino.com.ar",
+      "publisher": "Diario Neuquino",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 03 Dec 2026 00:15:03 GMT",
+      "primary_hint": false,
+      "excerpt": "La Fiscalía de Paraguay imputó a Santiago Peña y su esposa por enriquecimiento ilícito en el escándalo de Ueno Bank Diario Neuquino"
+    },
+    {
+      "title": "Imputan a expresidente de Paraguay y su esposa por enriquecimiento ilícito - Insular FM",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNmNPY1J0T3J5SUJpZVg4OEQzb01zbTZmdXlXRjhvVm0xWFpGZTVxU2VBR05jZ19PQy1mTVYxd01OV1k1TG1OTHhRd19DWHV6OEVDU01xM2ZhU2NhYjRaUnhrTEpxT20xbzZYSlNUMVZwbU5UWlJlTU5vZnBKVk5yVnZpZGIyYVduU3I5aDFRSG1lSGNadTB6U01IUlFVOWJZVVE?oc=5",
+      "domain": "insularfm.cl",
+      "publisher": "Insular FM",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 03 Dec 2026 06:27:09 GMT",
+      "primary_hint": false,
+      "excerpt": "Imputan a expresidente de Paraguay y su esposa por enriquecimiento ilícito Insular FM"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "event_id": "02-1381f783b7d230a0",
+  "category": "ECONOMÍA",
+  "risk": "medium",
+  "canonical_title": "Condenan a arresto domiciliario a la exprimera dama de Paraguay por el caso Ueno Bank - LatinUS",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.495,
+  "primary_source_present": false,
+  "independent_domains": [
+    "extranewsmundo.com",
+    "latinus.us",
+    "mvsnoticias.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 3,
+  "rank_signal": 0.6,
+  "sources": [
+    {
+      "title": "Condenan a arresto domiciliario a la exprimera dama de Paraguay por el caso Ueno Bank - LatinUS",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeTI1bzZ2Q0g3cHBOcWtVVHJvWS1Ecm1USmlLaW1PQWxiZnQ3b3RzcURwejE0NUMzUVRUX0FOUWpJemc3eTBDMTFNSnhaMlVrRXpwZExfbzZyNE01SzRCWl9GYjJrSF9jVXJtTlhUbTZtZ2o2dEw0cEw2ZTZtOWxlbHpHdDRnTTFtMlNNUWNvVFJtUkRCcXhlbUt4cTB3bHBza0RhU0NJNDRxNFhIcGdtMjg5eEt3VHF0WkR4Qk5iemUzZXJZUnJXcDBJVmw?oc=5",
+      "domain": "latinus.us",
+      "publisher": "LatinUS",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 03 Dec 2026 01:46:56 GMT",
+      "primary_hint": false,
+      "excerpt": "Condenan a arresto domiciliario a la exprimera dama de Paraguay por el caso Ueno Bank LatinUS"
+    },
+    {
+      "title": "Detienen a la exprimera dama de Paraguay por lavado de dinero en el caso Ueno Bank - Extra News Mundo",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lS0xJOERDOFY3TWlLQWFXR0cyVzZSbEp4ZTRtZnZGY3JwZHhBOEFySUI0Wm01M1N0R1p4WjdYRWdiY2dXT1NqaFBEam9pa1d3ZGdOOGMwN3R1dU15Z2tqeWVtcU5TVzJjb0hncjB0VV9WWU5vVTVMZzhjellYTDQ?oc=5",
+      "domain": "extranewsmundo.com",
+      "publisher": "Extra News Mundo",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 03 Dec 2026 01:11:33 GMT",
+      "primary_hint": false,
+      "excerpt": "Detienen a la exprimera dama de Paraguay por lavado de dinero en el caso Ueno Bank Extra News Mundo"
+    },
+    {
+      "title": "Dictan arresto domiciliario a exprimera dama de Paraguay por presunto lavado de activos - MVS Noticias",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaFpTWEl0NUxvbTZ1QV9ENzBoU0FSZjhIdF9PVFBoTGd5Z0puS3VuaE40R05XS200NVNreFdXUXVkWlhsYXZQUGw5MmhLZEFrZzI1NFVmTjhyQnB0bWVzeFMyeWtJcW1FaU44N2EwYjV5WmE2OEhIRjRpZEYwcjAxajhqemprV1JTTnR6VFRlRmRFalRmY1VxZHpHMUgxNlBPZk1kQi1RekFzYXc2QS0wWVZLdkliRnNneUpoQmJBZG40VEJ0ZTE1S09PRFNuV2MteUVkQ3B3?oc=5",
+      "domain": "mvsnoticias.com",
+      "publisher": "MVS Noticias",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 03 Dec 2026 02:48:31 GMT",
+      "primary_hint": false,
+      "excerpt": "Dictan arresto domiciliario a exprimera dama de Paraguay por presunto lavado de activos MVS Noticias"
+    }
+  ]
+}

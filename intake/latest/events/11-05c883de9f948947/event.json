@@ -1,0 +1,30 @@
+{
+  "event_id": "11-05c883de9f948947",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Las conclusiones del exaltado debate jurídico sobre la prohibición de los rifles AR-15 en la Corte Suprema - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Las conclusiones del exaltado debate jurídico sobre la prohibición de los rifles AR-15 en la Corte Suprema - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWlo4bzR5MlNPZkNkYzBMZzVMT3M4M2xVY1VYVVdjZko5SGJpdEk3QzUwcmx2OHZsVTR3SDhJMlBpWlR3dXY2R3pzN0JWNGZhY0p1YXY4aWxWQ29sNGMxYWZhazJXNjJ1ZmF0c0FVMzR3ZjRjQzNYc01CS1FfMVJIV0lOcEQ?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 03 Dec 2026 00:29:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Las conclusiones del exaltado debate jurídico sobre la prohibición de los rifles AR-15 en la Corte Suprema CNN en Español Corte Suprema de EEUU, dividida sobre prohibiciones de armas de asalto AP News Clarence Thomas cuestiona a un abogado sobre los precedentes históricos de la prohibición de los rifles Fox News La mayoría conservadora del Supremo expresa sus dudas sobre la prohibición del rifle semiautomático AR-15 EL PAÍS Corte Suprema de EEUU analiza si las prohibiciones de armas de asalto violan la Segunda Enmienda San Antonio Express-News"
+    }
+  ]
+}

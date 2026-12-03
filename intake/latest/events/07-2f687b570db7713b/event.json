@@ -1,0 +1,28 @@
+{
+  "event_id": "07-2f687b570db7713b",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Tickets for ESA ESOC Open Day 2026 - ESA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "esa.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Tickets for ESA ESOC Open Day 2026 - ESA",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcW9wbTN1ZGFRSlhCNWRzejBnMkdXMW83anRRTDlQUDByZERTbkZjYlNXLTFkWEpKVmZLLTI0cWJhTGtyanozWUsxa2N6VV93MThEWGpock1HRnY2ekRIVXBvanBvWExYZnlpMGhaQko2ZWx6YWpZUi04SXg5NnpXdXZJTlBwYVNIWjJ0ZFpUc2xLZDFySHJ3a1dKZ1Z3SDUyY3NKcG9MMVljMVhOcUFnUkNiQ0htMXR4?oc=5",
+      "domain": "esa.int",
+      "publisher": "ESA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 03 Dec 2026 06:39:34 GMT",
+      "primary_hint": false,
+      "excerpt": "Tickets for ESA ESOC Open Day 2026 ESA"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "event_id": "08-393c1630114710d6",
+  "category": "SALUD",
+  "risk": "high",
+  "canonical_title": "WHO Health Emergencies EPI-WIN webinar: Safeguarding communities: social and economic protection in all-hazards emergencies - World Health Organization (WHO)",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "who.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "WHO Health Emergencies EPI-WIN webinar: Safeguarding communities: social and economic protection in all-hazards emergencies - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQVGpwNU01eUFDRW9wSmFnNmhFYkZyTWJRcWZTcEV2YWJxUng4aEhYbzRpY2JicmV0YUxEUU1hUGg1TldiSWNsV1U4MGtTZnhFMG5KWTRtX2thM2d4d1NjZ2dSTEV4UU5FZHhTeWMwVXRMclRKSlFVbXUwVDhxSHgwQkRIZjNLM2N5ZEQ3aTQzOVU4ZFd4U0JVa0FsRThIdkYwajdYYlBnLUxyZXJ0WnluaWdIUWtESlZjNnNMV0dMM0ZmWW0tSGduYlBtQlVXWmRYaGp4YjJuTU93TnBUT2ZjY09QUHc1MnVUaG5nMWtCVUZ4U1FkQ2tMQlN4bElFT3VQOURYemhvbXpWTE5HeDdycUU0dXpiU2R0cUlXcFF3?oc=5",
+      "domain": "who.int",
+      "publisher": "World Health Organization (WHO)",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 02 Dec 2026 12:00:00 GMT",
+      "primary_hint": false,
+      "excerpt": "WHO Health Emergencies EPI-WIN webinar: Safeguarding communities: social and economic protection in all-hazards emergencies World Health Organization (WHO)"
+    }
+  ]
+}

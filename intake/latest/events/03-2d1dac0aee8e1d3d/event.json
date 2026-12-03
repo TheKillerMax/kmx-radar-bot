@@ -1,0 +1,52 @@
+{
+  "event_id": "03-2d1dac0aee8e1d3d",
+  "category": "ECONOMÍA",
+  "risk": "medium",
+  "canonical_title": "Leticia Ocampos queda bajo arresto domiciliario con tobillera - América Económica",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.495,
+  "primary_source_present": false,
+  "independent_domains": [
+    "americaeconomica.com",
+    "democrata.es",
+    "notimerica.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 3,
+  "rank_signal": 0.6,
+  "sources": [
+    {
+      "title": "Leticia Ocampos queda bajo arresto domiciliario con tobillera - América Económica",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzdmVFA3RGUwMGxvWTYzQk43TmI0Vko4enhMcnVMZHppVGx1Q0RPTHI1M3M0R1pGNG1fWkIyTjl5X0xDNFJoNnFidUROWHoxN2l3dTZVLXVqV0pzeC1Pamk0VUNvTDl1cHluUGNHSDdpZ09rNWZIWFFfYnBsSjhkUUdYSmlIVFFMbkpvZXdEc0NReFB2bEFUbXdwVUZIekx6QlNxcHljUGRWUFhPZ1hlYnZiUWttaEnSAbcBQVVfeXFMTjM3ZlRQN0RlMDBsb1k2M0JON05iNFZKOHp4THJ1TGR6aVRsdUNET0xyNTNzNEdaRjRtX1pCMk45eV9MQzRSaDZxYnVETlh6MTdpd3U2VS11aldKc3gtT2ppNFVDb0w5dXB5blBjR0g3aWdPazVmSFhRX2JwbEo4ZFFHWEppSFRRTG5Kb2V3RHNDUXhQdmxBVG13cFVGSHpMekJTcXB5Y1BkVlBYT2dYZWJ2YlFrbWhJ?oc=5",
+      "domain": "americaeconomica.com",
+      "publisher": "América Económica",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 03 Dec 2026 07:25:34 GMT",
+      "primary_hint": false,
+      "excerpt": "Leticia Ocampos queda bajo arresto domiciliario con tobillera América Económica"
+    },
+    {
+      "title": "Un juez decreta arresto domiciliario con tobillera electrónica para la ex primera dama de Paraguay Leticia Ocampos - Notimérica",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOa3ZJMUhmNHZ5WGxzdXVUQWRtX2FHVzRMUmdhNDBmS2N2dk5BblIwaTlFcl9QVlpxT1hjdWN4Wjg2Y2NVM2ZIU3J1TnRRTEhkUzBaUnB2Mlg0cGN1b1AydXIydk5aWkZnVUNNbzExcF9XTVFKQUJlNXpEQXN1ZHpsUGtjVUNFTjNBNDB4WU8zbk0xWFdlcGZhRHgwaV91RGpxazBvcmM1UlJVR3h5WnFDN1NITWdLTy13eVBZSU9PeEQwTjVZYnFkbkxsQnFZRk5rVzA2blY3b0N3MmNVQmpLOFQweGxWWjVkTUFRWU1oQTl2UQ?oc=5",
+      "domain": "notimerica.com",
+      "publisher": "Notimérica",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 03 Dec 2026 01:47:08 GMT",
+      "primary_hint": false,
+      "excerpt": "Un juez decreta arresto domiciliario con tobillera electrónica para la ex primera dama de Paraguay Leticia Ocampos Notimérica"
+    },
+    {
+      "title": "Arresto domiciliario con tobillera electrónica para la ex primera dama paraguaya Leticia Ocampos - Demócrata",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVjJUZHlpaFVKanBfbzNudFNRaXZfbkUybGI5UURieHVEdV8zNm5ycHFkczhtX2ZtaDFIbllsdHhiMmFFUWJFcGxMUm1lVkdzTTM4RmZqWFVnd19qN1NFT1JpLU1SOVhiZDJIcndVU0U1V2tpN2xTODBtZnh0VlBIMExYMG1JRDMxakhlMndFV0ZldGVNVnhFcFFzVkdtY3g2d0pvdUk0SmFPZzZhSkY5SEpIUGVsR1daTVNZVjg5WUN4LXFORGU0ejViSHl6THRCSmo3aHJ3b9IB1wFBVV95cUxPVjJUZHlpaFVKanBfbzNudFNRaXZfbkUybGI5UURieHVEdV8zNm5ycHFkczhtX2ZtaDFIbllsdHhiMmFFUWJFcGxMUm1lVkdzTTM4RmZqWFVnd19qN1NFT1JpLU1SOVhiZDJIcndVU0U1V2tpN2xTODBtZnh0VlBIMExYMG1JRDMxakhlMndFV0ZldGVNVnhFcFFzVkdtY3g2d0pvdUk0SmFPZzZhSkY5SEpIUGVsR1daTVNZVjg5WUN4LXFORGU0ejViSHl6THRCSmo3aHJ3bw?oc=5",
+      "domain": "democrata.es",
+      "publisher": "Demócrata",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 03 Dec 2026 01:48:34 GMT",
+      "primary_hint": false,
+      "excerpt": "Arresto domiciliario con tobillera electrónica para la ex primera dama paraguaya Leticia Ocampos Demócrata"
+    }
+  ]
+}

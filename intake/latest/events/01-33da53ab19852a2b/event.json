@@ -1,0 +1,75 @@
+{
+  "event_id": "01-33da53ab19852a2b",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Jeff Dean levanta US$1.200M para su startup Discovery Loop - El Ecosistema Startup",
+  "intake_status": "EN DESARROLLO",
+  "verification_signal": 0.635,
+  "primary_source_present": false,
+  "independent_domains": [
+    "ecosistemastartup.com",
+    "es.qz.com",
+    "es.tradingview.com",
+    "infobae.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 5,
+  "rank_signal": 0.785,
+  "sources": [
+    {
+      "title": "Discovery Loop, la startup de IA de Jeff Dean, recaudó $1.2 mil millones. - Quartz",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10eGFmNzFRY01QS0xfODNiSmZ0aTdULTZqSTJ2NzdRdGo0anNQTzh3ZzBlZW4zbmxyeGY0YU5PWVhZa3BRSXd2Nm84UEdYbFNuTWJhMTNzWV9PVHp3Q1NXdUhiSGJQUklZNWhWOURTcjJhbVlKT0w0?oc=5",
+      "domain": "es.qz.com",
+      "publisher": "Quartz",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 02 Dec 2026 20:03:56 GMT",
+      "primary_hint": false,
+      "excerpt": "Discovery Loop, la startup de IA de Jeff Dean, recaudó $1.2 mil millones. Quartz"
+    },
+    {
+      "title": "Jeff Dean levanta US$1.200M para su startup Discovery Loop - El Ecosistema Startup",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeUQ1V2RTRFZlS1pOTlJTZmMwbUd1MWdGTV81eFZTSlVPWGhBUXhLcWJqY09BMGlMQ3R0bHJKV0FXVlgxdlZJYnFjZHU3a0dybWRvR2Jnbjg5OHNyQzFCN0htdU9PeDdlVG15SEd0ZndhRElqQ2hLRzZ3TURyRV9HVmF3Sk94REdYS3RyWHQ5cTJES2w5?oc=5",
+      "domain": "ecosistemastartup.com",
+      "publisher": "El Ecosistema Startup",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 02 Dec 2026 22:48:31 GMT",
+      "primary_hint": false,
+      "excerpt": "Jeff Dean levanta US$1.200M para su startup Discovery Loop El Ecosistema Startup"
+    },
+    {
+      "title": "Jeff Dean, exjefe científico de Google, recaudó USD 1.200 millones para su nueva startup de IA - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWVI4WUNPaUsyV0M1TnltUldLYVd4NmxpakdkT01DU0pSM3J3NWQySGEwa0dDT3RiYldRVVl3UTNXMXYwLWpPaTlMTGR4cTVnX04yVGR6V1ZYRGxQb3VramhRd3E5WGhkYlRhaXBqWU0tdE9RUU14SzhTTUpuYWxYQmc4SzVVaHVzYUpZMVVld1VwNHFvTnNaRUdiRzVwTnY3bHMxaFVjdjhhV1hfWVE0Qmh5Sk5HalBLX3VzZExqbXdfUDlHSVVhaWtiVTRWZ9IB6AFBVV95cUxPanR6U01PUFJwZTVfTFgtWmFtanNqaFJDcHQ2TENsU1VWV2ZUVU9Gck1LWm9rWmRxSUIzOUlPZmd3VENhVzZZYm50VnZSZDBxUFQ1REFiTURQdlowMnlNaGZzR1lxUUNnT2VjVzZTRFlrVmlpWXlkUVZnVXEtT0lFOW1kYUJ1WThSUUFIbmx0SURzdFF0OEtqTmdoV1NrSGQxLXRmN0t2TnpOdVFIMklLVnU0MTRhby02Z2JwQmM0bC1FWmprYUM5TUZtUl80ZUVudTdfTkVKMGdGeFlSQ0k2UVEtdnZod3J5?oc=5",
+      "domain": "infobae.com",
+      "publisher": "Infobae",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 03 Dec 2026 10:27:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Jeff Dean, exjefe científico de Google, recaudó USD 1.200 millones para su nueva startup de IA Infobae"
+    },
+    {
+      "title": "Jeff Dean levanta US$1.200M para su startup Discovery Loop - El Ecosistema Startup",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUWVxRUNCQnpkcTFHZERObld4VWFndklWUXRxdVE2YkstQjYwak1HR2R5MHFvcWNkMmRvRk5hRlZLTllvTThZOVMzWGFfdHpoOF9CLXZyOWNFMFF6Z2w3X3FoNExYQUhZWFdXSzk5TklqOGpSc2FUMS1yMEdxdFg0TkFWdEt2bVFUY1lqVDJSdDF1UQ?oc=5",
+      "domain": "ecosistemastartup.com",
+      "publisher": "El Ecosistema Startup",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 02 Dec 2026 18:51:44 GMT",
+      "primary_hint": false,
+      "excerpt": "Jeff Dean levanta US$1.200M para su startup Discovery Loop El Ecosistema Startup"
+    },
+    {
+      "title": "Discovery Loop, la startup de inteligencia artificial del ex científico jefe de Google Jeff Dean, recauda 1.200 millones de dólares en una ronda de financiación inicial - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9EWk0xZlAtcXVQbHZOZjdrQlVXZmJGZlU3dEhucmhhbmRxcVltMWlfV1NSV21iMjZtZGlicDl3N2FKTVk3QTR3aE9kRzUxSC1kVUF1TXlvUGRpbzdRTXFjZUx2eUV1OFhwMGU2Y01SSGo3VnNoaThn?oc=5",
+      "domain": "es.tradingview.com",
+      "publisher": "TradingView",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 02 Dec 2026 18:07:09 GMT",
+      "primary_hint": false,
+      "excerpt": "Discovery Loop, la startup de inteligencia artificial del ex científico jefe de Google Jeff Dean, recauda 1.200 millones de dólares en una ronda de financiación inicial TradingView"
+    }
+  ]
+}

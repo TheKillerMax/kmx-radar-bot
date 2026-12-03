@@ -1,0 +1,28 @@
+{
+  "event_id": "06-72bfe340e8220908",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Gaia unveils two-billion-star map of our galaxy and beyond - ESA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "esa.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond - ESA",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTUpuSkJEVVJqaDBFQ1IxbnBsUWZabXJRZzdHYWphcDRiUE1UTXluVVk0dGIxYVVPTWxsd3hPTHU5QzdlZ3RaSEZtME5zd3JqZWpybS1wNUpyZlR4Q1p0eEVMajlpQXJHY3pRa3UxNkk4ekplYU0yWlExWmpuYmZpc1cyWXJxUms4c3VtYnpuTXB3RmdDYWtRV1dIVThCVnpVMUhRVUcyTUsxeXJ0VzJMRnk5Z0k3d3dNNVVYYWV6ZnFZU28?oc=5",
+      "domain": "esa.int",
+      "publisher": "ESA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 02 Dec 2026 12:59:41 GMT",
+      "primary_hint": false,
+      "excerpt": "Gaia unveils two-billion-star map of our galaxy and beyond ESA"
+    }
+  ]
+}
