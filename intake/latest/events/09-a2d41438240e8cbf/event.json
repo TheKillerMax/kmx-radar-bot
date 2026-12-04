@@ -1,0 +1,28 @@
+{
+  "event_id": "09-a2d41438240e8cbf",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Space: Council agrees to strengthen the EU’s space programme agency - Council, European Union",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "consilium.europa.eu"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Space: Council agrees to strengthen the EU’s space programme agency - Council, European Union",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSTc5aG9FRUhoak8zU2JWbGJOOUd0RDZiem41bDFrTnBfVUhQeFVoc3FJM3dyVVM5eUFHOFJHakxRZjc0YzBacTh0UDJ3X24zeUxKY1FJQXVaNjFFLXBoSThtNXNRYXdSWTVWcFpUR1JySVJyRmhpTDNlMTNPRWVUSWFyazJiS0ticS1sR3RzT2dCdndxWC1yNTFSQi01Z0x0YWdyTEtlSUFEMnVIeWR2YWEzY3NPRE1JUnlFY1IzVDFUMXVia1RLQjV4QnBWWjQ?oc=5",
+      "domain": "consilium.europa.eu",
+      "publisher": "Council, European Union",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 04 Dec 2026 13:57:30 GMT",
+      "primary_hint": false,
+      "excerpt": "Space: Council agrees to strengthen the EU’s space programme agency Council, European Union"
+    }
+  ]
+}

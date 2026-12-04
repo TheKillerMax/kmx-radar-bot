@@ -1,0 +1,40 @@
+{
+  "event_id": "06-ccd2d5ac35a4c268",
+  "category": "ECONOMÍA",
+  "risk": "medium",
+  "canonical_title": "Paraguay continúa devolución de fondos a afectados por la crisis de Ueno Bank - Notigram",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "laverdad.com.mx",
+    "notigram.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Devolución de fondos de Ueno Bank continúa en Paraguay - La Verdad de Tamaulipas",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9fY1pUeFhDRWZxMkpfYTh5a25oUXFPdzNHT1A5VlprY1h3aWk2dElGaGJ4b3hPeWhCY0xBd2QwYW1NaEg0bFJOM1cxb2ZrMEFZQUVBa19CNU5Yc0ZSMVZHR1FyaGZ2b0VJaWtfeUlNYTh2UDNFRUZBNA?oc=5",
+      "domain": "laverdad.com.mx",
+      "publisher": "La Verdad de Tamaulipas",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 04 Dec 2026 14:26:15 GMT",
+      "primary_hint": false,
+      "excerpt": "Devolución de fondos de Ueno Bank continúa en Paraguay La Verdad de Tamaulipas"
+    },
+    {
+      "title": "Paraguay continúa devolución de fondos a afectados por la crisis de Ueno Bank - Notigram",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcm85Q3NOZDRWbm1oRlo4WFI5ZE5uNy1NNDZ3NHdaVWxiYkxOWFgyb3ZDMlg4c1htdU04VFF4VVlFWjUwWU1IV0t0MFRMVE9iN3pzUV9Fb2dFT09Dejh4a1FjNFgxX2FTNkNBWng3N3R4U2U3MGpRY0FsSUc2THhvemlmS0ZaenlhUlZkNXNVWk5Sa3E3SVMyVnE4T3ktbHBDWlpBalh4LXI2c25hU0xvLXlldFdRMDJRU1pSQkRaU2NfQmJGZzJpTjFqXzhoajMwNTJUaXlnb2U?oc=5",
+      "domain": "notigram.com",
+      "publisher": "Notigram",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 04 Dec 2026 15:25:51 GMT",
+      "primary_hint": false,
+      "excerpt": "Paraguay continúa devolución de fondos a afectados por la crisis de Ueno Bank Notigram"
+    }
+  ]
+}

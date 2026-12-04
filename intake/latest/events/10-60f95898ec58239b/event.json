@@ -1,0 +1,28 @@
+{
+  "event_id": "10-60f95898ec58239b",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "M 4.0 - 7 km WSW of Manhattan Beach, CA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "earthquake.usgs.gov"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "M 4.0 - 7 km WSW of Manhattan Beach, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584824",
+      "domain": "earthquake.usgs.gov",
+      "publisher": "USGS Significant Earthquakes",
+      "language": "en",
+      "source_country": "",
+      "seen_at": "2026-12-04T16:48:43.096Z",
+      "primary_hint": true,
+      "excerpt": "ShakeMap - IV DYFI? - IV Time 2026-12-03 20:05:50 UTC 2026-12-03 20:05:50 UTC at epicenter Location 33.850°N 118.477°W Depth 12.70 km (7.89 mi)"
+    }
+  ]
+}
