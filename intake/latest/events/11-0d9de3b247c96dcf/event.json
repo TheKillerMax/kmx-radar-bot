@@ -1,0 +1,28 @@
+{
+  "event_id": "11-0d9de3b247c96dcf",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Ariane 6: a European cooperation - ESA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "esa.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Ariane 6: a European cooperation - ESA",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT3hHSmpuX1pwU0hCckZITHpaOWhZS3BzUkx1TlQ1YmRNM3FCVmFhZmRZOXJ1UUpmbGM5VTlGT3cyaFo2ZkphLUFoRGNLQ0JmeTlvSnNhMEpvWE4xSHNrYUQwNWJtbE5qeDh6LTl4LVFmOXBwLWNuaVBkUVdSRWVIRnVWcjdRNFBvOHRHUEhnbFZiSXBhRkJzanlMQzdNa2l1eTJLOUc4b1RVQkpYcjRqdFl4WQ?oc=5",
+      "domain": "esa.int",
+      "publisher": "ESA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 03 Dec 2026 14:13:38 GMT",
+      "primary_hint": false,
+      "excerpt": "Ariane 6: a European cooperation ESA"
+    }
+  ]
+}

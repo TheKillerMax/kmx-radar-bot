@@ -1,0 +1,28 @@
+{
+  "event_id": "08-5ed1309af32a3082",
+  "category": "TECH",
+  "risk": "low",
+  "canonical_title": "Destaca titular de la SEyD relevancia del fortalecimiento docente y la educación integral frente a la IA - | Portal Gubernamental del Estado de Chihuahua",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "chihuahua.gob.mx"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Destaca titular de la SEyD relevancia del fortalecimiento docente y la educación integral frente a la IA - | Portal Gubernamental del Estado de Chihuahua",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYmpSdVMwUzRvWDhmSTZnTEVVaWRrTTgxN2N5eVhscDd5WWpkRHI3Qy1qZW8ybUZXdzE0MjRWTFpYTWdlZFllSF92OU5TUFc4Q3Vnd0JyYnF1SFk5RHljYVVvOG5SaVhpeUhXRXpjZnYtY0VRLVdXS2JNbWxjbURnS2NYMnpaTE5ySVA2bDZNWE1PQi1sd1ZCczhlOHptajRLSjIxRV9YdU1zNGZCaFRyOFUzRTVFTFVMVC1ENTBqdVQzRHM?oc=5",
+      "domain": "chihuahua.gob.mx",
+      "publisher": "| Portal Gubernamental del Estado de Chihuahua",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 03 Dec 2026 23:01:18 GMT",
+      "primary_hint": false,
+      "excerpt": "Destaca titular de la SEyD relevancia del fortalecimiento docente y la educación integral frente a la IA | Portal Gubernamental del Estado de Chihuahua"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "event_id": "05-6ee642ab868a61d8",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "La sonda Europa Clipper de la NASA sobrevuela la Tierra para coger impulso y poner por fin rumbo a Júpiter - Microsiervos",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "microsiervos.com",
+    "nmas.com.mx"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "La sonda Europa Clipper de la NASA sobrevuela la Tierra para coger impulso y poner por fin rumbo a Júpiter - Microsiervos",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX1B2Nnp1MjhqS0stUTRkYTEtLTFFZDh5S1ZZb1R4ang3eThzZGhBY3QtOVFpckZMdXRJUGdaWVFLc1pWX0JScVRKS19MV3JHVUFQa2pRSFMybjlCSFZKMjZlbHl4Yjd2MXMwbHh5WjlpQkpsellsekdEaGprbUxlZE5LOWN0bkloOERWWk00cDRjV25wZHotc1JjTUZNY0M1TF96cWhB?oc=5",
+      "domain": "microsiervos.com",
+      "publisher": "Microsiervos",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 04 Dec 2026 08:24:21 GMT",
+      "primary_hint": false,
+      "excerpt": "La sonda Europa Clipper de la NASA sobrevuela la Tierra para coger impulso y poner por fin rumbo a Júpiter Microsiervos"
+    },
+    {
+      "title": "Sonda Clipper de la NASA Regresa a la Tierra para Tomar Vuelo hacia Júpiter - N+",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMG5acU03RmRMcExpS20wQ1R5Y3M5eEt1UlpuVC14S2xoZkl2U0J3M1BsdzlpNjVtckxKbXlBT2x3WlB0QWpxZWhfTzRDR2JMMFFYUDRuWERQSC1pOENMTHYzYU8yQVhOSlAxc1hBeFd5bEZEMHRHMVRDYWg0dEZNOUdhVEhLZkZhLWZmUW11c05BU1JKSHNVdjhqWEtqaFE4cXc0aGt0aXRZalh5OWF3OEpfNEtrZ2Y0aVZtalVLZHY4MVVfQzNjcVlJcWt4UXVheGIwUWgyVQ?oc=5",
+      "domain": "nmas.com.mx",
+      "publisher": "N+",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 04 Dec 2026 01:26:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Sonda Clipper de la NASA Regresa a la Tierra para Tomar Vuelo hacia Júpiter N+"
+    }
+  ]
+}
