@@ -1,0 +1,42 @@
+{
+  "event_id": "06-200d8ac58db8b733",
+  "category": "ECONOMÍA",
+  "risk": "medium",
+  "canonical_title": "Banco Central paraguayo cifra en 1.900 millones de dólares déficit en el intervenido Ueno Bank - BioBioChile",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.44,
+  "primary_source_present": false,
+  "independent_domains": [
+    "biobiochile.cl",
+    "canal9.cl"
+  ],
+  "high_trust_domains": [
+    "biobiochile.cl"
+  ],
+  "article_count": 2,
+  "rank_signal": 0.56,
+  "sources": [
+    {
+      "title": "Banco Central paraguayo cifra en 1.900 millones de dólares déficit en el intervenido Ueno Bank - BioBioChile",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOTmRuUm5sU0NFMXZQaHFfYkVUaU8wZ1pKcnlmZ0l3bHpMOFJPVk9tR3dqSlVfN0dSMUdQcU1idGdEWFM3NFo4Q2x1SlhQZTBZMFYtQ2tYWFlwNFlQakJHbXFaN0hDblBCNG9tbzc3dU45WjZVQ3piQkk1N2lCa0ZYTU1EUlZLM0wxSWZTMzN0ZVo5cTBHOU50dTF1UUgwYTJhaTVMbl84NDdCNFNnQ1JFUXl2aHF3YUdoeFBxVUVZZ2ZXRnd2cnVERHptZ3ZkVkNxN2UyeXRUb0tsYXpRQlJxcEVnNm52ME9iVmg5dGU5dzZDWlA4UUVYMUZ6Uml0aEs5ZVhIMnE1Yw?oc=5",
+      "domain": "biobiochile.cl",
+      "publisher": "BioBioChile",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 04 Dec 2026 20:46:13 GMT",
+      "primary_hint": false,
+      "excerpt": "Banco Central paraguayo cifra en 1.900 millones de dólares déficit en el intervenido Ueno Bank BioBioChile"
+    },
+    {
+      "title": "El Banco Central de Paraguay estima en 1.900 millones de dólares el déficit de Ueno Bank intervenido - Canal 9 Bío Bío Televisión",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSm1Ba21hRExRd19yWTFiSVdnU2VzQWViZldtY3V4R2xSam9oVUlBamJ4Q0J0T0RlMnZvenJFYnlJMU01T0paajEyTWY3bnlSQlJQZ0RMMXlwYU5kLVgzQmRoYmZoTVpqZW5uRHVlTi1uNVcyTFJqUUEwbXBDSDlkZmN4Zm56VktIU25iaFA4eGNhMU95TmdSaUZ4T2gzQVBGaW53WVdfOUpVZk9DRU9oNGVPZ0RucVJUS002T1RTWlRFSWpqeVNhckJnZ1p0T3JzSTNZ?oc=5",
+      "domain": "canal9.cl",
+      "publisher": "Canal 9 Bío Bío Televisión",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 04 Dec 2026 21:24:08 GMT",
+      "primary_hint": false,
+      "excerpt": "El Banco Central de Paraguay estima en 1.900 millones de dólares el déficit de Ueno Bank intervenido Canal 9 Bío Bío Televisión"
+    }
+  ]
+}
