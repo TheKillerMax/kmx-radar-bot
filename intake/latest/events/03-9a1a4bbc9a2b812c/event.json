@@ -1,0 +1,40 @@
+{
+  "event_id": "03-9a1a4bbc9a2b812c",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Europa se plantea lanzar a sus propios astronautas en 2036: lo que de verdad se decide en Roma el 15 de diciembre - WWWhat's new",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "ecosistemastartup.com",
+    "wwwhatsnew.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "ESA: Europa estudia lanzar astronautas propios en 2036 - El Ecosistema Startup",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMTQ0TzA5R2oxVzVqdy1wSnRUX0NvMWV6UEJPSVEzVDhFVkZtcTZWTVNjeU1HSEN6TjRUSXlocGZkQk1HWVhGWFMydzFrbG9NOGVQeTNFdWRzWHBYQjRrbTBJdU5GTlFtYnl1WXl6TGlpQ2ppTnRlbVBVYVFLR2lsS2MxLWMxbGtNOTlwag?oc=5",
+      "domain": "ecosistemastartup.com",
+      "publisher": "El Ecosistema Startup",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 05 Dec 2026 19:21:29 GMT",
+      "primary_hint": false,
+      "excerpt": "ESA: Europa estudia lanzar astronautas propios en 2036 El Ecosistema Startup"
+    },
+    {
+      "title": "Europa se plantea lanzar a sus propios astronautas en 2036: lo que de verdad se decide en Roma el 15 de diciembre - WWWhat's new",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVmVJNVR6YXdtUkk2YVNhSl94X3FIZUNwcnFaRVVHY0FNXzhBczE2TXhiTEtsd2pNdExyOHZnSHlHMmVTcDJlNm9ydjdCNDdURmJKNFgwWWI4WmZCQ3I2LTNVa1JzeEFnTktkelZyUFdmQ0lpVE9qMUVNel9SMWcwTjVrWW4tazUxWWZNQl9DTHUxdw?oc=5",
+      "domain": "wwwhatsnew.com",
+      "publisher": "WWWhat's new",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 05 Dec 2026 19:33:46 GMT",
+      "primary_hint": false,
+      "excerpt": "Europa se plantea lanzar a sus propios astronautas en 2036: lo que de verdad se decide en Roma el 15 de diciembre WWWhat's new"
+    }
+  ]
+}

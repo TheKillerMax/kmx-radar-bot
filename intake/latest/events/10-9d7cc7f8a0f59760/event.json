@@ -1,0 +1,30 @@
+{
+  "event_id": "10-9d7cc7f8a0f59760",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Cuba denuncia la «violación del espacio aéreo» por una avioneta que sobrevoló La Habana - EFE - Agencia de noticias",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "efe.com"
+  ],
+  "high_trust_domains": [
+    "efe.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Cuba denuncia la «violación del espacio aéreo» por una avioneta que sobrevoló La Habana - EFE - Agencia de noticias",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNzIwMW84OE5pdS1YTjRkdGFjU0Uwamk1WXMxTkFjN1hzU2FHbkNQdm91UmFtc2ZWdXpiZ294NUl2N3pvY0prTEJTVlFheklKTTltam1KdU5nTEZNbzhNMjFkazdtWkpTejkzdDNLQW5NT1NpRG9ueXVXR2dfSDFVTlMyU2hmRnRzR05YbmNTSFB6Zm5hTUVIU0hIeFZkU09QcDdz?oc=5",
+      "domain": "efe.com",
+      "publisher": "EFE - Agencia de noticias",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 04 Dec 2026 21:12:36 GMT",
+      "primary_hint": false,
+      "excerpt": "Cuba denuncia la «violación del espacio aéreo» por una avioneta que sobrevoló La Habana EFE - Agencia de noticias Con un perro y cargado de panfletos y comida: la travesía del canadiense Steve Edwin Mylrea sobre el cielo de La Habana EL PAÍS De vuelos de propaganda a operaciones de rescate: las incursiones aéreas desde Florida hacia Cuba Telemundo Miami ‘Operación Palito de Carne’: panfletos antigubernamentales caen del cielo en La Habana The New York Times Una avioneta lanza panfletos sobre La Habana en los que pide elecciones libres Chicago Tribune"
+    }
+  ]
+}

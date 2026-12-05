@@ -1,0 +1,28 @@
+{
+  "event_id": "05-a3962db848f69049",
+  "category": "SALUD",
+  "risk": "high",
+  "canonical_title": "Alerta de retiro del mercado: Granola Oats & Honey with Toasted Coconut de KIND vendida en el condado de Washoe - Washoe Life (.gov)",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "washoelife.washoecounty.gov"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Alerta de retiro del mercado: Granola Oats & Honey with Toasted Coconut de KIND vendida en el condado de Washoe - Washoe Life (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNTFRGd1Mya0NwSVFPbTdyRmRDUVoySm5NN1VuQ2phY2xKRGdfeFRDaXVMb2ZjdzVXa1hkZnlrRDRKQWVJZGlGQU14QktZLVEwM2ZXQVBUSkt6dWNjeUpiOVhKWGxxT3BqVFAxUGFXS01zVXBZZGY3SGt4UTZfczFmWVNmN01sdWx3RU54YlMwLUQ2TlM0Q0hoQlhaTkZRWmNoRzFYWFZCNEYzSzZiU0hjZW0ydXVCQ0U1VUstZnNaTnpETjhVZlFQNWpsRHZBOXFxa2t2VThHc1U2TS1ueWR5azdaYjhsazVzMUV1Uk5vOWY3WnpFa09MbEEwQ2s2bzUx?oc=5",
+      "domain": "washoelife.washoecounty.gov",
+      "publisher": "Washoe Life (.gov)",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 05 Dec 2026 00:18:10 GMT",
+      "primary_hint": false,
+      "excerpt": "Alerta de retiro del mercado: Granola Oats & Honey with Toasted Coconut de KIND vendida en el condado de Washoe Washoe Life (.gov)"
+    }
+  ]
+}
