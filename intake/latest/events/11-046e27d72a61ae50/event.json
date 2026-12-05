@@ -1,0 +1,30 @@
+{
+  "event_id": "11-046e27d72a61ae50",
+  "category": "VERIFICACIÓN",
+  "risk": "medium",
+  "canonical_title": "Humanoid AI robot seeks to win over skeptical New Yorkers - AFP.com",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "afp.com"
+  ],
+  "high_trust_domains": [
+    "afp.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Humanoid AI robot seeks to win over skeptical New Yorkers - AFP.com",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE55SlUxR2NTS2lLbHN4RzJfRnI3M2pJOVE3VjJ0WFBFRjNZNEhWb3AxVHp5bGl0ZlRxYjVVWm5rQnhrejZwcXhBQVBqRQ?oc=5",
+      "domain": "afp.com",
+      "publisher": "AFP.com",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 04 Dec 2026 00:19:57 GMT",
+      "primary_hint": false,
+      "excerpt": "Humanoid AI robot seeks to win over skeptical New Yorkers AFP.com"
+    }
+  ]
+}

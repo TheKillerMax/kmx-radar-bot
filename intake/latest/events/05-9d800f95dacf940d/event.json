@@ -1,0 +1,28 @@
+{
+  "event_id": "05-9d800f95dacf940d",
+  "category": "SALUD",
+  "risk": "high",
+  "canonical_title": "Organismos internacionales lanzan proyecto PIVOT para anticipar amenazas sanitarias y fortalecer la prevención de futuras pandemias en América Latina y el Caribe - Pan American Health Organization (PAHO)",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "paho.org"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Organismos internacionales lanzan proyecto PIVOT para anticipar amenazas sanitarias y fortalecer la prevención de futuras pandemias en América Latina y el Caribe - Pan American Health Organization (PAHO)",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT0tsRmJXUVZwZnIzSU9qUFZ5NVZLVFAxWUE5RW1mSzdfZHBPazF4enotOEFYd2UxMDZyazBxbVlGUVZYdjNBX1hSdkZEdVVxbFVoQ0tPTWNwMkE1WkFNbjBqUGllZFBTWjRWMUpCTWZoUW1lSDJSalVENmdjVUtZaDBjVUc5X08tTTUzLUxNU0J2bkJKNm5hdVlkTDFEZmh0czBCd1J5RHhYdU95M3g5Z0drcG9idw?oc=5",
+      "domain": "paho.org",
+      "publisher": "Pan American Health Organization (PAHO)",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 04 Dec 2026 19:39:27 GMT",
+      "primary_hint": false,
+      "excerpt": "Organismos internacionales lanzan proyecto PIVOT para anticipar amenazas sanitarias y fortalecer la prevención de futuras pandemias en América Latina y el Caribe Pan American Health Organization (PAHO)"
+    }
+  ]
+}

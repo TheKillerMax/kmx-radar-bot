@@ -1,0 +1,30 @@
+{
+  "event_id": "10-dbf5ad36436bc29e",
+  "category": "VERIFICACIÓN",
+  "risk": "medium",
+  "canonical_title": "Verificación: Falta contexto a frase de expresidente AMLO sobre el control de los periódicos - Reuters",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "reuters.com"
+  ],
+  "high_trust_domains": [
+    "reuters.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Verificación: Falta contexto a frase de expresidente AMLO sobre el control de los periódicos - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUTBVTTdqcGNhOWo2Mk80dTRWZ1hkU1FVcGZaamZlOUlURnkwMVlzR0ExWFpnTGtjQU5fS2E0YWF3cWFkbUpWQkZoQThSaEQwVXAwRFZzNjZldTdKcUdwLV9icng3VDhpalVoUTkzTjhxYm01VWtxbHhPVjU1OG1xUHVrN29pcEVt?oc=5",
+      "domain": "reuters.com",
+      "publisher": "Reuters",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 04 Dec 2026 14:34:25 GMT",
+      "primary_hint": false,
+      "excerpt": "Verificación: Falta contexto a frase de expresidente AMLO sobre el control de los periódicos Reuters"
+    }
+  ]
+}

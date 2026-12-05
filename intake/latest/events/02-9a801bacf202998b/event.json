@@ -1,0 +1,52 @@
+{
+  "event_id": "02-9a801bacf202998b",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Un exempleado de la NASA roba una rueda de un vehículo lunar y la pone a la venta por 2.000 dólares en Facebook. - Vietnam.vn",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.495,
+  "primary_source_present": false,
+  "independent_domains": [
+    "nmas.com.mx",
+    "quintafuerza.mx",
+    "vietnam.vn"
+  ],
+  "high_trust_domains": [],
+  "article_count": 3,
+  "rank_signal": 0.6,
+  "sources": [
+    {
+      "title": "Un exempleado de la NASA roba una rueda de un vehículo lunar y la pone a la venta por 2.000 dólares en Facebook. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUGRkSkN2RmcxQ1pXOWpfTVV5dmJoYVdnRDkza2tZLXRneVNmckRGaTAzZk9yMEdDRnJnSUpLOEV0ZEk2dUMyemJfTDBPSk1rekczWDFQMUlVSjBvMEpHaDVoZkZFZExXeHh0M2k1cW96OHZNX1FBNjdmOHZ0czV2U2NDQ0Y4XzFiZGhHem5oNjJkelhaZFVBSW5iS2NQV2psSUtfYk5abS1STzQ?oc=5",
+      "domain": "vietnam.vn",
+      "publisher": "Vietnam.vn",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 05 Dec 2026 06:11:28 GMT",
+      "primary_hint": false,
+      "excerpt": "Un exempleado de la NASA roba una rueda de un vehículo lunar y la pone a la venta por 2.000 dólares en Facebook. Vietnam.vn"
+    },
+    {
+      "title": "Excontratista de la NASA roba una rueda de vehículo lunar y la pone en venta en Facebook - Quinta Fuerza",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRHktOUc0YktFY0Q0c28xQ3l2OGFqTFB5a0VmcEp6UDBobDBUN0JLNDcwX0ZINWI5c0dualRpSi1EQnBfS2QyMTY2VEh4VVhzUzZZSzlKUE9zNXpGN2JldEJTNy1kTXZucU10aTdRMlJMekJFX2xWb1k2Tlhsb09GcThvQUU2MTlxWlZwWTBSRktZeHBQMWw1UW1seElhbHJyRTVGM2R2aXdzZ29JWVV0aG9LX0RZSi1iSlE0?oc=5",
+      "domain": "quintafuerza.mx",
+      "publisher": "Quinta Fuerza",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 05 Dec 2026 04:43:20 GMT",
+      "primary_hint": false,
+      "excerpt": "Excontratista de la NASA roba una rueda de vehículo lunar y la pone en venta en Facebook Quinta Fuerza"
+    },
+    {
+      "title": "De la NASA a Marketplace: Excontratista Roba una Rueda de Vehículo Lunar y la Pone en Venta - N+",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZ0RjQlZ5ckJxMXFFcDhTa05iLW5fZkZxdGNDaEl4QmhZd0lSWlBXcS1RZEpiblpGeWRhbHN3UGZSVldkWmJUTDdPc3pIaHBxdU95ODRfcVhOUlh1U2pEZk1iY2F5ckphd2tpV3NZSkJWandUdUR1QU1qVV9yZ0UwNDhlcjNJN1JFYnB0eGVGbkUwU1Npc3N3bVQ4UWhyQnRoLVpncy1oaThUakl4NGx2YU9YN282aEI1M0VmZmF3b1AtcEFEc0FtNlJHd0F3VmN3Tmk5SWdhQzZtLTk4cEE?oc=5",
+      "domain": "nmas.com.mx",
+      "publisher": "N+",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 05 Dec 2026 00:28:00 GMT",
+      "primary_hint": false,
+      "excerpt": "De la NASA a Marketplace: Excontratista Roba una Rueda de Vehículo Lunar y la Pone en Venta N+"
+    }
+  ]
+}

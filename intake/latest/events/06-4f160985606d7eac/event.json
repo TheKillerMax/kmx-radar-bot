@@ -1,0 +1,28 @@
+{
+  "event_id": "06-4f160985606d7eac",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "M 6.4 - Fiji region",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "earthquake.usgs.gov"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "M 6.4 - Fiji region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm",
+      "domain": "earthquake.usgs.gov",
+      "publisher": "USGS Significant Earthquakes",
+      "language": "en",
+      "source_country": "",
+      "seen_at": "2026-12-05T06:20:42.988Z",
+      "primary_hint": true,
+      "excerpt": "PAGER - GREEN ShakeMap - II Time 2026-12-04 22:15:57 UTC 2026-12-04 22:15:57 UTC at epicenter Location 21.833°S 179.641°W Depth 571.00 km (354.80 mi)"
+    }
+  ]
+}
