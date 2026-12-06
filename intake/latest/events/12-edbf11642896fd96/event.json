@@ -1,0 +1,30 @@
+{
+  "event_id": "12-edbf11642896fd96",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "8 muertos, incluidos trabajadores extranjeros, tras una toma de rehenes en una mina canadiense en Pakistán - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "8 muertos, incluidos trabajadores extranjeros, tras una toma de rehenes en una mina canadiense en Pakistán - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOWYzR0xNZ2JrWEtMSGFMQXoxUTJraHBEaEVieFp4elc1Z3laWXNBY09XQ1JWdG1iaGQzNjhCLVNtTUd3VXRYWEVjQzFNeTV1ZTg5a3lvZTd5Nm9sREh6dzFpamIxX0pVazdvQmhwRDYxdmdKS2Qwb3RValhzTFNQYnJ4U1htb1RqSU5PYWJoRzRobnc?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 06 Dec 2026 05:10:00 GMT",
+      "primary_hint": false,
+      "excerpt": "8 muertos, incluidos trabajadores extranjeros, tras una toma de rehenes en una mina canadiense en Pakistán CNN en Español Empresa canadiense suspende operaciones en proyecto minero de Pakistán tras la muerte de 8 rehenes AP News Pakistán confirma muerte de perpetradores de ataque a campamento minero; mueren 8 de los rehenes Los Angeles Times Un grupo insurgente baluchí mata a ocho personas y toma decenas de rehenes en una mina en Pakistán EL PAÍS Ocho muertos, entre ellos tres extranjeros, en el asalto a una mina en Pakistán RFI"
+    }
+  ]
+}

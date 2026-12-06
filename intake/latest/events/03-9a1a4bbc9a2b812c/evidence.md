@@ -19,6 +19,6 @@ ESA: Europa estudia lanzar astronautas propios en 2036 El Ecosistema Startup
 ### Fuente 2: wwwhatsnew.com
 - URL: https://news.google.com/rss/articles/CBMikgFBVV95cUxOVmVJNVR6YXdtUkk2YVNhSl94X3FIZUNwcnFaRVVHY0FNXzhBczE2TXhiTEtsd2pNdExyOHZnSHlHMmVTcDJlNm9ydjdCNDdURmJKNFgwWWI4WmZCQ3I2LTNVa1JzeEFnTktkelZyUFdmQ0lpVE9qMUVNel9SMWcwTjVrWW4tazUxWWZNQl9DTHUxdw?oc=5
 - Título: Europa se plantea lanzar a sus propios astronautas en 2036: lo que de verdad se decide en Roma el 15 de diciembre - WWWhat's new
-- Fecha detectada: Sat, 05 Dec 2026 19:33:46 GMT
+- Fecha detectada: Sat, 05 Dec 2026 23:00:00 GMT
 
 Europa se plantea lanzar a sus propios astronautas en 2036: lo que de verdad se decide en Roma el 15 de diciembre WWWhat's new

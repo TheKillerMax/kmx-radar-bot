@@ -1,0 +1,30 @@
+{
+  "event_id": "08-901065f2a41d15b9",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Ejecutado por fusilamiento el autor de un tiroteo en una base militar de Estados Unidos - DW.com",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "dw.com"
+  ],
+  "high_trust_domains": [
+    "dw.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Ejecutado por fusilamiento el autor de un tiroteo en una base militar de Estados Unidos - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMWhvTEZRY3NLdVVGTVhPY1dxZUd3Q3N3Y3F4WjVRQlIwR1BVdEFfRzZNdlRsMzltUG82SVp6a0ZuUGRYNVdha2w2R1RHY1IwSDVyTjVONW1hLUpDVDJveWJZZ19UVmtHTU1KRlpKXzJjdkwtUGJEMFNSaEd0a1Jzd1pDNFdOSU9UQ0ZYUU5Ec21QQmxrc1BLcVhHOExZXzN3ajNBMmVn0gGmAUFVX3lxTE5sMmtGR3V6LTZYd2t0dk9yUkJST3JVd0d3ajhjMUJJV0pLb3NGWUhnanNBWGY3RDJkYk9wODM1N1JGZVkxQWk4S2QtRUlRdHAwdmYwZ0Z5eElqN0ktTTEyai1NQ0NWYWxUYWdkMlMxWVpyWFVFelhVUTNibkRiLVpjYmNpanlqX1p5cDFiNXFnekFoTHF1em01ZzY2cW9vdHVIelZzUlE?oc=5",
+      "domain": "dw.com",
+      "publisher": "DW.com",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 06 Dec 2026 06:09:47 GMT",
+      "primary_hint": false,
+      "excerpt": "Ejecutado por fusilamiento el autor de un tiroteo en una base militar de Estados Unidos DW.com El Ejército ejecuta a Nidal Hasan con un pelotón de fusilamiento en Fort Hood por la masacre que perpetró en esa base en 2009 Telemundo Incluso sin transmisión en vivo, ejecución militar de Hasan por matar a 13 es un evento mediático San Antonio Express-News Pelotón fusila al exmayor del Ejército de EEUU Nidal Hasan, quien mató a 13 personas en Fort Hood AP News Ejército de EU se prepara para fusilar a Nidal Hasan en Fort Hood por el asesinato de 13 personas Chicago Tribune"
+    }
+  ]
+}

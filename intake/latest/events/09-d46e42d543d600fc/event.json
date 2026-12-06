@@ -1,0 +1,30 @@
+{
+  "event_id": "09-d46e42d543d600fc",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Un niño de 12 años entre los tres menores acusados tras la muerte de un chef de Brooklyn por un brutal ataque en el metro - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Un niño de 12 años entre los tres menores acusados tras la muerte de un chef de Brooklyn por un brutal ataque en el metro - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcVRZaWRFRDJtQ0Nkc3l5cHRxRTZZYWwzR0tUX0xKa0tkd2RpajFZODNHMlhpRzVEb3M5RzlVOUtVSVNCYXBuWGhzN1g5aUZnbVpvTG9NQmtzdlNzZ3hnRGJydTJPX0hxUzBaQTczZG5jU2ZVNXk4ZS1wNW0yYzk1Ni02eHlpMHBDQVdqTy1jTGNnd1cwbkZz?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 06 Dec 2026 01:25:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Un niño de 12 años entre los tres menores acusados tras la muerte de un chef de Brooklyn por un brutal ataque en el metro CNN en Español Muere chef inmigrante chino tras ataque en metro de NY; entre los acusados hay un menor AP News “Honremos su vida”: colecta por chef que murió tras golpiza en el subway de Brooklyn se acerca a $3 millones Univision “Le pisoteó la cabeza”: muere chef de NYC tras presunta golpiza de menores en el metro Telemundo 52 Muere hombre que fue atacado en el metro de Nueva York tras una semana hospitalizado Telemundo"
+    }
+  ]
+}
