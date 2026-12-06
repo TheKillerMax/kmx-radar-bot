@@ -1,0 +1,30 @@
+{
+  "event_id": "10-ccfc1ca2cd4ab35e",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "¿Qué podrían hacer los demócratas en 2028 con respecto a la IA? - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "¿Qué podrían hacer los demócratas en 2028 con respecto a la IA? - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRHFrQ2swVi1zQjNtUHhPMlVYQVFXUE4tRVp5RF95OUZVNGhEOVJLRUYtaTlXVV8wUzhIdmVSbE5tY2VKUHJXOWlqbzlzaUl5bnJ0bGdUQmFhRmg1Y1JEX092UDdEUGRJZzV3eEZpNVFGTEhsVzRwcUptSE1vYmRoZ2hCMVRTTW5xekEtNTBVOV9qaGQyZUlXOFV1YXJ0c2M?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 06 Dec 2026 09:34:00 GMT",
+      "primary_hint": false,
+      "excerpt": "¿Qué podrían hacer los demócratas en 2028 con respecto a la IA? CNN en Español"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "event_id": "01-30c8156f1c31e65a",
+  "category": "MUNDO",
+  "risk": "high",
+  "canonical_title": "Illa reivindica el autogobierno y defiende el catalán en el Congreso durante el Día de la Constitución - El Triangle",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "diaridetarragona.com",
+    "eltriangle.eu"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Illa reivindica el catalán y el autogobierno en el Congreso - Diari de Tarragona",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZE1tZTRrbUpFaEJiYWxlcW04SUw2Tnktb3hGaGRRQnJHc25ZMmgzaHI4RTVINzFxemR6T21VLVlGRllRQ21vRG5LV0VNNnl5SDFBQUtybk9ORVNramp1dkNub2dSLVRScktnZTBlZy0zdHFETU4zRl9UM3ZYdW1PQUpSbGkzVll2dlJrOUZYdERiSlhhdVIxTmlrTHN1T2NKUXRCWDRCNNIBpwFBVV95cUxOZE1tZTRrbUpFaEJiYWxlcW04SUw2Tnktb3hGaGRRQnJHc25ZMmgzaHI4RTVINzFxemR6T21VLVlGRllRQ21vRG5LV0VNNnl5SDFBQUtybk9ORVNramp1dkNub2dSLVRScktnZTBlZy0zdHFETU4zRl9UM3ZYdW1PQUpSbGkzVll2dlJrOUZYdERiSlhhdVIxTmlrTHN1T2NKUXRCWDRCNA?oc=5",
+      "domain": "diaridetarragona.com",
+      "publisher": "Diari de Tarragona",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 06 Dec 2026 19:42:56 GMT",
+      "primary_hint": false,
+      "excerpt": "Illa reivindica el catalán y el autogobierno en el Congreso Diari de Tarragona"
+    },
+    {
+      "title": "Illa reivindica el autogobierno y defiende el catalán en el Congreso durante el Día de la Constitución - El Triangle",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUjlRT3M0b050Zy1BdnIxNFpzbXRTdzZoa3ZDc1N2TVBicjBrZ3d1aDJEYnZTZnV2Q2tJQ2gtT09Jem54RWEtSmtMdkxfd0Y3Q3B1V2ZkY1lpTHdEM1djelJPT2ZleDVlTW1idEc3RTJwOGY0NWdFUHgzOGhWUXdKbWlNWVFzaTRhU0dZVlFKbTR2Ynl5Z0l5UnlkdGJhQ2tYZFRXS0hPV0QyVW5OOVhTcmU4MlpqRU9YdEthckJ6b0xyREJsNTk5a3VwVjBrRFpHSUNubEc3UnVYNTg?oc=5",
+      "domain": "eltriangle.eu",
+      "publisher": "El Triangle",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 06 Dec 2026 12:12:26 GMT",
+      "primary_hint": false,
+      "excerpt": "Illa reivindica el autogobierno y defiende el catalán en el Congreso durante el Día de la Constitución El Triangle"
+    }
+  ]
+}
