@@ -1,0 +1,30 @@
+{
+  "event_id": "10-7850d8f08fb76d2e",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "El piloto que voló sobre Cuba está desaparecido tras estrellarse en Florida - EL PAÍS",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "elpais.com"
+  ],
+  "high_trust_domains": [
+    "elpais.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "El piloto que voló sobre Cuba está desaparecido tras estrellarse en Florida - EL PAÍS",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSEZYMzFtUllrZy1zMnRGYzhSRVU4NlVCQ2F1N0R4cmVvcHhEZ3JyX3N3ME80NW92R2I4ZVhHcTYwVU5FdHlRZnktSjkzaE5HNEV3Z2tGUnJCN1NZNXhadDg1THU4ell0TDV3dHV0QnRFWWxFSDZzQUZPVVlwZGJMOVFLWDVWM0I4aWx1Ym5HbUVQeldqRVBiU0dpWERSc1NsNUZyZk5lV0dTSDBXQlZWb1VLWdIBxwFBVV95cUxPU1JxanIzM3JDOGJMOVlRSktGZEhhNWkyRnltMDJXejNvUWNkam8zNFF5NURHM09UalZiRG1NdHM1OEUtZlJIVDBrdWlUTWpYNFFlM3RhdlFVQmEyV0dlMXhqeHNHNmMxMjM2YkZ2MFd4NDRyWHhSNWFHZmJaUDBXN0RiTlRUZWpVV2lsRE9LRWdSd2wwTlhNVU9CTzRjQldGa1dYbUhqTVhQRTAxVUhvSkxmZ1BiQ2hLLUNXLTVOY18xZnZlejNV?oc=5",
+      "domain": "elpais.com",
+      "publisher": "EL PAÍS",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 07 Dec 2026 01:17:13 GMT",
+      "primary_hint": false,
+      "excerpt": "El piloto que voló sobre Cuba está desaparecido tras estrellarse en Florida EL PAÍS Piloto canadiense que lanzó panfletos sobre La Habana parece haber retomado el vuelo mientras aumentan las interrogantes WPLG Local 10 Piloto que sobrevoló Cuba está desaparecido tras estrellarse en los Everglades El Nuevo Herald “Estamos vivos y bien”: el piloto que sobrevoló Cuba reaparece en redes sociales tras ser reportado como desaparecido Univision Un piloto canadiense lanzó panfletos sobre La Habana en los que pide elecciones libres Midland Daily News"
+    }
+  ]
+}

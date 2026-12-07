@@ -1,0 +1,52 @@
+{
+  "event_id": "01-5bb8fa3374dc8306",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "La NASA publicará las primeras imágenes del telescopio espacial Nancy Grace Roman - Yahoo",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.495,
+  "primary_source_present": false,
+  "independent_domains": [
+    "es-us.noticias.yahoo.com",
+    "es.tradingview.com",
+    "karlobag.eu"
+  ],
+  "high_trust_domains": [],
+  "article_count": 3,
+  "rank_signal": 0.6,
+  "sources": [
+    {
+      "title": "La NASA publicará las primeras imágenes del telescopio espacial Nancy Grace Roman - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcGluZkxra0E5UzE0dTFDNDNlYldXM1RIWFZtempkTml3bktIQm1ZQ1R0d2M2U1UtQW4zN1RoM3NScER2cWR1ay05Q21uNzk1N250Mkl2dUxZN2hnX3JSZ3U4aE5NRE9jd1FUMzVsMFpwN3JLTDlFMEl1cS1ndVJSQUZFM1hKZ2pxMkJDWlUzY3RrWTZ6VE0weE1oX2xTYzdBbFRF?oc=5",
+      "domain": "es-us.noticias.yahoo.com",
+      "publisher": "Yahoo",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 07 Dec 2026 11:28:36 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA publicará las primeras imágenes del telescopio espacial Nancy Grace Roman Yahoo"
+    },
+    {
+      "title": "La NASA presenta las primeras imágenes del telescopio Roman - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSFhwY01nckJFSE44d1ZkTEw1NnZKckdELXFnSG9aRGJ3cUtFdkVmWndyWkJlWHRrVHBzbUNVOHZ6anF6WVpEb3ZaMlpHS3RCVVdFaUZYZ25iazZYOWZ0T18wNTRYcE01dnN3Z0Fkb1R3b2xwZzhmUU9EbzA3UzZUN2lvTHpxZlNfTkZBX0Z3YmZPRU1wUEZMakdtQ0Z2S0tuSEFhbFZJZ3VJM0hDaS0tVGVpSHFyaXZJdy1wQ093?oc=5",
+      "domain": "karlobag.eu",
+      "publisher": "KarloBag.eu",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 07 Dec 2026 08:01:31 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA presenta las primeras imágenes del telescopio Roman KarloBag.eu"
+    },
+    {
+      "title": "La NASA publicará las primeras imágenes del telescopio espacial Nancy Grace Roman - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OdjRoaUlmMlNfbGZrZlZIalB5N25DbXlaUldUMXhnWGNYSHRIcDkydl9LbjItSlF1QVQ5bHExYmpBYUtORW9vYjRPVVNIVVNQLTdpMFFPbmFmby1aZ19WVi1xSUwzVjZRTEJVb3JJWWdzWFJhemhN?oc=5",
+      "domain": "es.tradingview.com",
+      "publisher": "TradingView",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 07 Dec 2026 11:27:23 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA publicará las primeras imágenes del telescopio espacial Nancy Grace Roman TradingView"
+    }
+  ]
+}
