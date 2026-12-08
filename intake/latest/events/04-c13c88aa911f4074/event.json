@@ -1,0 +1,40 @@
+{
+  "event_id": "04-c13c88aa911f4074",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Lionel Messi: “Me costó muchísimo volver a encontrar esa alegría que siempre tuve jugando” - Yahoo",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "elgrafico.com",
+    "es-us.noticias.yahoo.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Lionel Messi: “Me costó muchísimo volver a encontrar esa alegría que siempre tuve jugando” - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGZDRHVZRjBLLWJ6VWhESWJTTXRsNU8xSU4yUDh2RXFtQ29CdXRYckt3YmdBZ2RvWjhkNjhsOEJvTi1JMzlsZ0NKSk1uSFMza3dXcVpfQnhIdWVKc0Q0OEwtaGJjejBSWEJtMGh0Vzh1S0dFRzRqLXNXMEU2a1hPYkhiRXZXRzdYdVEwWFZpVjIwTkpYZThvMUY5d3RxeVA4OVZxbg?oc=5",
+      "domain": "es-us.noticias.yahoo.com",
+      "publisher": "Yahoo",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 08 Dec 2026 01:15:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Lionel Messi: “Me costó muchísimo volver a encontrar esa alegría que siempre tuve jugando” Yahoo"
+    },
+    {
+      "title": "\"Me costó muchísimo volver a encontrar esa felicidad\": Messi - El Gráfico",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ0NJLTlFcHpraWwwOE9RTW5WemVtXzhlc0lFY3BzaFVSUXpacEFsN0NITW1EMkVmbHpBeGc3bkNmRGpIZWNubzhuRFhXZm5BdnRycXFTVHJLc1dwZ1A4MUw1NHZxSFJzU1h3dlN6NGltOGpIcVdEaGxSdDRxby1uZ2FVTUNJTFNGQzFxNXoyTE9NQjV2RUZ2S21EUmNNODVqazExVURPMHJ2YnF0dHc?oc=5",
+      "domain": "elgrafico.com",
+      "publisher": "El Gráfico",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 08 Dec 2026 01:33:00 GMT",
+      "primary_hint": false,
+      "excerpt": "\"Me costó muchísimo volver a encontrar esa felicidad\": Messi El Gráfico"
+    }
+  ]
+}

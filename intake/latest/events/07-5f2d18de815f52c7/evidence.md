@@ -1,0 +1,24 @@
+# La NASA revela primera imagen panorámica del universo: fue captada por el telescopio espacial Roman cuyos hallazgos nunca habían sido difundidos - NTN24
+
+- Categoría: CIENCIA
+- Riesgo: low
+- Estado de entrada: SIN CONFIRMAR
+- Nota: este estado es solo una señal automática de entrada; ChatGPT debe verificar de nuevo.
+- Dominios independientes detectados: 2
+- Fuente primaria detectada: no
+
+## Evidencia recopilada
+
+### Fuente 1: ntn24.com
+- URL: https://news.google.com/rss/articles/CBMiqgJBVV95cUxNd2pfanVlWmdOMlVDem1Oa0d4bC1meFMtWUdRSmxlTXpCQzh6Z0VoTTFiRXpnTFptSVZYSkYyWnIwNFc3SUZnMHBHVXFtSEpSZEN0Rmh1a1pVM0ZlRU5DYm1acHBob2V5Z3dhOUE4ZDFrVnpFVEUxY0tvME8tcktNcGhxYlVYM0FiNUJHenAxMnctN0VJNGJsMWVMbVdFRlpaeHB6SjVlV3ZRQ3VJTXAyMnB3Y0JhQTBhMzJQYTNaNHJSSFVsaEM0QVBoWVJuWVU3S0h2bEJ0WnFmX2VoY0N3SF8yV1RmZjhPX2pKaXVvWTA4emhmV1IzR0JfZnZOMlVhZ3o2WTg5OFVLQ0FWVkNGdmIzSTF3SW5yQVhBZl83NkZLeGkyOEp3WVR30gGqAkFVX3lxTFA0NV9TaUIyTm1pWVV6RXpCZE94NHRrLWstYjRvNTQtNS1NdzdUa1BDcm5pQXFrM2tUUnI0SVVXbzgzSkpMV1lhWEhYMjhyb2dtUjNWOGVXelpLUElLZlE0TTRsRmNlME5Vc0JSTURaRmRRek9weTg1M0MyTFpNSjlScHpoazg2NFdtdnFPaW1aR0lDMzVXTHFONm9mZ2E4TGtTeGdJTnc1SjhZVzZmelg0ck1lT1pGSF84Rk5mZjVQXzNac1VLdEVhZlVlZWx0ckdsaHl4QzNOMGd3bGFfYWRNUEd1Z2wtYlJiNE0ycks5RGJha3FRdkpXQWR2MlREa2dYYjhkd05nLTZUdEdid2xlaUVkblhjUHpVMWlFOThITk5rcnc0b2FzMFE?oc=5
+- Título: La NASA revela primera imagen panorámica del universo: fue captada por el telescopio espacial Roman cuyos hallazgos nunca habían sido difundidos - NTN24
+- Fecha detectada: Mon, 07 Dec 2026 21:11:35 GMT
+
+La NASA revela primera imagen panorámica del universo: fue captada por el telescopio espacial Roman cuyos hallazgos nunca habían sido difundidos NTN24
+
+### Fuente 2: eluniverso.com
+- URL: https://news.google.com/rss/articles/CBMi2wFBVV95cUxPa2JvT1c4cUVzdVIzNVVObnEyTjZ0cjF2NUo2MkVjeDFXVG9pV0xNb2MyaXZlcUU0elM0LW5RMktpSzJtNm5kM1dKQUdVLTBKVU9VX2NJQkZ5aU5QMHZFTnhzRmJSeG1jNFB0em10RGVJUjNMR2lSSXo4S2phVUdaTXpPVWF2S1AzaHl6U0dzMFd0Z25lUWtFNFFGWUpacUFfWmZ6ZExrSDJlNzhCR3VPNnZ2VHhteDVjQnlOSXFXQmIwRU51cmV0cTBnZ2FCYUxpc1l2bEJhX1gxSTjSAe8BQVVfeXFMTmdXLTFpZGp6ZTZEQXgzc0FTeE80OW13SHZmUk9KUG5qVTdEQ1duWUxPQVdZMktOZlBtRHdWWGpzVnZIMW10LWxZbklLQ3A4bV9WekRpMU1WeDVYSjE4WDlSeF9wTS1TLXFCaWMtQ09qemdBTmlILXR3OENjX0NNMDBIaXo1UkVGa2hSSUpXZ3V0S21ERHJhUFVpQk56LWFCMTBXdkpJZmJ0RDF0MU5jZjg4T19qUkE5S0ljem9HQnVIRE9UdzQxUnJYMlBJbWR2MS02ZWMzeFFCM1Z5d1QxYXRGTE9xLXhBcnp4SEJWanM?oc=5
+- Título: El telescopio Roman de la NASA revela una panorámica del universo sin precedentes - El Universo
+- Fecha detectada: Mon, 07 Dec 2026 21:31:00 GMT
+
+El telescopio Roman de la NASA revela una panorámica del universo sin precedentes El Universo
