@@ -1,0 +1,52 @@
+{
+  "event_id": "03-b44b72361c6a80f1",
+  "category": "ECONOMÍA",
+  "risk": "medium",
+  "canonical_title": "BCP adjudica activos y pasivos de Ueno Bank a diez entidades financieras - La Nación",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.495,
+  "primary_source_present": false,
+  "independent_domains": [
+    "lanacion.com.py",
+    "masencarnacion.com",
+    "rcc.com.py"
+  ],
+  "high_trust_domains": [],
+  "article_count": 3,
+  "rank_signal": 0.6,
+  "sources": [
+    {
+      "title": "BCP adjudica activos y pasivos de Ueno Bank a diez entidades financieras - La Nación",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRHVrT3hPRnZETFFLRzRwVmZVR0ZGXzZ1QVl5R19RRVBpd0RhcnJtOWxobS1heVBZUkpvNnNzdWc2YjdlaDR3S1Z1S1BMeXgzUGJVbTNUM2dWcGNBMWdFc1JOc2xEUWctTkRBOENjMWwwcF93aEF3dEoxZUxXaHVncW9JeW1mOU8tZHVhNnVGUkRDempFTV9YcU1ibEhzbFNweTZ3ZXd4UEZsaUthcHY2cV9yU3RtalgwQV9RMVZn?oc=5",
+      "domain": "lanacion.com.py",
+      "publisher": "La Nación",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 08 Dec 2026 18:55:04 GMT",
+      "primary_hint": false,
+      "excerpt": "BCP adjudica activos y pasivos de Ueno Bank a diez entidades financieras La Nación"
+    },
+    {
+      "title": "Ueno Bank: BCP adjudica activos y depósitos por US$ 213 millones a 10 entidades financieras - Red Chaqueña de Comunicaciones",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRk1IVkFTZGxwTkFwc2dzamUwRzZqVTRCOV9VUDhwdUFEdHN4LWNKZU0xNk9LWmg0MmhOdmhwbzBRWWZaaTJ2b3JuUUx1MHhyaFpxQnNUM3dIOW14ZnpJaG4tSVZ4XzhNX1g4N25pNFlDYkd6c2R5RERQY3NrcUtvSS02YWV2UWtDakxKeVp3NmtuUGZuMENkOGlYSUF4bmhqaDFocW12MXRScmRLZU5OdVFGVjNrY2tOeVHSAb8BQVVfeXFMTUpuaGN5NmY4WmF0SlF4ei1iVGxDbTdMN1Q3THc4cVpQMmpoSWNXLWZfaWttVEQ3c20tUEdUd1drWVh2T3U5NlFKZGVLdjJZRklMbWFNcFVPME5Wa1c2RklKMFpubF9wQVpLQUhzVm5Oc29PTHVhUGMwV0RaVmhHcHZGUXdVN2VTOC1EMmVpOEZSendlVG9UVXQxQUlfU1pLRDhmZzhFTi1hTXg2c3lYN2Z4X0paVXpaWGpGWFZsYnc?oc=5",
+      "domain": "rcc.com.py",
+      "publisher": "Red Chaqueña de Comunicaciones",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 08 Dec 2026 14:48:52 GMT",
+      "primary_hint": false,
+      "excerpt": "Ueno Bank: BCP adjudica activos y depósitos por US$ 213 millones a 10 entidades financieras Red Chaqueña de Comunicaciones"
+    },
+    {
+      "title": "Diez entidades absorben activos y pasivos de Ueno Bank tras primera adjudicación del BCP - Más Encarnación",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX05OZHQtVUxlNHRYRG5ickxEYjZ4YmUtUFJHZzBqTC1mb05ESWVmTHMta3hhZnBJUXZnWnFQTjlPSzlQckFLNF9SU3l3WlVsNU5MWGNTd1YzamFYendHR1J5MmhSU2dJODRpWGY0YUdRTDBLREF3azF6cnJUay1WWkNYZlB6UGM2eG03c3VhYVhCRzAtZmNTS0FEZS1YZGFnNUdFWFQ0eTg1RFA3TXVaUFI3Ri1oUk5jelZ4czJLYU9FZ1FfSjVR?oc=5",
+      "domain": "masencarnacion.com",
+      "publisher": "Más Encarnación",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 08 Dec 2026 11:01:32 GMT",
+      "primary_hint": false,
+      "excerpt": "Diez entidades absorben activos y pasivos de Ueno Bank tras primera adjudicación del BCP Más Encarnación"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "event_id": "10-c81abd1f90c71cdb",
+  "category": "MUNDO",
+  "risk": "high",
+  "canonical_title": "U.S. House of Representatives Introduces Legislation to Extend Federal Funding and Avert Government Shutdown - Puerto Rico Federal Affairs Administration (.gov)",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "prfaa.pr.gov"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "U.S. House of Representatives Introduces Legislation to Extend Federal Funding and Avert Government Shutdown - Puerto Rico Federal Affairs Administration (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNmNtdHNIVDhGX21CclIxQTZNWE1adjloLTMtWTBRbUJzVmhzY2VzSm9yc3BHVHBIc2k5c1QyZVNaOVkybDZDM0xxUlRHQnVvdFVaalVoQkNjWmljeF9Dck5lVXRpNVluOTk4MHhYZTZtV21CNkc4R2had21IWHRTSGh0X0hmZkdSbGs2SUhLcXhvSFRuWDRPOXNhdkwzeFNVQkJPb1JIbGYwdnFKTDBwWUNJQVVBQnlaV0ZVdERPTGxfNktmMUdmbFNIZ09STlU4RTJHVUhIUGQya0xVYXNPdGJEQzFoMHhPTVE?oc=5",
+      "domain": "prfaa.pr.gov",
+      "publisher": "Puerto Rico Federal Affairs Administration (.gov)",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 08 Dec 2026 20:06:13 GMT",
+      "primary_hint": false,
+      "excerpt": "U.S. House of Representatives Introduces Legislation to Extend Federal Funding and Avert Government Shutdown Puerto Rico Federal Affairs Administration (.gov)"
+    }
+  ]
+}

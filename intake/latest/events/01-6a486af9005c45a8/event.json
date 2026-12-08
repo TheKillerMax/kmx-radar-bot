@@ -1,0 +1,162 @@
+{
+  "event_id": "01-6a486af9005c45a8",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "La NASA comparte las primeras imágenes del telescopio espacial Nancy Grace Roman - Yahoo",
+  "intake_status": "CORROBORADO",
+  "verification_signal": 0.92,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com",
+    "es-us.noticias.yahoo.com",
+    "facebook.com",
+    "fomoera.com",
+    "france24.com",
+    "rfi.fr",
+    "rtve.es",
+    "senalcolombia.tv",
+    "tecnogeek.com",
+    "telemundodallas.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com",
+    "france24.com",
+    "rtve.es"
+  ],
+  "article_count": 16,
+  "rank_signal": 1.29,
+  "sources": [
+    {
+      "title": "La NASA presenta las primeras imágenes de su telescopio Roman: una nueva ventana al universo - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNDdpZ215c0UzVDBKRjlSLW42b0k3eXRtZXRUQlFrbm9qcllmOXRTdXhSTV9QVWZFMlFCejFrV3B6dmFKck1tbXVsbjJwWjJWNi1rWkdRUmx3ZXBac1ZEa0ZEdkJHcFU1SFhZcDg5aG92RGlsb2hkTGpTQ2pvQ3Ixak9aNWVDQnQwb1R4UGhCRXZTc3hOTWY4STRDRQ?oc=5",
+      "domain": "es-us.noticias.yahoo.com",
+      "publisher": "Yahoo",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 08 Dec 2026 13:18:09 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA presenta las primeras imágenes de su telescopio Roman: una nueva ventana al universo Yahoo"
+    },
+    {
+      "title": "La NASA revela las impresionantes primeras imágenes del telescopio Roman - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZzYyVktzWTlBcW4yMXI2R0tmcGR3Z1ZVZXJoeXVOTmxTaVNycnRDYkRDRXVKWkVzbDRpX2V3UFVEbXdyZzhJNFk3WlNZSGVLRWoxYVRYTVRCTTMydDREaTlZRTk0cURKZnB1eWt2SG9xLThnMW1vQmVHWWxjZUQ4X3FVanZVTWRNS3lSSjZZd0R5ZHozeUNHMWhxNC1NZDFFYW84?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 08 Dec 2026 12:47:18 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA revela las impresionantes primeras imágenes del telescopio Roman CNN en Español"
+    },
+    {
+      "title": "“Nada menos que mágicas” las primeras imágenes del telescopio Roman de la NASA - Telemundo Dallas",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSmZ3VWhZaFlSYmNPb0N6ODZCZHpFWVRpbEY5TnAwRmRKdllQcWJzdVh0N21sTXhzN3FoQVVfX2VJRXJncDEyanNTQUUtejAxLURfVzBxelBZbmdXb2d4ejZOZ1JkQ3ZrSU9RalRWdDZ4YUd1N3JwZVd6RXVPS2RFa1hQcVFDWWFfMV9IMzEyOFk3MnNnMFNqaWhqNWNpVWRDRGNoU21R0gGmAUFVX3lxTFBKZndVaFloWVJiY09vQ3o4NkJkekVZVGlsRjlOcDBGZEp2WVBxYnN1WHQ3bWxNeHM3cWhBVV9fZUlFcmdwMTJqc1NBRS16MDEtRF9XMHF6UFluZ1dvZ3h6Nk5nUmRDdmtJT1FqVFZ0NnhhR3U3cnBlV3pFdU9LZEVrWFBxUUNZYV8xX0gzMTI4WTcyc2cwU2ppaGo1Y2lVZENEY2hTbVE?oc=5",
+      "domain": "telemundodallas.com",
+      "publisher": "Telemundo Dallas",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 08 Dec 2026 03:43:51 GMT",
+      "primary_hint": false,
+      "excerpt": "“Nada menos que mágicas” las primeras imágenes del telescopio Roman de la NASA Telemundo Dallas"
+    },
+    {
+      "title": "La NASA comparte las primeras imágenes del telescopio espacial Nancy Grace Roman - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYTB4c2pKby1ZTG5hanpqUXRIekhZMFdhUU84YTlTcXhFOU5hTGZneTZ4Rk9Ha0g2LVpZYUxTcl9EbE1yRFRIYmtHQ0Jha0dLRnFoQnNHeG9NYW4xazY0bGhnVTIwVkREeXBkdGp5Rnh5cG42OGlVQzM2bXRfV3FEWEtGbXZjalVXc1NxMTRaRnE5R1JZdU9ZVlE5WQ?oc=5",
+      "domain": "es-us.noticias.yahoo.com",
+      "publisher": "Yahoo",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 08 Dec 2026 11:30:00 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA comparte las primeras imágenes del telescopio espacial Nancy Grace Roman Yahoo"
+    },
+    {
+      "title": "🌠☄️ La NASA presenta las primeras imágenes de su nuevo observatorio insignia, el Telescopio Espacial Nancy Grace Roman, que ofrece impresionantes vistas de distintos rincones del universo.\n\nEntre las imágenes destacan el bullicioso centro de nuestra Vía Láctea y espectaculares panorámicas de galaxias cercanas y otras ubicadas a enormes distancias de la Tierra. Estas capturas permiten apreciar el potencial del telescopio para explorar el cosmos y ampliar nuestro conocimiento del universo. 🌌 \n\n📷: Reuters - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMDVtcUI2dUl3S1RETXpGa25QWmdVOWRSRmRWYjBKUDBQUi04clNuOEdnLWNIcXB3Q1NfdTJMdTRCaUswa0QzRExHUU1HZHVfaGtnV3liazdqMXc3SW9OeWEySnlBdElxeURQVkhEZ2JDVUU3cFczZ2J5LXZ4THk0WWxYOGI2UjQwQVUwRHFmQnBLdHNpaUFsRkFxUUJvU3psU2N0dkh3eHpXWjc0WlFhbEZteEREX211MEp3REVXUFhiU1otcGg2VmdsYXBVT1cyS05LZVBSWVRxQ1ZBQm1EUHV6U0NfdW1JdGRfUQ?oc=5",
+      "domain": "facebook.com",
+      "publisher": "Facebook",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 08 Dec 2026 18:39:48 GMT",
+      "primary_hint": false,
+      "excerpt": "🌠☄️ La NASA presenta las primeras imágenes de su nuevo observatorio insignia, el Telescopio Espacial Nancy Grace Roman, que ofrece impresionantes vistas de distintos rincones del universo.\n\nEntre las imágenes destacan el bullicioso centro de nuestra Vía Láctea y espectaculares panorámicas de galaxias cercanas y otras ubicadas a enormes distancias de la Tierra. Estas capturas permiten apreciar el potencial del telescopio para explorar el cosmos y ampliar nuestro conocimiento del universo. 🌌 \n\n📷: Reuters Facebook"
+    },
+    {
+      "title": "NASA presenta las primeras imágenes del telescopio Roman, que muestran la inmensidad del universo - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ2kwZzY5Ujk3WnBId1ZnbGdMRHZYam5UVUh2WjVDeHNuTlpFMGhVSkpXbHJFTWRrdDlLczRuWVlLd0dlV3V6YjVPQkZsaWhRRmJpVlQ2MlFtWmptTmhwdTdFQzZLNFhFZnBMX3dwemptWG9hLUc2NlktV2ZpNjN5cy01TnQzamhrcVViZUgtaGdCRnhSSzc1bTgzNA?oc=5",
+      "domain": "es-us.noticias.yahoo.com",
+      "publisher": "Yahoo",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 08 Dec 2026 05:01:00 GMT",
+      "primary_hint": false,
+      "excerpt": "NASA presenta las primeras imágenes del telescopio Roman, que muestran la inmensidad del universo Yahoo"
+    },
+    {
+      "title": "\"Mágicas\": la NASA revela las primeras imágenes del telescopio Roman - RFI",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOWF6NC0yMTBGeHdqVFpsd3VmT1VudFJpZEtwR29EbWR2NnRRNUhBUDVEREhwSWVkZFVfRGNyYzk4YllidTRiM0dfYjV1UlNUVTY5bGZkQ2NyTjY3MHEtRnBhTmVTMmZYTkIybllUbGM4N1prbklfLWFvMUFlZF9WQmVfR1BkTGxSTkMzNi1PODYzeW9EVmVybUhrNEF0ZUtyUElsNFlpUk44WWNaNmdnUDBoMy1paUpDaGVkaU9TV0Rudw?oc=5",
+      "domain": "rfi.fr",
+      "publisher": "RFI",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 08 Dec 2026 10:51:55 GMT",
+      "primary_hint": false,
+      "excerpt": "\"Mágicas\": la NASA revela las primeras imágenes del telescopio Roman RFI"
+    },
+    {
+      "title": "La NASA revela las primeras imágenes del telescopio espacial Roman - https://fomoera.com/",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lSk9ZQ25lb05JTldZUW5IN0NiS3ByeXNHVU5ROVpSU19pOGt0ajkyQV9MUzdkbHMwZl9OY0dBNUk0ZklVZTFNeW5ham5FVFYycUZmTy1LTGxPcTJtbGc?oc=5",
+      "domain": "fomoera.com",
+      "publisher": "https://fomoera.com/",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 08 Dec 2026 10:40:00 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA revela las primeras imágenes del telescopio espacial Roman https://fomoera.com/"
+    },
+    {
+      "title": "La NASA publica las primeras imágenes del telescopio Roman del “universo invisible” - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaUxtUjVEU0VrYlpTbTNaZmF4eXQ2cjVJU0c3TXpnLVdWTF9Nb0FtYk5PcHVuUGptY3ZVR0MzSGlWa0M0WWx0LVNsdVE3Z2g5cHpmUW42VWNzTEdGOVItZ0hZeWlNLVg4R1hVblFnXzNvdXBEcW1vdVpncEFJdWR1c1pBMzQwNzBNMGlPdDQyVTQtbkxr?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 08 Dec 2026 02:23:00 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA publica las primeras imágenes del telescopio Roman del “universo invisible” CNN en Español"
+    },
+    {
+      "title": "La NASA abre una nueva ventana al universo con su telescopio espacial Nancy Grace Roman - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU3pJak96SHdWVTlxaEpJdDJ5YUF1ZjVqeTRhaFh4MGdITFdnMjRxeU0temZOWUxqVXdybDZzcW54Q2hqOFBuNGxtMmd4VEt2MjNiRDA5OEhmVGhHbnRYazRZcFJiZWJpOXRqRTZuMFZzcHNJdFJBT09WSXJoLWlZSnY2MkUxTG5YNjNpLTR3?oc=5",
+      "domain": "es-us.noticias.yahoo.com",
+      "publisher": "Yahoo",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 08 Dec 2026 05:30:00 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA abre una nueva ventana al universo con su telescopio espacial Nancy Grace Roman Yahoo"
+    },
+    {
+      "title": "La NASA revela las primeras imágenes captadas por el telescopio Roman: una \"mina de oro\" para explorar el universo - RTVE.es",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbUJzd3R5TXBGSF9tNUN4RGkwVGhlcERYZ3UwVVpXTldTTVhsWldjdVZPMV9qQXJ1blg5RWhFcDFQOTUwNFNwdERfQWxxWVlvS3dMRDV5b3RhRXFjMkhEYVhoUE5ia0otbmxEZllQeU5WVFQwY2V1NmUyVVh0QThGTGJUVy1mWFR4elBSTWw3bTkxb3ZwOUVLS1QyMVVYTjd1a0N3?oc=5",
+      "domain": "rtve.es",
+      "publisher": "RTVE.es",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 08 Dec 2026 19:10:29 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA revela las primeras imágenes captadas por el telescopio Roman: una \"mina de oro\" para explorar el universo RTVE.es"
+    },
+    {
+      "title": "🌌🪐 La NASA difunde las primeras imágenes obtenidas por el telescopio espacial Nancy Grace Roman, que fue lanzado en agosto, y que ofrecen una visión panorámica del universo con un alcance superior al de cualquier otro observatorio espacial\n\n👉 Muestra vistas de galaxias, nebulosas y regiones del cosmos, incluido el centro de la Vía Láctea, en un hito para la exploración astronómica\n\n🎥Agencia EFE\n\n#NASA #Espacio #Astronautas #Descubrimiento #Naveespacial - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNmpabXNVdlI3TFVDUzhxeHN6MFJqUWhnS2JjdWkxa0pPa2NjTXZMX0k3UHJOTjFMUGhwUk1PUFRoQ1ltNWVPRXZMX3RKcVI1U2FSanV0Q2IxQzVuaFFraWdYdFFaT2ZRMHJRbnVDa3lhTE9RMDBTUVl0RExXblNUM1lsXzhuTkJCR2s1ZTQ5Ul9Zd1Q3QWxwaUdObkpyaEZmclZncC1US1VpU1NQYWFiQWwwWFZkMFVKUmdodlotVVA3RkowNGQ3bmVxeWNLOWhoX2c3RHFGU2YyX1ZWdDNjd2xB?oc=5",
+      "domain": "facebook.com",
+      "publisher": "Facebook",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 08 Dec 2026 09:39:24 GMT",
+      "primary_hint": false,
+      "excerpt": "🌌🪐 La NASA difunde las primeras imágenes obtenidas por el telescopio espacial Nancy Grace Roman, que fue lanzado en agosto, y que ofrecen una visión panorámica del universo con un alcance superior al de cualquier otro observatorio espacial\n\n👉 Muestra vistas de galaxias, nebulosas y regiones del cosmos, incluido el centro de la Vía Láctea, en un hito para la exploración astronómica\n\n🎥Agencia EFE\n\n#NASA #Espacio #Astronautas #Descubrimiento #Naveespacial Facebook"
+    }
+  ]
+}

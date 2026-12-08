@@ -1,0 +1,40 @@
+{
+  "event_id": "09-d4a45dfadf5b3edb",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "“Me costó muchísimo volver a encontrar esa felicidad”: Lionel Messi revela como lleva la pérdida de su padre | El Colombiano - El Colombiano",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "elcolombiano.com",
+    "telesurtv.net"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Messi sobre la pérdida de su padre: «Costó recuperar esa felicidad» - teleSUR",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nQ1BXU3J2X0RlLUN4M2ZnOWJReVRaMS1OVHNjVTZMYUVsc1ZJVTBBMEpKUXBUSFRnWWFrN2VpWWdITjlYcGd6M3ZMa2FlQUlVaWhjNFl3ZTNXT2ZrUFljRDQ0SzBOQUJvbXBicWNaQmR3cEdESTQ3WWEtSQ?oc=5",
+      "domain": "telesurtv.net",
+      "publisher": "teleSUR",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 08 Dec 2026 16:11:28 GMT",
+      "primary_hint": false,
+      "excerpt": "Messi sobre la pérdida de su padre: «Costó recuperar esa felicidad» teleSUR"
+    },
+    {
+      "title": "“Me costó muchísimo volver a encontrar esa felicidad”: Lionel Messi revela como lleva la pérdida de su padre | El Colombiano - El Colombiano",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLXdQVE1lbkttdmxiMTNsc2xGYnh5eUxNYW1JWER1d2JOVlNiM0p6MFpGVXJNV08zX1JNYmZLX2lGYWJFc2NoaUtyLXh5dHRpYy1kN0ZzdlA3MmNvS01PQlU3YjhlWEZMMlZsYnVwdmRzdnY0WTlsbzNHSWIxMXpGRlhJSEVkSFRmMHFoVnZGRTJSRnZ3QUdJWEJVdk0xWnEyNnd1UdIBqgFBVV95cUxOM2IzbVJkNWFmcXFPdWNqSHZ3MTczSTJzenhNNDI2ekJlM1lBeDd1SW5fNVNTZE8xZEZUS0RyMGZZdUxmMWlqUHgxNDc0cmJMQndORWRwNXRfYUlmZUd5NFhVbDZZeUN5ZDhjaXdnR2l1UkdDbHYtamZzNW4xQnRZVFlBSmhYVlFrQ05yZTZjb1RlTGhnYnFUUUtoLU1jSzQ5OHYzM1FOeVc2dw?oc=5",
+      "domain": "elcolombiano.com",
+      "publisher": "El Colombiano",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 08 Dec 2026 19:01:38 GMT",
+      "primary_hint": false,
+      "excerpt": "“Me costó muchísimo volver a encontrar esa felicidad”: Lionel Messi revela como lleva la pérdida de su padre | El Colombiano El Colombiano"
+    }
+  ]
+}

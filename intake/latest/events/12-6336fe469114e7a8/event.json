@@ -1,0 +1,28 @@
+{
+  "event_id": "12-6336fe469114e7a8",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Adams County Commissioners Award More Than $20 Million in Open Space Grants - Adams County Government (.gov)",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "adamscountyco.gov"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Adams County Commissioners Award More Than $20 Million in Open Space Grants - Adams County Government (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNlNCM1dXTGVReGVHNFJzYXI5cjVjejhUMzY0YVpTQTR3Rm5hc0FWVjRCLUtBNzBfNENCcGpld2ZFYTc5QlJBcWE2SktIcVVzRHJqS2NwME9SV2pJclgzWWZlR3UyT05UZVBFZzNhOWlDalQ4YXRuazF1OC1Jd0xBcUFpLVI4SGJCd3d3UVFJSlEyMDJqZDQ3bUxaUTdTZzZGRHk1anJ1N2MzRHc1Vkc0eDNnWC1BS1AzNllON0NvMjNrVlk?oc=5",
+      "domain": "adamscountyco.gov",
+      "publisher": "Adams County Government (.gov)",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 08 Dec 2026 18:14:44 GMT",
+      "primary_hint": false,
+      "excerpt": "Adams County Commissioners Award More Than $20 Million in Open Space Grants Adams County Government (.gov)"
+    }
+  ]
+}
