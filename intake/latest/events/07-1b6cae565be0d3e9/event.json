@@ -1,0 +1,28 @@
+{
+  "event_id": "07-1b6cae565be0d3e9",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "ESA statement on the wildfires near Cebreros - ESA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "esa.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "ESA statement on the wildfires near Cebreros - ESA",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRklPZjJVZFhMdldSdGs1NUVmV2tYT3RkTjBXdFpJczl3bU5uMmVGRGM5M1BpcG4zSWF2azE2NjJjUVdfbTBITnVUYmFPY1pqSEJMNGpJVkhsaTRxQ1l5OGR2NW9UMkgtT1o0amI3Mk9iazVEYzRTTFpObE1mdU91MGxQSGVnNTZLb1pGeEV4VEJ0VzhhSW4w?oc=5",
+      "domain": "esa.int",
+      "publisher": "ESA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 08 Dec 2026 18:46:31 GMT",
+      "primary_hint": false,
+      "excerpt": "ESA statement on the wildfires near Cebreros ESA"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "event_id": "02-17d70291dd689bca",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "El telescopio Roman de la NASA enseña sus primeras imágenes: 10 gigapíxeles, 300 millones de estrellas y un adelanto de lo que viene - WWWhat's new",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "minuto60.com",
+    "wwwhatsnew.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "El telescopio Roman de la NASA enseña sus primeras imágenes: 10 gigapíxeles, 300 millones de estrellas y un adelanto de lo que viene - WWWhat's new",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JZlk4cVhIbGRPQ1A0aEVIRmNMUnNnZU5QbllYY3lNcjcybHlOemlpTVU3RTNjYTVfaHdKTWNjcGtQd2JQS3ZKQVNkSU5aWG02Wl9VRjQzYnN0bXBCUGVsMzJJUWNndmFiYnN3aW1laExmQk5INGMyMVdKTWN3ems?oc=5",
+      "domain": "wwwhatsnew.com",
+      "publisher": "WWWhat's new",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 09 Dec 2026 05:00:00 GMT",
+      "primary_hint": false,
+      "excerpt": "El telescopio Roman de la NASA enseña sus primeras imágenes: 10 gigapíxeles, 300 millones de estrellas y un adelanto de lo que viene WWWhat's new"
+    },
+    {
+      "title": "Primeras imágenes del telescopio Roman: la NASA mostró la Vía Láctea con 300 millones de estrellas - Minuto60",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbzZsZ2hTU2FUbFJZWmg1QXhfM1hHYW9sUVBXN1B4R1R6MkMzVjN1WkdfRHlUXzdJaDNURVcySUxsYlVJWEJDcXp0S2hzNUdRVjVqRVI0Q29jTzVVWmRIYlFrMzQtb2dDUWpndFBjNTlQaGFFZTUwdHg2anZPZGFRd0c3X2NhZkg5NGNOajZsSGxER1BEMDBFQlRqWnlQUWtiMWc?oc=5",
+      "domain": "minuto60.com",
+      "publisher": "Minuto60",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 08 Dec 2026 19:20:26 GMT",
+      "primary_hint": false,
+      "excerpt": "Primeras imágenes del telescopio Roman: la NASA mostró la Vía Láctea con 300 millones de estrellas Minuto60"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "event_id": "03-45df486683fe74ef",
+  "category": "ECONOMÍA",
+  "risk": "medium",
+  "canonical_title": "Banco Central adjudica activos de Ueno Bank - Diario de Centro América",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "dca.gob.gt"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Banco Central adjudica activos de Ueno Bank - Diario de Centro América",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTnp3bEpNdDhFRnQ4VWZmby11cFpJV3dKZmItV3FiNFFZdWdZQko5dFNYX0xhUy1nbnNqNTh2WTFWdmp6dHkzZklXdUZLUDBVM3hjUF8taFlQY1JDdDdIWmFBSGNFeGYxejFHV3A1NURDMlRXUzVGVlYyeTBURE5MX3JJNUNmRVRwUmNLMnhFd0c2aUl1c19ybVlDVnNTRTBBN1FDWjdMYw?oc=5",
+      "domain": "dca.gob.gt",
+      "publisher": "Diario de Centro América",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 09 Dec 2026 06:37:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Banco Central adjudica activos de Ueno Bank Diario de Centro América"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "event_id": "10-2b2bcccc4561e4c3",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "¿Por qué Alexandria Ocasio-Cortez eligió el Senado en lugar de una campaña presidencial en 2028? - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "¿Por qué Alexandria Ocasio-Cortez eligió el Senado en lugar de una campaña presidencial en 2028? - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rYkJhX1hxMk9mSTJPbUtremlFTWJoNldSUEhaN2NsQzBZbVpfLVZVY1RNa3owNFJMMi1rUUZMUWVMc3dVM2dBNEdfdU5lUUM2dTlkT1BBem5zSGVvYVZocjhSbVVqcUt4QVB3Qy13WHBnQnlSUXlpTnVLWmNHMzA?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 09 Dec 2026 00:48:00 GMT",
+      "primary_hint": false,
+      "excerpt": "¿Por qué Alexandria Ocasio-Cortez eligió el Senado en lugar de una campaña presidencial en 2028? CNN en Español Ocasio-Cortez no buscará la presidencia. ¿Quién llenará el vacío progresista en la boleta de 2028? San Antonio Express-News Ocasio-Cortez anuncia campaña al Senado en 2028 y descarta buscar la presidencia AP News ¿Quiénes podrían competir por la candidatura demócrata en 2028? Estos son los nombres que figuran Univision Con Alexandria Ocasio-Cortez fuera de la carrera, los progresistas demócratas buscan candidato para la Casa Blanca EL PAÍS"
+    }
+  ]
+}
