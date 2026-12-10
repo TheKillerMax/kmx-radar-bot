@@ -1,0 +1,40 @@
+{
+  "event_id": "05-ae0786c23402a90e",
+  "category": "TECH",
+  "risk": "low",
+  "canonical_title": "Por qué suben las acciones de Samsung y SK Hynix pese a la subida de tipos de la Fed - TradingView",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "es.tradingview.com",
+    "invezz.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Por qué suben las acciones de Samsung y SK Hynix pese a la subida de tipos de la Fed - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yQUdTQTJkSEs4VHh3LUVxQ05ZWlhCblQ1U0NZaGh4SVhrVUZqTU1PM2lDVXJNSy1RUE43R0FyQmlXV0Z6T2QwajkxQjRqYnR2YTZnTk9oazV1b3NoTXJpRUhuMU1sUQ?oc=5",
+      "domain": "es.tradingview.com",
+      "publisher": "TradingView",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 10 Dec 2026 05:37:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Por qué suben las acciones de Samsung y SK Hynix pese a la subida de tipos de la Fed TradingView"
+    },
+    {
+      "title": "Por qué suben las acciones de Samsung y SK Hynix pese a la subida de tipos de la Fed - Invezz",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb1JWdHp3WDJma1owMVlGNDM5R1BkNGdncDFvZHpUOEVWaE5LNGZjbjNDUHVCeXQxczI5aXVmbXhoY3NWUnZvUWI0MnNTc2NxS0hoSFFXODR4TUVxVlNMT2dBLUxRN3I0MFV5X0lac0lYWTVmNG11bndjNWI3YzNNMllRREtJUTUyLTNQNlFRS0JtYXA5ZEpiU3UwcWVnYXRDTVhTRXRoS0FzTUNFRmFhZy14S2lyU2tPM1BfSlQwRkNYLVh5dlE?oc=5",
+      "domain": "invezz.com",
+      "publisher": "Invezz",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 10 Dec 2026 05:38:16 GMT",
+      "primary_hint": false,
+      "excerpt": "Por qué suben las acciones de Samsung y SK Hynix pese a la subida de tipos de la Fed Invezz"
+    }
+  ]
+}
