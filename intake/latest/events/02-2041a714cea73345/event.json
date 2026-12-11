@@ -1,0 +1,40 @@
+{
+  "event_id": "02-2041a714cea73345",
+  "category": "ECONOMÍA",
+  "risk": "medium",
+  "canonical_title": "BCP extiende plazo para recibir ofertas sobre activos y pasivos de Ueno Bank - La Nación",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "abc.com.py",
+    "lanacion.com.py"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "BCP extiende plazo para recibir ofertas sobre activos y pasivos de Ueno Bank - La Nación",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX0FPNWJQRTJwME1pQ3Y1NU55TTJMRVlYVE1yRnR6Wkp3SWYtN0tLRTJlNk1xLVpDNlNvejRZR2hwdThrMmhwZGZoSGt3RWNsUC1WUTBzRXA3UXRUY2tpLTBlWkFJa0FucFYzejVXSFFOY2JrU19pSllsUjRFT0dDNlllc2FqbXYxZE1NXy1RMV9zNDFFUHVrZXE5dFZ0RFlzWUphekZ4ejBrUVlsVE1MdW4xT2ZUX0paeHVOZzc1Y0tRLVU?oc=5",
+      "domain": "lanacion.com.py",
+      "publisher": "La Nación",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 10 Dec 2026 22:58:42 GMT",
+      "primary_hint": false,
+      "excerpt": "BCP extiende plazo para recibir ofertas sobre activos y pasivos de Ueno Bank La Nación"
+    },
+    {
+      "title": "BCP extiende hasta mañana el plazo para segunda licitación de activos y pasivos de Ueno bank - ABC Color",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSjZkcW1peWw2YkJWbDdmX3RKQjJTU1RQNU5oMFBFLVR2Q044aFZZbE55a3M5Y2RFVHlfRlZKZHNQNlUzOTRDUC1uQ2V0cFVycEkzeU5COG5iWkIzVlVVQkNGTmtjV2pRUE05cHF2c3lQT0hTTHY0aXRGTGFuSlNCd21QbktQWUFiVW43cUtORHlaTkRzLWQ4Y01pWGktbFRhdEQyelZlRmFWRzhSclBFUHh4dGpBdkxhaEJPZkFqNHpUS0FsckZWT2pHd1NwaHJIM1E?oc=5",
+      "domain": "abc.com.py",
+      "publisher": "ABC Color",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 10 Dec 2026 20:57:00 GMT",
+      "primary_hint": false,
+      "excerpt": "BCP extiende hasta mañana el plazo para segunda licitación de activos y pasivos de Ueno bank ABC Color"
+    }
+  ]
+}

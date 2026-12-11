@@ -1,0 +1,28 @@
+{
+  "event_id": "11-db4f098db221e44f",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "MTG captures Earth at June solstice - ESA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "esa.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "MTG captures Earth at June solstice - ESA",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yY0VCeE1OUWRLMW5pUHRBRmQzWXg3elJWd0d5MGZubnZ6azYyc0JZcjR2OExwbFdOMTM2UjlxUHV4TDhMQzNxNnRPdnlzZkZCcWdlNlVrZmJyRzJfZ3lnbUQ4X2pwTjd5TEIyZWcyOVhXdw?oc=5",
+      "domain": "esa.int",
+      "publisher": "ESA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 10 Dec 2026 10:18:20 GMT",
+      "primary_hint": false,
+      "excerpt": "MTG captures Earth at June solstice ESA"
+    }
+  ]
+}

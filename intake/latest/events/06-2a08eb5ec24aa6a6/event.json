@@ -1,0 +1,40 @@
+{
+  "event_id": "06-2a08eb5ec24aa6a6",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Amazon contrató 28 lanzamientos con Relativity Space para su Amazon Leo - - Actualidad Aeroespacial",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "actualidadaeroespacial.com",
+    "ecosistemastartup.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Amazon contrató 28 lanzamientos con Relativity Space para su Amazon Leo - - Actualidad Aeroespacial",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLU5MWEtVLUZYNTFlemw1dGpzdkdTLXRvdXo0bFNoYXA5YUdnc1VtdXB3bkQ4dzh5YUpESkVhakotdnNnTFNnVjJ1NHd6UzlSZkdZVk93elVPNGxTV1JVUThiamhFRWpsS0YydWEyYVpSMFBBcjJIUmpDekplT01QRnE2VktUbGU3cl94NlNVUkdsbll0NzByWXVoYXZjYlZtX3NsSVBIUTNvUFk?oc=5",
+      "domain": "actualidadaeroespacial.com",
+      "publisher": "- Actualidad Aeroespacial",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 11 Dec 2026 06:47:38 GMT",
+      "primary_hint": false,
+      "excerpt": "Amazon contrató 28 lanzamientos con Relativity Space para su Amazon Leo - Actualidad Aeroespacial"
+    },
+    {
+      "title": "Relativity Space firma 28 lanzamientos con Amazon Leo - El Ecosistema Startup",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbFRxMUVNM2pwMUZfWjVlS2tUdVl0SUo5MV9HNkIzVEpjR1VJdUkzQ3Zldy10VDl6REdlUlIwZTR5YU5tMjg5dERNa2h3Y3M5bk5ZQ0syODFjN1YxaDNwYm5YZTV5NDAyaWVtSVAwYklSOG5QTzhJTGxoNjBiTzVXZWk2YVZkSnhPbGZObA?oc=5",
+      "domain": "ecosistemastartup.com",
+      "publisher": "El Ecosistema Startup",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 10 Dec 2026 15:21:36 GMT",
+      "primary_hint": false,
+      "excerpt": "Relativity Space firma 28 lanzamientos con Amazon Leo El Ecosistema Startup"
+    }
+  ]
+}

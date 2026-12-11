@@ -1,0 +1,64 @@
+{
+  "event_id": "01-b00776f6dd2bdc0c",
+  "category": "MUNDO",
+  "risk": "high",
+  "canonical_title": "God of War Laufey presenta un nuevo y épico tráiler en The Game Awards 2026 - Vandal",
+  "intake_status": "EN DESARROLLO",
+  "verification_signal": 0.61,
+  "primary_source_present": false,
+  "independent_domains": [
+    "atomix.vg",
+    "larazon.es",
+    "surtido.pe",
+    "vandal.elespanol.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 4,
+  "rank_signal": 0.75,
+  "sources": [
+    {
+      "title": "God of War Laufey presenta un nuevo y épico tráiler en The Game Awards 2026 - Vandal",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNy1HajlfOXFtdkxCSDdXLTZmWVFkWGRXRXcyX003Skl3Ykl4bWszSXpJNm80bXRtX2NkSVZKVEFJcERrYmxFSGxIOW5maWlNaUF5N3Atc1g3M1hjZ3pYMEMzMVE5Vml5bDJ4M0Z4Um9QNWtqQ29kOHVHSlZjQjVibWxMV0JjTEdxdGZIQTBkb2w0YXdMeXUyY181UjdXVmdVNUIycENoRGxiRGdqbVg3N3A0ZF94SGxQVFpwdVNWT3RNUdIBxwFBVV95cUxOTnAxVVFsNTNHcGpRX2lSbU9sdzlieG5fRzh6X3pCYThJQVh2UmpMUmwxWmoxZkdwN2VuYVZ3NEhDb0YyMFNWczRnZ2tWeWs5eFhJWlh2b1AzYXg3cXltM1A3S2pId2xfN1haN0VCTkVUSGVubFlfNGN4aV9YNjllLXVnR0xTcU9zcnhJSElkQVVQWlVvR3RodkptZjl4THBNSVZuOGpGSF9GeXc3Y1NBNVdvUFhOU2NncWJ2Ynk2Z29aUHU3VGFr?oc=5",
+      "domain": "vandal.elespanol.com",
+      "publisher": "Vandal",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 11 Dec 2026 02:27:00 GMT",
+      "primary_hint": false,
+      "excerpt": "God of War Laufey presenta un nuevo y épico tráiler en The Game Awards 2026 Vandal"
+    },
+    {
+      "title": "Kratos cede el protagonismo a Faye en el nuevo tráiler de God of War Laufey presentado en The Game Awards - La Razón",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWnpUZFVHNmhyN1ZpblJqblpMTHBIbTBRTl83aDFodnJ1M3MtbXpodWxYbExQdU1QMkhoTTJTbTVuRTBxeVZkRzdrWDBFOUJRZTFwMG1Nc0RUTDFDZlFFVGhheUoyNWZyRjdHTVFpTmhjaUlPRklOX0FPT1RzWGRBd0FZZEtxNXhlNkdobkswLVFTeGl1OE0tYThGcDA4eTdmVGpIeWRwR0RSTEVkVTM2X2U5akliOTFidjhrMjQwVlFGbUlESjZEY3NYdUFFX1BnZDdyLWNNMGZyd0UwWGxfLU94V3EtcDJMZ1dhNWF6QUpVTDkxQVB6UDcyQVNZdw?oc=5",
+      "domain": "larazon.es",
+      "publisher": "La Razón",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 11 Dec 2026 02:35:12 GMT",
+      "primary_hint": false,
+      "excerpt": "Kratos cede el protagonismo a Faye en el nuevo tráiler de God of War Laufey presentado en The Game Awards La Razón"
+    },
+    {
+      "title": "Santa Monica presenta nuevo tráiler de God of War: Laufey - Atomix",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JenhvQVVlNUQ2Y21aYVIzVW82WWxYTExxdlAzRmZZRmJXZUJuc0JKODV4b0lyX0s4ZlNueTZPNVhPeGJSLVFXdmw3X25pVVhyRE1LM2lqeHM3U0RpSHBnSWp1Z3QzUUpjcG92YVRPN3N5ZzV3M0RCWktTZkVsN2s?oc=5",
+      "domain": "atomix.vg",
+      "publisher": "Atomix",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 11 Dec 2026 04:21:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Santa Monica presenta nuevo tráiler de God of War: Laufey Atomix"
+    },
+    {
+      "title": "The Game Awards 2026: God of War Laufey, y el cubo, se dejan ver en nuevo tráiler - surtido.pe",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS2FpaEpGaDJkTUJUU014ZFk5WlE3Q0VBMHNyWEpXWVpETHJvLUcyeEFjMTNDZldEWlEyU3NoM1ZRaDNWOEY0bXNxaHNBdDlhUjdiSGI0Yl9JZEVaMl9vdjZQdEJIRVdtRkdyd3Njd0JfNjd5V0VJVUxqblVNVDBXUDU4Z21OUGtwbGgyT0FtS2VLSmVTS3lJdFhBbTh4aDA?oc=5",
+      "domain": "surtido.pe",
+      "publisher": "surtido.pe",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 11 Dec 2026 03:10:33 GMT",
+      "primary_hint": false,
+      "excerpt": "The Game Awards 2026: God of War Laufey, y el cubo, se dejan ver en nuevo tráiler surtido.pe"
+    }
+  ]
+}

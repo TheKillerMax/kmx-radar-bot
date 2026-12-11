@@ -1,0 +1,40 @@
+{
+  "event_id": "05-cb89fd39b710a878",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "El proyecto HiCAM de la Nasa impulsa las tecnologías de fabricación de aeronaves - - Actualidad Aeroespacial",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "actualidadaeroespacial.com",
+    "espaciodiario.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "El proyecto HiCAM de la Nasa impulsa las tecnologías de fabricación de aeronaves - - Actualidad Aeroespacial",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYlk4a1M0a0lYS05wNnlQc2VhVEU2YV9kZkthZHlVdHlFcEpNcGRWOUN1S3ZEQTBBRGZLRXU1RXUwTldTN1A1UVhGd1c3QXd1QUY3S28yeU9fVTZ5TFJoY1hfYWN4aXhSdzY2ZVlNelBRQnp4V0hjM3hxUEM5dnktcW01bkxHU2I2a0ZESXRPVW9CRkdxaW80ZVdHalNKU0Nna1ZELUZBTy1YaTBtYkREVWNhR2kybHc?oc=5",
+      "domain": "actualidadaeroespacial.com",
+      "publisher": "- Actualidad Aeroespacial",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 11 Dec 2026 06:27:48 GMT",
+      "primary_hint": false,
+      "excerpt": "El proyecto HiCAM de la Nasa impulsa las tecnologías de fabricación de aeronaves - Actualidad Aeroespacial"
+    },
+    {
+      "title": "El proyecto HiCAM de NASA avanza en tecnologías de fabricación aérea - Espacio Diario",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbUp2REpXUTdHR0VLMXJlSGdsWU5PcjhjVEtWbVFoTk5sX3hldUdybmprSUQzXzlpT2cxbnprR00tdU9NSVZlbnQ1dGdpelRsdnFLME1qU2dGUzh6RTZveE05dk15M3BpQXFaeTVBWU9fODlXd2FjOG1kVnlDV2NHM0w1WVA3Z1UycUtIZDNSTHV6cVNQR253eDljUQ?oc=5",
+      "domain": "espaciodiario.com",
+      "publisher": "Espacio Diario",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 10 Dec 2026 23:45:37 GMT",
+      "primary_hint": false,
+      "excerpt": "El proyecto HiCAM de NASA avanza en tecnologías de fabricación aérea Espacio Diario"
+    }
+  ]
+}
