@@ -1,0 +1,30 @@
+{
+  "event_id": "06-119d1bd0f513867b",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Varios muertos y cientos de heridos por detonaciones masivas en fábrica de Serbia, en vivo: noticias, actualizaciones y más - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Varios muertos y cientos de heridos por detonaciones masivas en fábrica de Serbia, en vivo: noticias, actualizaciones y más - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWkYySFlYLVRMcjdDVTU3WHU4ZmdmcUVCQ05PLXlualJwYUJ0bGRmMXZ0MUVFbEFQREFzTE16TUhsNmVWeGFsaUp5RDZ6dzREaE5zY2pGN3ZSOFlQNmluNTdyYnBocTNSQ0hCelNVRU41dHdFdnFaSmpTLVFxVlpOcXplNVpyYThKNkljdTNaeU9DSlJyS2tNaGpDSHd5clI5NjZ6Rw?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 12 Dec 2026 15:14:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Varios muertos y cientos de heridos por detonaciones masivas en fábrica de Serbia, en vivo: noticias, actualizaciones y más CNN en Español \"Es una catástrofe\": una serie de explosiones en una fábrica en Serbia deja 11 muertos y más de 1.600 heridos BBC Potente explosión en una fábrica de explosivos en Serbia causa fallecidos y cientos de heridos Chicago Tribune Potentes deflagraciones en Serbia dejan once muertos y más de 1.600 heridos DW.com (Multimedia) Explosiones a las afueras de capital serbia dejan unos 300 heridos Xinhua Español"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "event_id": "04-8d472f0ee9124cf8",
+  "category": "ECONOMÍA",
+  "risk": "medium",
+  "canonical_title": "efit-status-results - BCRA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "bcra.gob.ar"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "efit-status-results - BCRA",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vSVBGampLSVZrMThmczQ5MlFDM1laTGE4dHBLejM0RHpHV09SVzhOU09zQTcwYVplckJmOHItU0tvUlhUSjhiUTc4ZHgzcktwaUFyYzNUb3otbloyeXJGbnoySEpRdmZzbVctcG01T1IzazFHemlwVkdWTUZkUmM?oc=5",
+      "domain": "bcra.gob.ar",
+      "publisher": "BCRA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 12 Dec 2026 08:24:20 GMT",
+      "primary_hint": false,
+      "excerpt": "efit-status-results BCRA"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "event_id": "03-071949282742fc10",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Transvulcania llena las 500 plazas de la 12K Light y estrena la 7K Volcano, del Faro de Fuencaliente a Los Canarios - El Faro de La Palma",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "elfarodelapalma.es",
+    "tvlapalma.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Transvulcania llena las 500 plazas de la 12K Light y estrena la 7K Volcano, del Faro de Fuencaliente a Los Canarios - El Faro de La Palma",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc1BMZDRpVTdkTE1EY2dwQXJmZE9aZW9IMm5wRmFlbU85TnZ3Z2J2aHBPakZyTHdBci1HMjdyb3V6SW5fOGxqdTlvaXRyb2NwTVpteEZoXzIyY1laLWt6MEk1ZnhyM0dtaFRraDZpNWtXTXVuNWZZdXRIdFE2cmdBaGk2VWgyeE1mRGZDTm1ndW5kOHpJ?oc=5",
+      "domain": "elfarodelapalma.es",
+      "publisher": "El Faro de La Palma",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 11 Dec 2026 18:39:23 GMT",
+      "primary_hint": false,
+      "excerpt": "Transvulcania llena las 500 plazas de la 12K Light y estrena la 7K Volcano, del Faro de Fuencaliente a Los Canarios El Faro de La Palma"
+    },
+    {
+      "title": "Transvulcania adidas cuelga el cartel de completo en la 12K Light y anuncia la 7K Volcano, nueva modalidad del Faro a Los Canarios - tvlapalma.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUy1yZVR2T3kycFczVHZhN2tYd3hmMGY2djEzd29GNEhsOU94SG5jdWJuVms3WFRBcTVkRi1VWFVvX0xGbU5FWkZTZ3dHVGJKb3dBTWJId3pLR1FNZjhCMkcyOGY5LTRjV3VvbXIxdnBUZldJQk5QSlZvZWhINGhOeXVYZmJtVjNGWkthSG96M0pQWWpYZml2VTZ3U2oyQQ?oc=5",
+      "domain": "tvlapalma.com",
+      "publisher": "tvlapalma.com",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 11 Dec 2026 19:03:56 GMT",
+      "primary_hint": false,
+      "excerpt": "Transvulcania adidas cuelga el cartel de completo en la 12K Light y anuncia la 7K Volcano, nueva modalidad del Faro a Los Canarios tvlapalma.com"
+    }
+  ]
+}

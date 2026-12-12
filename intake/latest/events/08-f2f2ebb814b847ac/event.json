@@ -1,0 +1,30 @@
+{
+  "event_id": "08-f2f2ebb814b847ac",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Resumen de noticias del tiroteo en un centro islámico de Milwaukee del 11 de diciembre de 2026 - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Resumen de noticias del tiroteo en un centro islámico de Milwaukee del 11 de diciembre de 2026 - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUzY3WFZHVlhYa0daTXVnVl9LSUdnY1lJblkzOWowTEhRNllWOXl6d3FEc2VBR3lDaUVYTWt0bWJjVGYtMzVRaUNZcHl6LThIazN3SkpkSzJ5ajNSMGhYcEo1cG5nM295T3RaZ0FFbmVIanZuWHM5V0dYY0pKZDhsbUgzaFFCdDFrTUFyVG91amIzRlR1MC1fVm5kN3JTS09uLVVqdUtDRURmd0lkQ1p5QQ?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 12 Dec 2026 09:06:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Resumen de noticias del tiroteo en un centro islámico de Milwaukee del 11 de diciembre de 2026 CNN en Español Identifican al “héroe” que murió a manos del tirador en la mezquita de Milwaukee Telemundo “Ataque dirigido” contra una mezquita de Milwaukee causa un muerto y un herido, dice la policía Laredo Morning Times Tiroteo de Milwaukee: el agresor, un deportista de lucha libre de 19 años, planeó durante meses el ataque EL PAÍS Tiroteo en centro religioso de Milwaukee: Esto se sabe sobre los posibles heridos y el sospechoso Univision"
+    }
+  ]
+}

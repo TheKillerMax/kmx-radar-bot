@@ -1,0 +1,30 @@
+{
+  "event_id": "11-294fd1e666ed37c3",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Trump vuelve a cancelar el programa de reunificación familiar para ciudadanos de 7 países - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Trump vuelve a cancelar el programa de reunificación familiar para ciudadanos de 7 países - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTWNyUFNrZmFPc1dzSHR1azZFV3VvcFl2dC1VTFFwMmQxalROMWg5U3hiUXVjU09iLUJEdFNqaDRPdVhOZ285N2t0SXg5eGljellERGQzZWJwWnFZNm5lOTE3T2pWbHN1OW5MeXJxSFhoZGtOeWtxc09YcnBqM2FWUHowQlVqQ2pYbmFoVXdTUzRGLVJrUkRJX3ZLb254WlY4?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 11 Dec 2026 11:45:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Trump vuelve a cancelar el programa de reunificación familiar para ciudadanos de 7 países CNN en Español Fin del parole de reunificación familiar: ¿qué pasa con los beneficiarios? Abogado de Inmigración explica Univision Arzobispo de Miami pide reforma migratoria mientras EEUU elimina parole para reunificación familiar Telemundo Miami (51) EE. UU. cancela el parole familiar de 7 países: ¿a quién afecta? Yahoo EEUU anuncia el fin de la reunificación familiar para siete países latinoamericanos France 24"
+    }
+  ]
+}

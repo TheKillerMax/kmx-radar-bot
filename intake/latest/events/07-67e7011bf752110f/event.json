@@ -1,0 +1,30 @@
+{
+  "event_id": "07-67e7011bf752110f",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "El Senado vota para evitar un cierre del Gobierno antes del plazo de medianoche - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "El Senado vota para evitar un cierre del Gobierno antes del plazo de medianoche - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU1J3RlMtQ2tuNXNvbERZR2w3dUtKS1ZHYXlyLWFFeUJPdVA3eFdSOE85dS1IRkJ1UlY4UWt6eG5KaHhPTlh6S05OTVp2YUthQTdURC1RY2F0aUtCUmw3NE9oUHo1UzVZeFNmOWNfU3B3d21YelVMRzRUTU5EYVdxS1NwYw?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 12 Dec 2026 02:55:00 GMT",
+      "primary_hint": false,
+      "excerpt": "El Senado vota para evitar un cierre del Gobierno antes del plazo de medianoche CNN en Español El Senado aprueba una ley de financiación provisional para evitar un cierre parcial del Gobierno de EE UU EL PAÍS Senado de EEUU aprueba un proyecto de ley provisional para mantener el gobierno abierto AP News Senadores de EEUU trabajan contrarreloj para evitar un posible cierre del gobierno San Antonio Express-News El Senado de EE.UU. se prepara para aprobar un proyecto de ley de financiación para evitar el cierre del Gobierno Democracy Now!"
+    }
+  ]
+}
