@@ -1,0 +1,40 @@
+{
+  "event_id": "06-735b5bedbd06fece",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Primeras imágenes del telescopio espacial Roman de NASA revelan belleza del cosmos - Telemundo",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "launion.com.mx",
+    "telemundo.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Primeras imágenes del telescopio espacial Roman de NASA revelan belleza del cosmos - Telemundo",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNa0dhUURBQVpYZWdiX202cWUwWTQ3Yk5SRE5xYlRMVFZRWkMwckFCZmVNR3dvQjcyVXpPaWs3VVV5WUx0X3lsd1ozbG04X0pHQ1JrVDJRbXM5Mmc2blBXLVRTTUE1RG9fbnV1TVItQ1VYQ19wT3RzeVJzWVRWNTZPNzhzRXdDNFRTdDBuMl9ZbUd2ZkttY1Y2ZXVUbXdVQk1jVVlsSThyUXZxYkdZa1REMTBzbU1XVE53c0hBdkg3TUpNN2YwRUVRYTFjRGJSNEZRTE5tdnd2R3p3V2JDczlCMkI2SXFodE1QYU94Rw?oc=5",
+      "domain": "telemundo.com",
+      "publisher": "Telemundo",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 11 Dec 2026 02:45:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Primeras imágenes del telescopio espacial Roman de NASA revelan belleza del cosmos Telemundo"
+    },
+    {
+      "title": "Telescopio Roman de la NASA revela sus primeras imágenes del universo - La Unión de Morelos",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSVk1Tkw1WWtMX2J1ZENzZklhejdmSXR5cFY2OFdTNVVlTjJnNkxoek9UWk5xZWJHaFpNWFRLVEFjS25DbGVIaTQyU1VJRXcwNXhvNmVpVEsyX0RRY0ROWXc3X3d1UnZGZW8zTlRrU0tqbDQ3T05OTjFwMTlpckZmelFNWlM2VTFDT3VQN0FuS3c0M0IyUlRCMWFNSlBqYk1MRUF4U0dPQi1EdkZjS1F3U1UyYUUyZUFtZGpLNTl1UExjdkMzUUpXejd2bw?oc=5",
+      "domain": "launion.com.mx",
+      "publisher": "La Unión de Morelos",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 11 Dec 2026 21:04:56 GMT",
+      "primary_hint": false,
+      "excerpt": "Telescopio Roman de la NASA revela sus primeras imágenes del universo La Unión de Morelos"
+    }
+  ]
+}

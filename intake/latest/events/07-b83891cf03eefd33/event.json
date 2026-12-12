@@ -1,0 +1,40 @@
+{
+  "event_id": "07-b83891cf03eefd33",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "NASA descubre un extraño filamento en los confines del Sistema Solar - Quinta Fuerza",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "24horas.cl",
+    "quintafuerza.mx"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "NASA descubre un extraño filamento en los confines del Sistema Solar - Quinta Fuerza",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWWJTS2ZSUG1aaS1fSzVaaU1WdGoxX2dXaGRoOXhtUnpUWS1oZzZ6V2RkSThpTjgyMWx6ZzlhcnhTRXMwQ011Zl9WZTFjYWZYMy1fSWRWVUc5RGViLWtMQ0xNSXVOa21aWlhDQmowWjVCM2w3b3FrSWRVWm5td0w3RTM1azV0ZFBrUUhKNmo2SzM?oc=5",
+      "domain": "quintafuerza.mx",
+      "publisher": "Quinta Fuerza",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 12 Dec 2026 01:45:10 GMT",
+      "primary_hint": false,
+      "excerpt": "NASA descubre un extraño filamento en los confines del Sistema Solar Quinta Fuerza"
+    },
+    {
+      "title": "La NASA halla una extraña estructura en los confines del sistema solar - 24horas",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMFRxWUk3OUtJamFXZnQtUFpCWUpSeHVyR0xfUGt4enJYRHgtNVBaZ19hV3o0WE1OWE9JTWRZaW4tZTFGSXhUdU80TnFfSlRlSUpmdjhxVUhIRHNGWnpBejR1UElIeGJTMmNIckloaGxFRF9UR1Jjb29DLVhlbzlfVnRPc1gwb1AzR3RXYVJJQXhfenZxRllLNmV3ZUpxLTI3N3RyMXJmWmkzcUFSTGtjcmNPaE9hak92V0JrdGJOd9IBxAFBVV95cUxNT0kwWVloZGJXcVBtZGxmUjdKOXRSaGhMa3luVUpKMDAxUWN3dFhkMVNJYURFR0lnV0pUaTYwcDYwdWJQNUFuRzlldno0bHhfYkcwTkJkWEY0OGpVU0F3d1ljX3B3T05YLTEtdGs5Mnlsa19ENGUtZmNBY2xncVljbWdIeDVYU1dGODNkMjRpQXlnc3hkTU5TbDVBY0c1OEpMYkdHeUczUk91LUZLSGk3NVBwTXRzQTNNUmdBTlBfai1QVUZT?oc=5",
+      "domain": "24horas.cl",
+      "publisher": "24horas",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 11 Dec 2026 18:39:00 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA halla una extraña estructura en los confines del sistema solar 24horas"
+    }
+  ]
+}
