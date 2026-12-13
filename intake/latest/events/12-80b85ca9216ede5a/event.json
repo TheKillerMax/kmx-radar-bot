@@ -1,0 +1,30 @@
+{
+  "event_id": "12-80b85ca9216ede5a",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Israelíes celebran un \"milagro\" en la Plaza de los Rehenes tras la llegada de Eisenkot al poder y la salida de Netanyahu - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Israelíes celebran un \"milagro\" en la Plaza de los Rehenes tras la llegada de Eisenkot al poder y la salida de Netanyahu - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTFU0OVhvTm9QbFpaalp6cGN3TTg0cTdYclFxV25EalVDd0g5WEdfemFSa0Z2NXN3Uk1nVURoN3NfMm9LX21jeUJWSmVVOUVpby1EWVBFX3BTamF4NHNtNV85dm9HekVXWmQ0WjMzUm5qU0ZmNERkbXhielZCMUVXRmxGaHNGQQ?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 13 Dec 2026 02:03:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Israelíes celebran un \"milagro\" en la Plaza de los Rehenes tras la llegada de Eisenkot al poder y la salida de Netanyahu CNN en Español Quién es Gadi Eisenkot, el general retirado cuyo hijo murió en Gaza y que ahora releva a Netanyahu como primer ministro de Israel BBC Trump apoya al nuevo liderazgo de Israel tras cansarse de Netanyahu CNN en Español ¿Qué podría significar el nuevo gobierno de Eisenkot en Israel para los Territorios Palestinos? France 24 Trump invita a Eisenkot a la Casa Blanca cuando EEUU e Israel buscan recomponer los lazos AP News"
+    }
+  ]
+}
