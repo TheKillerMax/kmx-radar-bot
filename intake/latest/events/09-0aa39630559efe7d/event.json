@@ -1,0 +1,30 @@
+{
+  "event_id": "09-0aa39630559efe7d",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Cumbre del G20 en Florida, en vivo: noticias sobre Trump, Xi Jinping, Sheinbaum y más - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Cumbre del G20 en Florida, en vivo: noticias sobre Trump, Xi Jinping, Sheinbaum y más - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaVpyMTI4YU1lMy1vMDVpeEhhNFZpSmpQQ0NvUHVpZVNMVm5yYUl4ZGlsb3REZVpTeXFnREVxRW5VWFo2U0tBbWFrMHlrNGluMkdVVkdFTTcybHY0dzF6YkVNS19xUGk3aHZkcnM4aXhpeFVHWl80MVBTSjVvLTYzVk15ZkUxZm9VeFdmZnV6WGYzQmNOa0h4bGY0VDlvM2pQaFBIalp3?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 14 Dec 2026 15:05:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Cumbre del G20 en Florida, en vivo: noticias sobre Trump, Xi Jinping, Sheinbaum y más CNN en Español Minuto a minuto: Trump da inicio a la Cumbre del G20 Miami 2026 Telemundo Miami (51) Trump inaugura la cumbre del G-20 en Doral con guiños a Xi y Putin EL PAÍS El G20 en Miami EN VIVO: Donald Trump reúne a líderes políticos en Doral entre tensiones comerciales y disputas geopolíticas que marcan la cumbre Univision Manifestantes protestan contra China y Cuba cerca del G20; otros impulsan causas globales y celebran a sus países WPLG Local 10"
+    }
+  ]
+}

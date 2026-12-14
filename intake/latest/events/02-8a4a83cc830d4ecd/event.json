@@ -1,0 +1,40 @@
+{
+  "event_id": "02-8a4a83cc830d4ecd",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "¿Ninguna blockchain puede superar a Bitcoin? Ex CTO de Ripple califica esa vieja idea de “tonta” - BeInCrypto",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "es.beincrypto.com",
+    "es.finance.yahoo.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "¿Ninguna blockchain puede superar a Bitcoin? Ex CTO de Ripple califica esa vieja idea de “tonta” - BeInCrypto",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02cHR5ZHIxQW9OMEFmQ1FmSkRsNThyT0lSako3ekVUSjR1MzJLamdmaE9uVDNnXzNJazZDdXV4di1GaGV5N1BFMFBqak1YUkdxZnktNXFQME5jT2Zpc0xtcUJHc0FMLUZGM3V3cHVYM3h4ZXdhV3RPT0RHTzFBZw?oc=5",
+      "domain": "es.beincrypto.com",
+      "publisher": "BeInCrypto",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 14 Dec 2026 15:00:00 GMT",
+      "primary_hint": false,
+      "excerpt": "¿Ninguna blockchain puede superar a Bitcoin? Ex CTO de Ripple califica esa vieja idea de “tonta” BeInCrypto"
+    },
+    {
+      "title": "¿Ninguna blockchain puede superar a Bitcoin? Ex CTO de Ripple califica esa vieja idea de “tonta” - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNkZ1M0lHZ016ZGVkc2FEckpqOHNCRHhCYVlmOGpzMUtYNEQ1YzJtSG1HcWJwVWd5OUM5V05nZGRzc1c3b21lNmV4SEdiOE1mbmticG0yWWh4bnlkNUpGR2JFTmZjZkRwZDB0NGl1QVZra0lxc3ZEUURoWkx5LW82cl81YkN1VDFtbkhmS0Zhd3p0dHhX?oc=5",
+      "domain": "es.finance.yahoo.com",
+      "publisher": "Yahoo",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 14 Dec 2026 03:00:00 GMT",
+      "primary_hint": false,
+      "excerpt": "¿Ninguna blockchain puede superar a Bitcoin? Ex CTO de Ripple califica esa vieja idea de “tonta” Yahoo"
+    }
+  ]
+}

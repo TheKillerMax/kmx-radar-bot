@@ -1,0 +1,30 @@
+{
+  "event_id": "12-bb498f3238e78011",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Al menos 13 muertos y 11 heridos en una masacre en Padilla, Cauca - EL PAÍS",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "elpais.com"
+  ],
+  "high_trust_domains": [
+    "elpais.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Al menos 13 muertos y 11 heridos en una masacre en Padilla, Cauca - EL PAÍS",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaWlGc2NBeU9uTG02RTloQzliUFRFbUxaa25tc2duSTR3eVRHWUExRTdubFh1ZXZsSWFuRUh4ZVVNSFRfUHcyV0dOYl9vdVNjb1hpdkdadk5jTEVsZUo0ZGZ4WXBPUTdTbFUxTThNdHNobEM4ejh3Y213QlNoemlWUU1ZOHQ3QjR2cVRlSE1KT3RPQ3dPc0pPeGhBQlNXdVAzUGI3ZXdpX0RuWllF?oc=5",
+      "domain": "elpais.com",
+      "publisher": "EL PAÍS",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 14 Dec 2026 12:17:46 GMT",
+      "primary_hint": false,
+      "excerpt": "Al menos 13 muertos y 11 heridos en una masacre en Padilla, Cauca EL PAÍS Al menos 13 personas mueren en masacre perpetrada en el suroeste de Colombia AP News Colombia: al menos 13 muertos en un ataque armado contra una fiesta en el departamento del Cauca France 24 Un ataque armado deja 13 muertos en la región del Cauca, Colombia, una zona dominada por guerrillas Univision Colombia: al menos 19 muertos en una nueva ola de ataques armados RFI"
+    }
+  ]
+}

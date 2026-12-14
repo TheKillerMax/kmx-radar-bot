@@ -1,0 +1,40 @@
+{
+  "event_id": "01-a05ef1f26e14ebdf",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Kura, Space Exploration Technologies, Capricor - TradingView",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "es.tradingview.com",
+    "tradingview.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Kura, Space Exploration Technologies, Capricor - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MQWlmeWxEWHlBdGpXNjJHT1VtejNmQklxUk81SW9uNTlwYU1QSUlzZlprb2I2cWdJU0FSSGx4MElkZmptcUJMNTI1dmdXOUdxSmM1OVZqdDFqRlMtRVBDVlpxLTJmUHJOclowajNRUGtLUjNhUlRKaQ?oc=5",
+      "domain": "tradingview.com",
+      "publisher": "TradingView",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 14 Dec 2026 15:51:19 GMT",
+      "primary_hint": false,
+      "excerpt": "Kura, Space Exploration Technologies, Capricor TradingView"
+    },
+    {
+      "title": "Kura, Space Exploration Technologies, Capricor - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zUUY4VC1QbGxad0NXX3pBbkxRWVNVYmw0T1FOWnpydGItUHI5UWVabktWbFl0THNEdnlndVhTV3oxdEhfVmpjcjV0N2pITERJNXVqOE5yeENQakVuUWVISHNKNWViTXN2UEpyRm5fbmxvU3FESTFB?oc=5",
+      "domain": "es.tradingview.com",
+      "publisher": "TradingView",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 14 Dec 2026 15:51:19 GMT",
+      "primary_hint": false,
+      "excerpt": "Kura, Space Exploration Technologies, Capricor TradingView"
+    }
+  ]
+}
