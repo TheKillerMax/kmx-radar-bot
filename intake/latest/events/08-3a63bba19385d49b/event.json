@@ -1,0 +1,28 @@
+{
+  "event_id": "08-3a63bba19385d49b",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "M 5.4 - 79 km ENE of Dingxi, China",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "earthquake.usgs.gov"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "M 5.4 - 79 km ENE of Dingxi, China",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
+      "domain": "earthquake.usgs.gov",
+      "publisher": "USGS Significant Earthquakes",
+      "language": "en",
+      "source_country": "",
+      "seen_at": "2026-12-14T00:34:04.423Z",
+      "primary_hint": true,
+      "excerpt": "PAGER - YELLOW ShakeMap - VI DYFI? - IV Time 2026-12-13 21:13:21 UTC 2026-12-13 21:13:21 UTC at epicenter Location 35.899°N 105.405°E Depth 10.00 km (6.21 mi)"
+    }
+  ]
+}
