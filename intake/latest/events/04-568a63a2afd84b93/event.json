@@ -1,0 +1,28 @@
+{
+  "event_id": "04-568a63a2afd84b93",
+  "category": "ECONOMÍA",
+  "risk": "medium",
+  "canonical_title": "Efit-opening-financial-liabilities-remaining-term-remaining - BCRA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "bcra.gob.ar"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Efit-opening-financial-liabilities-remaining-term-remaining - BCRA",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdHlWUkh1TWxDaXluWUE2LTRrM0JIeF8yM3FfWnA2UXlWaHhqY1AwZDQycWJHSmp6azQzVnlNd1hsb3hxZDlkblhlZzk2WXk0TkNKMzRjVG1uOWNGTmZnWV91eExUWU5SRGg0eUZqZXhFQUJfSXNKcjMwU2Rra2k1WFd4cjBZLW5mLUlQaVI1aTdaUmJLc2F1X1JaRFlsM2VhbVdaMTJSSUpKOVlBUDUxSnFuaw?oc=5",
+      "domain": "bcra.gob.ar",
+      "publisher": "BCRA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 15 Dec 2026 03:52:32 GMT",
+      "primary_hint": false,
+      "excerpt": "Efit-opening-financial-liabilities-remaining-term-remaining BCRA"
+    }
+  ]
+}

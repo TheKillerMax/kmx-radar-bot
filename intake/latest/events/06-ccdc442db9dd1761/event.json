@@ -1,0 +1,28 @@
+{
+  "event_id": "06-ccdc442db9dd1761",
+  "category": "SALUD",
+  "risk": "high",
+  "canonical_title": "EIT Health: hasta 250.000 euros para impulsar la innovación en salud - Bogota.gov.co",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "bogota.gov.co"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "EIT Health: hasta 250.000 euros para impulsar la innovación en salud - Bogota.gov.co",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZV9RUWFGT0dyTGlIcWpUUHNIbFA3U2RNaFVadHZFZEN5a3RwVzVmLWFTZlM5cUhEc3hLV0tCOXJTSHM4QXFBSS02LXBObUZQZ3RKa1VTdDUyUjdWekhnNTlnUEhGYXlub0k4Z3dyRklaVEZaQWdDUzNrSUFDZnh3SW8zUmYxYzV3cFZqOU9XYUd2bkZrU3c5NEpOd05KS3BlMElINlRmMVZFSm8teWFJ?oc=5",
+      "domain": "bogota.gov.co",
+      "publisher": "Bogota.gov.co",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 14 Dec 2026 20:49:26 GMT",
+      "primary_hint": false,
+      "excerpt": "EIT Health: hasta 250.000 euros para impulsar la innovación en salud Bogota.gov.co"
+    }
+  ]
+}

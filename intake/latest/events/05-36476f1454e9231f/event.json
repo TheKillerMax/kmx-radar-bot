@@ -1,0 +1,28 @@
+{
+  "event_id": "05-36476f1454e9231f",
+  "category": "ECONOMÍA",
+  "risk": "medium",
+  "canonical_title": "efit-project-distribution-utilities - BCRA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "bcra.gob.ar"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "efit-project-distribution-utilities - BCRA",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUGNyeDl6dkRuenVPZG4wVVR4NV9fOUlSVFFxdHM3N1g4LVliNEV5VmVHQzVVZVE3M1F4SUZ6cHZkVnhqdmRVT3lpYmtOc3N4Mk90bFVHWG83c20wbEMxWFNhMHUybVhaa0duWWwydEJMaGZGVGg4TWpYQ1lCVUhDX2lTazFkVHN4UnByNGJlVXVIY3B4?oc=5",
+      "domain": "bcra.gob.ar",
+      "publisher": "BCRA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 15 Dec 2026 03:35:59 GMT",
+      "primary_hint": false,
+      "excerpt": "efit-project-distribution-utilities BCRA"
+    }
+  ]
+}
