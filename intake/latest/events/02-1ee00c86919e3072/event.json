@@ -1,0 +1,40 @@
+{
+  "event_id": "02-1ee00c86919e3072",
+  "category": "TECH",
+  "risk": "low",
+  "canonical_title": "MILENIO. . 🔴 Concluyó el segundo y último día de actividades de la cumbre del G20, en el que la inteligencia artificial y la transición energética dominaron las sesiones de trabajo. Los encuentros también estuvieron marcados por diferencias y reproches entre los participantes.\n\n📺#MILENIO22h con Alejandro Domínguez - Facebook",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "facebook.com",
+    "rebelion.org"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "MILENIO. . 🔴 Concluyó el segundo y último día de actividades de la cumbre del G20, en el que la inteligencia artificial y la transición energética dominaron las sesiones de trabajo. Los encuentros también estuvieron marcados por diferencias y reproches entre los participantes.\n\n📺#MILENIO22h con Alejandro Domínguez - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOVVJa1hwSGhlZHd1aHdYQi1fY242RFVmc1Q0bFZLVWNtdkxVX0huOWVzcW1EMVpqaFRTNGhmdENEY0R2aGc0YkEzZ01neWVOYUZrZWppdHA5aWdDMmZQX1FUUDNsRkpMZ1NFU1p2X2pDWDZuU3drTW9YRVR0NXJveF9GbU5Wbkw0XzlabWhkRXhOejRxMEQtSE1mUEMya2tpZ09RZkNjQlRWTTJ2eFF1SWtHNjNPRWZya01pWWdUaGV4SFlzSVZPV2FpZ2pIcmo0azZkbWUxTmZMaG02enNXSmJUZTAtVWQzUWFDN3NaZWg?oc=5",
+      "domain": "facebook.com",
+      "publisher": "Facebook",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 16 Dec 2026 05:18:15 GMT",
+      "primary_hint": false,
+      "excerpt": "MILENIO. . 🔴 Concluyó el segundo y último día de actividades de la cumbre del G20, en el que la inteligencia artificial y la transición energética dominaron las sesiones de trabajo. Los encuentros también estuvieron marcados por diferencias y reproches entre los participantes.\n\n📺#MILENIO22h con Alejandro Domínguez Facebook"
+    },
+    {
+      "title": "Los efectos de la inteligencia artificial en el trabajo - Rebelión",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZlBqTUx5Ukg2dVN6WGtYQnZMNGcyX25MVGNLUnVaN3Z5MDgxQ3ZWZmFNbFZPOE8yYS1JTGtyR2tYdEd1V2pzbHhWWHVINVZIaFlRVnU4RGw0TFc1RC11TFppajZzaWI2akFxejU1YlZhOEN0Y1RsQkc0TXgyT2w5Nmo3SQ?oc=5",
+      "domain": "rebelion.org",
+      "publisher": "Rebelión",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 16 Dec 2026 05:33:02 GMT",
+      "primary_hint": false,
+      "excerpt": "Los efectos de la inteligencia artificial en el trabajo Rebelión"
+    }
+  ]
+}

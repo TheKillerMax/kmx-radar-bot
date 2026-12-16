@@ -1,0 +1,30 @@
+{
+  "event_id": "12-9e8ef887bd26f94c",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "La Corte Suprema de California se encamina a frenar el perdón a las penas de muerte de 548 presos - EL PAÍS",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "elpais.com"
+  ],
+  "high_trust_domains": [
+    "elpais.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "La Corte Suprema de California se encamina a frenar el perdón a las penas de muerte de 548 presos - EL PAÍS",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbHJ1WV9QTFYxaC03dFotaFFGVXBYajUxVGNpRmc1SEJfNDk0MXFMSkxGZ2ZvZFNtZVR3ZDVpMVFwb0dCWlZxMDVMSThadTV6MnBDbk9hcDdKLUJtOHAwWUpqbnZmQ3VXYnJRS1ZiRmt5MUFzN3oyc3VIVmVMSmpDZXp5QTFFTkxuaUxlUXVKSXRUSFA0bTRkc195bzFTLXVrRnkybjdFM25YeDFwTnpGaFFuelJ4dUhfaktkcFRB0gHSAUFVX3lxTE1YZGRJVU9zZjlFZkxuVlZUNXlVbW5uUmdHYmFaem01NVpISVZaZ2lPLU9LT2NaUDJ2Q1dia0tla0Vhc1h3X1RCVUIzRUxhdEpkWDkzdUtIdUVLTWstR2xVT2pTN2FxZ0JVM0NnRnNxY3BHUkc1dGFGM2g0bGZBZG1BOXB3eEVtUU9PQ3ZfeGN1TkdtS3dzR0ZZSWhqVHBEYThRWnoyMFZXRGs2djhWZVFPbmtzMFFxZEVkZ0RLUEpHZmFVNENCWTlmSHZZaW1RX3U2UQ?oc=5",
+      "domain": "elpais.com",
+      "publisher": "EL PAÍS",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 15 Dec 2026 03:21:08 GMT",
+      "primary_hint": false,
+      "excerpt": "La Corte Suprema de California se encamina a frenar el perdón a las penas de muerte de 548 presos EL PAÍS La Corte Suprema de California podría rechazar el plan del gobernador Newsom de conceder el indulto a todos los reclusos condenados a muerte en el estado Democracy Now! Pena de muerte: Corte Suprema de California interroga a abogados sobre medida del gobernador Newsom Telemundo 52 Newsom pide cambios en las sentencias de pena capital KGET.com Pena de muerte en California y la disputa de Newsom contra la Corte Suprema: “Evaluamos los próximos pasos” La Nación"
+    }
+  ]
+}

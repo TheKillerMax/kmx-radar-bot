@@ -1,0 +1,40 @@
+{
+  "event_id": "03-808cb0fb862514df",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "JPMorgan Trust I -JPMorgan Fundamental Data Science Large Value ETF (JIVZX) - Yahoo",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "es.finance.yahoo.com",
+    "es.tradingview.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "JPMorgan Trust I -JPMorgan Fundamental Data Science Large Value ETF (JIVZX) - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZZGVaQkkyM0gwV3BXQWgwT3NoNC1RTUhLc0ljN0wtMkFhXzU1ZktYUk5CYTN5RXdVTU5idzhPX1M1dXZDZ0FTMjZqRHhtSkM0bTRUbE4wVlE4N1dweGJ1Q3NJaw?oc=5",
+      "domain": "es.finance.yahoo.com",
+      "publisher": "Yahoo",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 16 Dec 2026 04:31:34 GMT",
+      "primary_hint": false,
+      "excerpt": "JPMorgan Trust I -JPMorgan Fundamental Data Science Large Value ETF (JIVZX) Yahoo"
+    },
+    {
+      "title": "JPMorgan Fundamental Data Science Large Value ETF declares quarterly distribution of $0.2527 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMF81dHV6UWRCOVk1amlkRzVDRkVsRmFSY3A3UVR2R2doY0dMSTNHUHluXzBXTnl2V0tzMDE3N09KdGJscE5MdDBQLXBRVEZqRUpJUWoyY1pvZjFHNHFLQmNhOFRXdnpuSlltLWJ0NTl1R1UzTGg5dGh0ZEJhd1llU2pkajdWbFZJdXVlNExZVEduTWQwSmJVQXRHM0l3d01DYnNMWWEzUWhMeElHak82b1RlcU04UUVwN0M5MlVuTVpwMHFxMFFVZTdGaVEzeC1ZQXY5WFVPcEtnSDV1Zlg4TWtLU25PNWdt?oc=5",
+      "domain": "es.tradingview.com",
+      "publisher": "TradingView",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 15 Dec 2026 15:04:36 GMT",
+      "primary_hint": false,
+      "excerpt": "JPMorgan Fundamental Data Science Large Value ETF declares quarterly distribution of $0.2527 TradingView"
+    }
+  ]
+}

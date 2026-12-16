@@ -1,0 +1,24 @@
+# Un estudio internacional relacionó comer poca fruta y demasiada sal con millones de muertes en 2023 y advierte que la mala alimentación también provocó la pérdida de 186 millones de años de vida saludable - El Imparcial
+
+- Categoría: SALUD
+- Riesgo: high
+- Estado de entrada: SIN CONFIRMAR
+- Nota: este estado es solo una señal automática de entrada; ChatGPT debe verificar de nuevo.
+- Dominios independientes detectados: 2
+- Fuente primaria detectada: no
+
+## Evidencia recopilada
+
+### Fuente 1: elimparcial.com
+- URL: https://news.google.com/rss/articles/CBMi7AJBVV95cUxQQ1pqdDF6dlVMbHYzU3QwcUtkdDdaSl9vWnFfNGItbno1OXRxcGYxQmRlak9TSGZNc3RUbGwzckg1em9ab0RjTVRQR2ZkVzJyeF9SNnYtNlFLNmcxcnZFQ0dxbzh2d1Z0Wjc4b2R1S1g2YkNkQkc0bDlkN195N2lkOGwyYzcxcWJ6YnlhNHVHemZidzF5Y1V1OGhTRmJ1cVhSTjhJSkZlOHFlNzdwQmR4QXVLd2RNVmxvZHRseWRDcThBTllqR2xmY3NwZGxzTFpZQU5QUk1DVUM2V0M0N29Obl9pNkx4dXgwb1hjMW0xM3N6QjZsM1NmcjRCQ3BveWt6OU03YTk4ZzN3S0d4VmV6MWVJTXdwdnVfcHV3ZnBWTGxxVlFRLWtYNWg0TkRIS0V3RHJpWGZfUVhHVFVNVHlOYjlrOU4yNUF3YkZfVngyajR5Y0ROcHZfWHBWYXk3MjFHR1VFWklscWdYNmd60gGHA0FVX3lxTE5zekhGQ0Z1empSV1g4ek9OclE2bUt2dWVFM0VBM0s5c1lzVlBGRXRnTlN1aG1aTm4tblZuXzZSYnd5WC1rcXh3Qkxxa3N4U0N4c1FjMFhzdEpPeENoTUtiWjl3V3c0VkFTNXo3cWdCdlFrTUhJUVpHM1o0UDdydDVtRDlpVk9yOTJCR2NMcFVHUnRRUXBYLVVPMDJOUEpycVlmcHBULWotRWRuZS1zSC03UkxTUWl3ZG5ZaVZIUEY2T0RMdjF0WkRjOVFEXzc1Ync4U0N3QTNiLUJWMU4yamNza29ZX01xaTV6MmlkcTIxNzE3VzMzSHhWdjhGUm5mWHZPdU0talVOMnZxMnJIaGk5QUdBUjNnbGJiaFRrLUxrcFN1YWJGbGxmdkxhbzVJTkZQRjVTZ21mSWl6M09NWEM3dU5kek9aU1JKM1VlLVlQUDdIaVZKRTdnbXpNZC16bk96dDNRMmExSnlfOHdteGRyVFAzVGpSNzZUVGQ4OU1BX0syR082elU?oc=5
+- Título: Un estudio internacional relacionó comer poca fruta y demasiada sal con millones de muertes en 2023 y advierte que la mala alimentación también provocó la pérdida de 186 millones de años de vida saludable - El Imparcial
+- Fecha detectada: Wed, 16 Dec 2026 05:15:44 GMT
+
+Un estudio internacional relacionó comer poca fruta y demasiada sal con millones de muertes en 2023 y advierte que la mala alimentación también provocó la pérdida de 186 millones de años de vida saludable El Imparcial
+
+### Fuente 2: infobae.com
+- URL: https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdFNHeHlGRWFPQjhuRUQwN045aTVkWm9YZXBIbUJ3RXdhVVNzRFlNdjFhS2U3ejBsM2UtYjE1RWVMT3JHUTVuck03SzFVNEtNM2ZjLUpFTFZSVDFFR0VUd2RaNzIyMWJZck1xT2RONXhPcllDeW4zOUlVUEhaTFBXa0ViTVhyUF9WZF9KYmdkQUpvdGVEVFNuVHozeTJVVTQzUkVTSF9MTU4yZ0JWcXo0dGt5bjhUVFhQRXFDWnc4azk3OVhHaGN4Y25hT1JkcDVJb3RaOXhR0gHwAUFVX3lxTE5WMVBMZENwbTRnVVpLLUduSzlBRnFEUzdpOFRtbXRNNmVGbENVUkVMdVdCUm5jNEVwVUNfRWFZWjctWHMtRnl5UE5TektrYWxQWWRLZEFMWWRZTGJ0SVc1X2RNRjhzQmM1X21ma0hsaWozSTF1TUZQbWNJcXI2QjNVc21rM21XQWVHNVkzdno1cXR3QzR1NWh6MGtMUHl2TTNCSGc2S3BHUVZRVnlfd1dtcmxDZHdlQ2szUmxuRm9IX3BZbVhTTFdyQ3dHQnhQc0czQS1BQWhpQ0FSQ3o5dmJZdXY4NHZOMkJPeFQ1S3dESw?oc=5
+- Título: La alimentación inadecuada se relacionó con un 13,8 % de muertes en el mundo durante 2023 - Infobae
+- Fecha detectada: Tue, 15 Dec 2026 23:46:00 GMT
+
+La alimentación inadecuada se relacionó con un 13,8 % de muertes en el mundo durante 2023 Infobae
