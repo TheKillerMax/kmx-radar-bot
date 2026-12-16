@@ -1,0 +1,40 @@
+{
+  "event_id": "04-9f48efa33b7f554c",
+  "category": "SALUD",
+  "risk": "high",
+  "canonical_title": "Exceso de sodio y poca fruta: un estudio vinculó la mala alimentación con más de 7 millones de muertes al año - Infobae",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "elimparcial.com",
+    "infobae.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Exceso de sodio y poca fruta: un estudio vinculó la mala alimentación con más de 7 millones de muertes al año - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSFFpdmtkNGxPUjM0akt2MmlvaFFJVjI4SjVYVDBQM0h1TzMzbXM3N05LVTQ2alk4cXB6c0tDMmZ0TGdMeVhaNlZzbXI1YzVBRXJWMmd3bEhmNHZ4NDhMdzNjdjBVRVVWcTYxWEZ3U1BDcUZmcWlsNDlsUkdKd3BQOURNMDlsUnAwWVgzSkdrZkZodDMxLVFKdE9vY2VlSlVPaEN5YzE5WnRTbFM1eVh5NnRqMzZaMTBXVFVpRUhjRzFSckg5a3ZCY3FBTGd6cEZKU1ZhYm9fMjFzNmV5ckZnbHBhTHJGUVN6SkowOWpBc9IBigJBVV95cUxOZTBRODRNUTNYZ0drd3FpekFFYkFxZXB5emtQdnM2UUpnbFUzd1lBbzdvZ3pPWGpDUkZ5WE01ZERHdXE1MzI3RUU1SE5veUZCcnczWFNkaWZKbndjLTBzejNsOThrdTVaY0NOc3VjOHBUc1ZBMXBrU0k5eTQwclR6dEZ4aGktZmh3WGtqMTVWdXZlamNnRmVGaUplQ3o3VzRHcXdRZ3dWREp2NjVnOEppVXhHTWVfSmU4ZGRlc0xUOUdLVGk5a2ZQN0JjT1I0ZE40d2F1cFhXT2ZDZ1R1eUlwZXYwWjhKTUhCNWdDcGpjMmh4a29pbUhoR0czMGhaN0tONWVwSDg1ZEtpUQ?oc=5",
+      "domain": "infobae.com",
+      "publisher": "Infobae",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 16 Dec 2026 14:07:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Exceso de sodio y poca fruta: un estudio vinculó la mala alimentación con más de 7 millones de muertes al año Infobae"
+    },
+    {
+      "title": "Un estudio internacional relacionó comer poca fruta y demasiada sal con millones de muertes en 2023 y advierte que la mala alimentación también provocó la pérdida de 186 millones de años de vida saludable - El Imparcial",
+      "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQQ1pqdDF6dlVMbHYzU3QwcUtkdDdaSl9vWnFfNGItbno1OXRxcGYxQmRlak9TSGZNc3RUbGwzckg1em9ab0RjTVRQR2ZkVzJyeF9SNnYtNlFLNmcxcnZFQ0dxbzh2d1Z0Wjc4b2R1S1g2YkNkQkc0bDlkN195N2lkOGwyYzcxcWJ6YnlhNHVHemZidzF5Y1V1OGhTRmJ1cVhSTjhJSkZlOHFlNzdwQmR4QXVLd2RNVmxvZHRseWRDcThBTllqR2xmY3NwZGxzTFpZQU5QUk1DVUM2V0M0N29Obl9pNkx4dXgwb1hjMW0xM3N6QjZsM1NmcjRCQ3BveWt6OU03YTk4ZzN3S0d4VmV6MWVJTXdwdnVfcHV3ZnBWTGxxVlFRLWtYNWg0TkRIS0V3RHJpWGZfUVhHVFVNVHlOYjlrOU4yNUF3YkZfVngyajR5Y0ROcHZfWHBWYXk3MjFHR1VFWklscWdYNmd60gGHA0FVX3lxTE5zekhGQ0Z1empSV1g4ek9OclE2bUt2dWVFM0VBM0s5c1lzVlBGRXRnTlN1aG1aTm4tblZuXzZSYnd5WC1rcXh3Qkxxa3N4U0N4c1FjMFhzdEpPeENoTUtiWjl3V3c0VkFTNXo3cWdCdlFrTUhJUVpHM1o0UDdydDVtRDlpVk9yOTJCR2NMcFVHUnRRUXBYLVVPMDJOUEpycVlmcHBULWotRWRuZS1zSC03UkxTUWl3ZG5ZaVZIUEY2T0RMdjF0WkRjOVFEXzc1Ync4U0N3QTNiLUJWMU4yamNza29ZX01xaTV6MmlkcTIxNzE3VzMzSHhWdjhGUm5mWHZPdU0talVOMnZxMnJIaGk5QUdBUjNnbGJiaFRrLUxrcFN1YWJGbGxmdkxhbzVJTkZQRjVTZ21mSWl6M09NWEM3dU5kek9aU1JKM1VlLVlQUDdIaVZKRTdnbXpNZC16bk96dDNRMmExSnlfOHdteGRyVFAzVGpSNzZUVGQ4OU1BX0syR082elU?oc=5",
+      "domain": "elimparcial.com",
+      "publisher": "El Imparcial",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 16 Dec 2026 05:15:44 GMT",
+      "primary_hint": false,
+      "excerpt": "Un estudio internacional relacionó comer poca fruta y demasiada sal con millones de muertes en 2023 y advierte que la mala alimentación también provocó la pérdida de 186 millones de años de vida saludable El Imparcial"
+    }
+  ]
+}

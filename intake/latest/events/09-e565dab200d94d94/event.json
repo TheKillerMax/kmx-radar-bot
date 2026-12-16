@@ -1,0 +1,28 @@
+{
+  "event_id": "09-e565dab200d94d94",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "N° 26-2026: La Agencia Espacial Europea prepara el eclipse solar total del 12 de agosto - ESA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "esa.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "N° 26-2026: La Agencia Espacial Europea prepara el eclipse solar total del 12 de agosto - ESA",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOW9Ndjh6ZjJ2X3Uwd0RCM2s3QnU0b0lrZTgxcXgtMm9LZE8zMGI0OXFid2owcmxuaVplTHd4b0VJbkhYZmNzQjNfX0xJYmxlblVVTmRHd3hMOEZTVXdLWjNNdzFaS3ljLVEwcENpR2d3WlQ0UHUzbnlYSGtJc1BvSWdBWW9TZmN1eHpYQWtYQ0h0VVd2c0ttTlFZQnYxY3J0bjN4bVNIRThDalRoWUFGSWQtMGNseWk4c0k4TFp1aFhQdk91UnV3YmJ5STFtY0JQZVE?oc=5",
+      "domain": "esa.int",
+      "publisher": "ESA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 16 Dec 2026 18:48:16 GMT",
+      "primary_hint": false,
+      "excerpt": "N° 26-2026: La Agencia Espacial Europea prepara el eclipse solar total del 12 de agosto ESA"
+    }
+  ]
+}

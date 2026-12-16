@@ -1,0 +1,40 @@
+{
+  "event_id": "03-dae02ae3e1193fcd",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Axiom Space afirma que trasladó una carga de trabajo de IA en ejecución entre satélites - Unite.AI",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "diariobitcoin.com",
+    "unite.ai"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Axiom Space trasladó una carga de IA entre satélites en órbita - DiarioBitcoin",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnotUVlQOXdfT1dnQWJjX01mTkNXNmxXbEJQY29WSDFwUDZRQ2dyQ3MzcFVUMW9xY3JhQzJSMjhLU3hjXzVQT2JZazVKdFpqOWdIZm1rNmFfR2ctc2JQbnMzenhBY2w0Z0EwOFFYMGhfNGo1bzRZa2RuOXVRbmlWb0F0dGtOYlZpb0xYcXRhTkJ0U1MyVHVOQjNyUEM0a0VKbUtfUlFTdw?oc=5",
+      "domain": "diariobitcoin.com",
+      "publisher": "DiarioBitcoin",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 16 Dec 2026 17:17:03 GMT",
+      "primary_hint": false,
+      "excerpt": "Axiom Space trasladó una carga de IA entre satélites en órbita DiarioBitcoin"
+    },
+    {
+      "title": "Axiom Space afirma que trasladó una carga de trabajo de IA en ejecución entre satélites - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTjhGb19qS0RiQ1JrV1NXRzZVaUM0T0UwQTNJLVBsVmUyRmVNT25sQjZjWk5HcVlkSXI2UWEyOS11b1RPaTJpNW43N2h1MUxuVDZjaTBiRWMwNDZUV19sU1YtSm9KRG5uRmM1NHlHWlQtX0p5X2t2bG5zdGNGYURmenZR?oc=5",
+      "domain": "unite.ai",
+      "publisher": "Unite.AI",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 16 Dec 2026 16:56:20 GMT",
+      "primary_hint": false,
+      "excerpt": "Axiom Space afirma que trasladó una carga de trabajo de IA en ejecución entre satélites Unite.AI"
+    }
+  ]
+}

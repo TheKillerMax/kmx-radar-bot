@@ -1,0 +1,40 @@
+{
+  "event_id": "05-81718a59e8e933cd",
+  "category": "SALUD",
+  "risk": "high",
+  "canonical_title": "Mujeres, presos en celdas compartidas y enfermos crónicos sufrieron el mayor impacto emocional por la covid-19 en prisión - Fundación Descubre",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "fundaciondescubre.es",
+    "ugr.es"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "El impacto emocional de la covid-19 en prisión - Universidad de Granada",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94cUFvOExONVBsYU1HQnFrTkZ1WUlxZXYtSUxyQkEydDd6dkNuNGZMUUlCb2hCYWEwa3BQR0FnVmhtaEszLUFEampLUEl3MjdBNEJILU1XOTRlcENvTHNyZS1UTDFVaUpOZ1pjNndyMFRCaXZfd2RKckUxYUgwZw?oc=5",
+      "domain": "ugr.es",
+      "publisher": "Universidad de Granada",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 16 Dec 2026 09:46:00 GMT",
+      "primary_hint": false,
+      "excerpt": "El impacto emocional de la covid-19 en prisión Universidad de Granada"
+    },
+    {
+      "title": "Mujeres, presos en celdas compartidas y enfermos crónicos sufrieron el mayor impacto emocional por la covid-19 en prisión - Fundación Descubre",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQVA3VUZEVE9Wb20tdzI2SEFHWWozdDk4c3RCdU03Zzg2aEtfM3ZiRjVqWHluMUtKT1FFQXNHZUxsTFhSYnBxQkZET3B3SDhoMUQ3VDBmTDBhWHA1Z0ViNEc2UHlvNElBWllmbWFxbVJQbi1WUXJfb1lxWW92SUpCMUdibUFPVVpQMHBWQ3h4UGNHM2k0QzIydHhCTDRnZTlHNVZaX3F0ZTdPNl91RHVEajFldUZubWgzTEJhM1NWRFdYcjF1VUVCZG00cmZNa2JIWGhvTGhQZDBhRlhaQzRmeFVHek5JWVVoeW5KQ1RiYkI?oc=5",
+      "domain": "fundaciondescubre.es",
+      "publisher": "Fundación Descubre",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 16 Dec 2026 08:36:01 GMT",
+      "primary_hint": false,
+      "excerpt": "Mujeres, presos en celdas compartidas y enfermos crónicos sufrieron el mayor impacto emocional por la covid-19 en prisión Fundación Descubre"
+    }
+  ]
+}
