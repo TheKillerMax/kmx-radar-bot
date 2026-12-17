@@ -1,0 +1,28 @@
+{
+  "event_id": "08-a04d0eac32f567ad",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Agreement on Greece's accession to the ESA Convention signed - ESA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "esa.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Agreement on Greece's accession to the ESA Convention signed - ESA",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT3VLa2hMWXBRNTNHVksxMGZWeDBlZ19GamFCNzVxYzZ3STJXajNvNzFaNzdaSzYwT2FSVndaZFlPeXlxNVpnT1BKcF9icmF1WW1IUERtbEw3aG0wMVRwT29WYTk3b2ljV0NGbnY5RWViTjdzd1RIZEd2XzJ6Ry1sejZFUXNfZUdrVjVoM3pleXpSYkhkd2ZDVkswUkNMVUZCdTlGUjFKdVEzeFdOa1RmTWNEbExQMFlycm1j?oc=5",
+      "domain": "esa.int",
+      "publisher": "ESA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 16 Dec 2026 18:45:55 GMT",
+      "primary_hint": false,
+      "excerpt": "Agreement on Greece's accession to the ESA Convention signed ESA"
+    }
+  ]
+}
