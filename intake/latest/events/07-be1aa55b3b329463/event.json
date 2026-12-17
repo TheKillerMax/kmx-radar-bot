@@ -1,0 +1,30 @@
+{
+  "event_id": "07-be1aa55b3b329463",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "El G-20 aprueba la “Declaración de Doral” sin el respaldo de Brasil y ninguna mención a Ucrania - EL PAÍS",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "elpais.com"
+  ],
+  "high_trust_domains": [
+    "elpais.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "El G-20 aprueba la “Declaración de Doral” sin el respaldo de Brasil y ninguna mención a Ucrania - EL PAÍS",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTXBodWdqM2lCeHkwc2pKY010cERfbVY3NkptMFNIOEtrb291d2docEdfaGtyQl83M0RjRzdjMmZMTGdvTG0xeXZHU1ZpdTdwTTFfVDhfRWpZa2hpaHVnVTllSHdzWWZzSEFTaDVEQ3JJUXFnLWwzWUpLMjFJR1dOejBVN3QyODZUczBnUXdMUzJJOXEybEVPU3Rzc2x1cUpVdFNWeUhKUUF4QjVmU1IyeS1GNC1meGpSTEhlNmRtRlVMb1ZnM1YzQ3E1ck5WLWxhUzJOR0w4a2FCUdIB7gFBVV95cUxOMFBDUUtWa25hWWMwTnhSai12UVpmZFItNC02Vnp5enNKb0JlOEllazNZblBZeW81U2Vvb05pSnpiQ3pOc3JUUzVlUU9OV1lXd25ycEJPQTZDeVgtcEVWS1ZCTzM4VWdhdmV3NkJRLW1xUkhFOV9kZkZtQnBaYW4xaEZrbTJLdkplZC1ueXJvWk1WLUxIVnVtZEtKTm55Q0dMWkM0NGsyLUN1MzA5QW9pcFhaU1FyU3RENkVpdVRoMGV1Q25oc3JMa2hhN2tBdzJCS2hUS19paWVsai1PNnFmeWplNGtqMGI5eDFmTVBB?oc=5",
+      "domain": "elpais.com",
+      "publisher": "EL PAÍS",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 15 Dec 2026 22:17:18 GMT",
+      "primary_hint": false,
+      "excerpt": "El G-20 aprueba la “Declaración de Doral” sin el respaldo de Brasil y ninguna mención a Ucrania EL PAÍS Restaurante calcula pérdidas de $100,000 tras G20 en Doral Telemundo Miami (51) Concluye en Doral la cumbre del G20 con los líderes mundiales pendientes de la energía, la IA y las crisis globales WPLG Local 10 G20: Trump dice que está abierto a salvaguardas para la IA, pero rechaza regulaciones globales Hartford Courant Los líderes que ya no se inclinan ante Trump The New York Times"
+    }
+  ]
+}

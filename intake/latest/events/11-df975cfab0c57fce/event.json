@@ -1,0 +1,30 @@
+{
+  "event_id": "11-df975cfab0c57fce",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "¿Podría un rediseño radical de las alas de los aviones reducir drásticamente el consumo de combustible? - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "¿Podría un rediseño radical de las alas de los aviones reducir drásticamente el consumo de combustible? - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdFBZOV9iNi1QTHdOdW9DYmpCTkVjMUt0TzE0ZTRnbzNzeTZRcC1aMFM0eWxHbTN6ZHllT0Iwb1VUNnIzNUhoR3poWEVoUnNHVGtJT2s1NWFzaDNFaDUwRVpOQlNJTEltRmFFN0thUTNveXJpODJhTkF6Q2lDaHZsMm5CTDlYWDZfMTIwcElKeTJDeXA4akww?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 17 Dec 2026 01:49:00 GMT",
+      "primary_hint": false,
+      "excerpt": "¿Podría un rediseño radical de las alas de los aviones reducir drásticamente el consumo de combustible? CNN en Español"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "event_id": "10-17ffb2d7daf22bfe",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "\"US$ 1,7 millones en una sola llamada\": Dentro del imperio mundial de las llamadas fraudulentas en Ucrania - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "\"US$ 1,7 millones en una sola llamada\": Dentro del imperio mundial de las llamadas fraudulentas en Ucrania - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUDhPUUhmYklJUmp4T0pGa0dpN1Z0bGhsWThzLUhVbjQzUVRhWHRrY05ia1Rfc28xNFg0WWFQdVR1NlVoRm5UY2NmLXVQemYtaVBROGJVdk1vazhGWllwQkNCLW5ma3pYYjFoZFJBZ0ZDb2NCLWUydGR3UmRVNy1xeUMxYllqTFl2VWV5TmNyVnBqUjdn?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 17 Dec 2026 10:08:00 GMT",
+      "primary_hint": false,
+      "excerpt": "\"US$ 1,7 millones en una sola llamada\": Dentro del imperio mundial de las llamadas fraudulentas en Ucrania CNN en Español"
+    }
+  ]
+}

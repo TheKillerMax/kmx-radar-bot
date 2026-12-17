@@ -1,0 +1,30 @@
+{
+  "event_id": "09-d8c3ec0b9d34d276",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Las autoridades trabajan para detener al agente federal acusado del homicidio de Alex Pretti. Esta sería la situación - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Las autoridades trabajan para detener al agente federal acusado del homicidio de Alex Pretti. Esta sería la situación - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdkU3NTZXY0NjdDRiVmdiRVNmZlVIMFpwalFiWUpQWXdwQmtPNlFkQ3g4QlI5MW9IMW11LWgwYWVLeDlYYkkwVmNoWnpxbzNiSDFMdVFBMmttd2pvWkFGNG5VVkRWdDQwemJwOVppeXUyX1JDWGYzZ1U2djdBbTVIcE9sdWpoMXNkdkl0clJhSXA?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 17 Dec 2026 12:01:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Las autoridades trabajan para detener al agente federal acusado del homicidio de Alex Pretti. Esta sería la situación CNN en Español Fiscales de Minnesota acusan de asesinato a un agente de la Patrulla Fronteriza de EE.UU. por la muerte a disparos de Alex Pretti Democracy Now! Acusan de homicidio a un agente de inmigración de EE.UU. por la muerte a tiros del enfermero Alex Pretti en Mineápolis BBC Caso Alex Pretti: ¿pueden juzgar por asesinato a agentes federales? USA Today Emiten orden de arresto nacional contra el agente Jesús Ochoa, acusado de matar a Alex Pretti durante protesta contra redadas KWCH"
+    }
+  ]
+}
