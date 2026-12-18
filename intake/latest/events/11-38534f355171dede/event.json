@@ -1,0 +1,30 @@
+{
+  "event_id": "11-38534f355171dede",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Así lucieron Maduro y Flores en su última audiencia ante la corte en Nueva York, a la cual accedió CNN - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Así lucieron Maduro y Flores en su última audiencia ante la corte en Nueva York, a la cual accedió CNN - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUElKRnJfM2ladGdwUk53bW81SUkyV21MMHJPMzgyXzZxQVR4U2VJVl9veHJBSzB5SVQ1ODVNMHpmdThMMXNaYmVvb3NvVmtOcmpOb2xsSUlWYk1kMUdrSFgxdnJlTEk2YzkydV9OTmVBenlfcFV0SERhUVZIejh4UUxSWjNzc3FGWUZCOTdjTQ?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 18 Dec 2026 02:28:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Así lucieron Maduro y Flores en su última audiencia ante la corte en Nueva York, a la cual accedió CNN CNN en Español Juicio Nicolás Maduro y Cilia Flores: se presenta el rechazo a inmunidad ante jueza en Nueva York Univision Expresidente venezolano Nicolás Maduro vuelve a la corte e insiste en que posee inmunidad soberana Chicago Tribune Departamento de Justicia dice que Maduro y su esposa “son como cualquier otro narcotraficante o torturador” y no son inmunes CNN en Español Nicolás Maduro y Cilia Flores vuelven a la corte de Nueva York. Esto está en juego en la audiencia CNN en Español"
+    }
+  ]
+}

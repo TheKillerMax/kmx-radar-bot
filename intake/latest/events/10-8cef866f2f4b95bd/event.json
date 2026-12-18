@@ -1,0 +1,30 @@
+{
+  "event_id": "10-8cef866f2f4b95bd",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Por qué la población de EE.UU. creció al ritmo más bajo registrado en la historia del país - BBC",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "bbc.com"
+  ],
+  "high_trust_domains": [
+    "bbc.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Por qué la población de EE.UU. creció al ritmo más bajo registrado en la historia del país - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zREZ2dFRlQi1LcDFyRG1IU2hYU2d3QXpKM2V1UVdaYVBMNTluNDRZNzA3cmE3WFpVNEUyb2JOaV8wbEdjQzJhT2pPNkVSZENDcHd3WXZ6NlhPYkdf0gFiQVVfeXFMTWt1OWZFclhQWUlrdElaU0lhT3l4aW9EeWJzZ3dzVlFWVVhKZXNwdmZYMkJ5MFZOWmlmeGxDYUdsNXVCWHFqZzlQQUN5R25FLW4weGNLUG5jTVA3RWQ1SjZVVFE?oc=5",
+      "domain": "bbc.com",
+      "publisher": "BBC",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 17 Dec 2026 19:18:36 GMT",
+      "primary_hint": false,
+      "excerpt": "Por qué la población de EE.UU. creció al ritmo más bajo registrado en la historia del país BBC Población de EEUU creció al ritmo más lento jamás registrado en medio de batida migratoria de Trump CTPost Estados Unidos registra más salidas que llegadas de migrantes por primera vez en décadas Univision EE.UU. registra el menor crecimiento demográfico de su historia tras la ofensiva migratoria de Trump Bloomberg La inmigración en EE. UU. cae con claridad por primera vez desde la década de 1930 The New York Times"
+    }
+  ]
+}

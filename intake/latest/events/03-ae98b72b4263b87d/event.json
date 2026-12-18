@@ -1,0 +1,40 @@
+{
+  "event_id": "03-ae98b72b4263b87d",
+  "category": "ECONOMÍA",
+  "risk": "medium",
+  "canonical_title": "¿Terminó el BCE de subir tasas? Deutsche Bank ve mayor obstáculo en marzo - Investing.com México - Finanzas, Bolsa y Forex",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "es.investing.com",
+    "mx.investing.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "¿Terminó el BCE de subir tasas? Deutsche Bank ve mayor obstáculo en marzo - Investing.com México - Finanzas, Bolsa y Forex",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTS1nNzdMM3YzLXBvQ2pTbk5TajNIWHFEdXRNWXhvREhFSy1HUWluOEhhU1gtTVhlV3hEZFNPUWRmQ28wbDBpUVVpdHVFT1dsRzFTekRkcXpqVlhOYUFoVUhKWEQzSUFSY1RUZjNYVTIzcThTTlZQNENPQjYwRnRDQmtIVEdFLXktMHN6aHJOT0c4eXRUUjlSZjlqenJqQU50SlNIQklJY2xuNU1MeHgxTHdtSG9YN2NWOWJmT2YtWQ?oc=5",
+      "domain": "mx.investing.com",
+      "publisher": "Investing.com México - Finanzas, Bolsa y Forex",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 18 Dec 2026 08:08:29 GMT",
+      "primary_hint": false,
+      "excerpt": "¿Terminó el BCE de subir tasas? Deutsche Bank ve mayor obstáculo en marzo Investing.com México - Finanzas, Bolsa y Forex"
+    },
+    {
+      "title": "¿Ha terminado el BCE de subir tipos? Deutsche Bank ve más obstáculos para marzo - Investing.com España",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRTZmeG5PRGRfM1RSVno0Y2VpbFBzTWNoVGctYW1zMXQ1cmhXdUloUzVDV1lPZG9adDFjOV9oMXNtdnBFa2VQQUt5Vk9UbkRVck1xQ25rNkRleExNQ2t4eWgyMlVaV1BMVF9XQkMzSFMwNXVvb3RQNTdwZzQyZG9RNWc3OFJZdmJ4QTRTU1F6VGV4N0ZqQl9iLVp0U0NfYnl1dDVVcUlpX01pMmQ2VmZJU2labVRmMzJWVUNxdzVDOHctWW1NOTI0?oc=5",
+      "domain": "es.investing.com",
+      "publisher": "Investing.com España",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 18 Dec 2026 08:02:00 GMT",
+      "primary_hint": false,
+      "excerpt": "¿Ha terminado el BCE de subir tipos? Deutsche Bank ve más obstáculos para marzo Investing.com España"
+    }
+  ]
+}
