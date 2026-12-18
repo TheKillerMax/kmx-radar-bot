@@ -1,0 +1,30 @@
+{
+  "event_id": "12-d8c3ec0b9d34d276",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Las autoridades trabajan para detener al agente federal acusado del homicidio de Alex Pretti. Esta sería la situación - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Las autoridades trabajan para detener al agente federal acusado del homicidio de Alex Pretti. Esta sería la situación - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdkU3NTZXY0NjdDRiVmdiRVNmZlVIMFpwalFiWUpQWXdwQmtPNlFkQ3g4QlI5MW9IMW11LWgwYWVLeDlYYkkwVmNoWnpxbzNiSDFMdVFBMmttd2pvWkFGNG5VVkRWdDQwemJwOVppeXUyX1JDWGYzZ1U2djdBbTVIcE9sdWpoMXNkdkl0clJhSXA?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 17 Dec 2026 12:01:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Las autoridades trabajan para detener al agente federal acusado del homicidio de Alex Pretti. Esta sería la situación CNN en Español Caso Alex Pretti: ¿pueden juzgar por asesinato a agentes federales? USA Today Titulares de 16 de diciembre de 2026 Democracy Now! Fiscales de Minnesota acusan al agente federal Jesús Ochoa del homicidio de Alex Pretti. La batalla legal podría ser larga CNN en Español Instan al agente de Patrulla Fronteriza acusado de la muerte de Alex Pretti a que se entregue Telemundo Miami (51)"
+    }
+  ]
+}

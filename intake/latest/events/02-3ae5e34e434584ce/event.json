@@ -1,0 +1,40 @@
+{
+  "event_id": "02-3ae5e34e434584ce",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "La NASA reveló las primeras imágenes del telescopio Roman: una nueva ventana para explorar los misterios del universo - Izquierda Web",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "fayerwayer.com",
+    "izquierdaweb.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Así se ve el universo con el telescopio Roman: Las siete primeras imágenes de la NASA - FayerWayer",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUHd0T1QxQzdoTkNlY210WEhBRFlBMGFjS3BSN2owbEZZbkI4UHN6NXg3aTh2S0ktdDEwNGYzZjZNamZ0T3hab0oyS0ZkTElHZ1NqZE9BLUkyRU5mTVRTQ1FZbzJGb1hONE03QXlhdTE0M2pzWU9oTjF3cHkwdGNRM3BJY2pqUU1scFZFZXgwMkRrQjJtb2Vyd094aGk0QzdVY0JiS3E3QnBObWJlOW14WmtUU2pKWUVFQ04zX2gtc0Q3Njlld29LdmYxaw?oc=5",
+      "domain": "fayerwayer.com",
+      "publisher": "FayerWayer",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 17 Dec 2026 23:49:36 GMT",
+      "primary_hint": false,
+      "excerpt": "Así se ve el universo con el telescopio Roman: Las siete primeras imágenes de la NASA FayerWayer"
+    },
+    {
+      "title": "La NASA reveló las primeras imágenes del telescopio Roman: una nueva ventana para explorar los misterios del universo - Izquierda Web",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWl9NMTY0NTBtb0RvenNoOXoxd1RtUUVWcVVGZVZjWlA4ZVRZY3RFaXJVNHduU241QW9oSWJSdHNVTkRLNkIzbkx4eHp6UWdlVjg5VnNTLTVCd1VKUjRjTFJKQV9PY1ZRSWtXUXNlNFlrQ0g3T3NPaGJKSlFWRXAwMVRpdXAzT3loMHBfSGxPT3FybFVKV01aUXRwREt3SG1nelNFTUdKU3hyWG1RN1JRSzhMNWJFYV83V2xXTE9MMk8wZ2NQaGY0LUNZUWZMUjZFZWlVaGVsNG1QQQ?oc=5",
+      "domain": "izquierdaweb.com",
+      "publisher": "Izquierda Web",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 17 Dec 2026 19:37:36 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA reveló las primeras imágenes del telescopio Roman: una nueva ventana para explorar los misterios del universo Izquierda Web"
+    }
+  ]
+}
