@@ -1,0 +1,28 @@
+{
+  "event_id": "09-43e5280f2152ecbd",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "SAGA for quantum key distribution - ESA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "esa.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "SAGA for quantum key distribution - ESA",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PMzlpWXNjMVlCeVJhZkc3U21FRmFiMTRjQ09QN2laZzlzMVZCSVdPb3Npa2VVRjJyY1hSeGY5UTVFMFl3R3RTdEdvWFVXcWt6NUNnZHVEZEVucTVvMDgxVlpsV2Vjb1ZvTXV3VUNjZw?oc=5",
+      "domain": "esa.int",
+      "publisher": "ESA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 18 Dec 2026 00:51:45 GMT",
+      "primary_hint": false,
+      "excerpt": "SAGA for quantum key distribution ESA"
+    }
+  ]
+}

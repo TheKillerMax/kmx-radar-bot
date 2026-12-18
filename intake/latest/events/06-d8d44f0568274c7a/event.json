@@ -1,0 +1,28 @@
+{
+  "event_id": "06-d8d44f0568274c7a",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Space Debris: Is it a Crisis? - ESA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "esa.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Space Debris: Is it a Crisis? - ESA",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ReW5mc0ZJUXJDVi1qaG9MaV9WZVFNZk5HejdZWHFDM3BEbTdtV2NVVXRBNW1HbnFuUDdwV01sRnA3a2ZVb2Rpb0lCRnJIQ1hOOTFxODQ4SnpIOXFWc1JUTXJjRlNQdWM?oc=5",
+      "domain": "esa.int",
+      "publisher": "ESA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 18 Dec 2026 04:23:55 GMT",
+      "primary_hint": false,
+      "excerpt": "Space Debris: Is it a Crisis? ESA"
+    }
+  ]
+}

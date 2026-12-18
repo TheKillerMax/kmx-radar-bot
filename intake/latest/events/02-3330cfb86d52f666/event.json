@@ -1,0 +1,40 @@
+{
+  "event_id": "02-3330cfb86d52f666",
+  "category": "MUNDO",
+  "risk": "high",
+  "canonical_title": "Diputados de Junts reciben con aplausos y gritos de 'president' a Puigdemont en el Parlament - El Diario Vasco",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "diariovasco.com",
+    "facebook.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "🏛️👤 Así ha sido la vuelta de Carles Puigdemont al Parlament por primera vez desde 2017: entre aplausos y gritos de “president”\n\n👉 Puigdemont anunció este viernes su renuncia al escaño durante su regreso al Parlament, nueve años después de instalarse en Bélgica. Este viernes ha sido recibido entre aplausos de Junts, ERC y Aliança Catalana, mientras que el presidente Salvador Illa lo saludó de forma cordial y Vox no participó de la recepción\n\n🎥 Europa Press\n\n#Puigdemont #Parlament #SalvadorIlla #Cataluña #Política - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSHpOLS1QMzhsaXNwM3FwNTkxMGpfOGZ6ZlNldV8xcFcteWNqZ01TcDgwZ2JiOXVZMVZ0c3p5cmI2d1pwREZYS0h3VUItTDNDcHJ6VDI4Nk1vb1FuR1ZJOFRmVkdzTHU4NzJ2ZzZIRlNDWW5UUlNsTklaM2IxT250Wm1iZjFkUnc2YzZhSTk3OWZRWkRsOVY4MVhLUngtckJrSnpBQUxYeldiY0dQSXdmUFROQ21SVDB2R1F1TFctdWE2UVhmVDNtd3NVdnBydnZkVWQwdTAwX1ZOTUowaG9GN3g2Zw?oc=5",
+      "domain": "facebook.com",
+      "publisher": "Facebook",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 18 Dec 2026 08:58:26 GMT",
+      "primary_hint": false,
+      "excerpt": "🏛️👤 Así ha sido la vuelta de Carles Puigdemont al Parlament por primera vez desde 2017: entre aplausos y gritos de “president”\n\n👉 Puigdemont anunció este viernes su renuncia al escaño durante su regreso al Parlament, nueve años después de instalarse en Bélgica. Este viernes ha sido recibido entre aplausos de Junts, ERC y Aliança Catalana, mientras que el presidente Salvador Illa lo saludó de forma cordial y Vox no participó de la recepción\n\n🎥 Europa Press\n\n#Puigdemont #Parlament #SalvadorIlla #Cataluña #Política Facebook"
+    },
+    {
+      "title": "Diputados de Junts reciben con aplausos y gritos de 'president' a Puigdemont en el Parlament - El Diario Vasco",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNem9MdmYtUkg1TlBsQ01vUkFfQ0xIMDFaMS1CTWRITzI1emxmeWFCMHRqaDkwYUQwN0l2QUxnZmpIcmItVWtFOW5OenBPcEJMcjdKWlRfdm9CbldTMXR4NFFuOERmTm9PbzJPaU1PRmtHc3J4dGNNSGdocUdfY3RtYVJTVldxdWxnQ3N5U1UyUDJTMGItM1VlbFhQOUtiZlZmTlNjNVRRUG9Nb2Mxb2RTMi1mSkVxcVRqYjJTR9IBwgFBVV95cUxPSU9IUWpKSHZpNHNrWEJLaDgzVnJqWldOS3pQMUt6bHlZWTBaUlFhZHdXQ1NVbUpYSVJ1ZWhlYjhYTFRzMzIyel91UUVzVmVkcmVoSlY1b2U5dzQ1bC1pY2cyVHBEZFk0Uzdnb3lvNWo2eUktVGdXb2VwQ00xUlFaNjE3YWhMUUY1UUJ3U25MN2VuVXhEV1V4QUFNb2pMYWVEWmtFZmJHVEVlbFpLb1JxUUFlS01QOV95WExUSnM1UWJadw?oc=5",
+      "domain": "diariovasco.com",
+      "publisher": "El Diario Vasco",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 18 Dec 2026 08:15:22 GMT",
+      "primary_hint": false,
+      "excerpt": "Diputados de Junts reciben con aplausos y gritos de 'president' a Puigdemont en el Parlament El Diario Vasco"
+    }
+  ]
+}
