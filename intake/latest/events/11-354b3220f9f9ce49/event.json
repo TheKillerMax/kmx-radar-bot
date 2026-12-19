@@ -1,0 +1,28 @@
+{
+  "event_id": "11-354b3220f9f9ce49",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Sigue en directo el desayuno informativo con el Director General de la ESA Jean-Jacques Dordain - ESA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "esa.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Sigue en directo el desayuno informativo con el Director General de la ESA Jean-Jacques Dordain - ESA",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNeHB2ZWFMMW9iVG0tVDl0RExneTJkR3A3UkNhZTZya3dkWWJPbmR4dzR4eEp6RWU5TmlZcElwckZ6Z2FhaUNGb0QzR3BRTmpncXVnNHJoVEdGTllWV1BLMXhEc3FVcGNYc2x6MzBvckdKRGlrWWJROWhZNVdseGg3bHFnM3ZFTHNQdFBfblcyNmR0MEZaXzNyUXRjV0RiUlBZcG90NlNKZmhpbkNkMFZVU3R5YXNmVmtiejhDX3U1em1FQnVqaldQUnhLNllXV0xWQTczeFVLVVBSTlpaWlZETVktSWVTb1pEbE1oRkVzVW1FMDF1S243djVIVlpfbTg?oc=5",
+      "domain": "esa.int",
+      "publisher": "ESA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 18 Dec 2026 10:42:52 GMT",
+      "primary_hint": false,
+      "excerpt": "Sigue en directo el desayuno informativo con el Director General de la ESA Jean-Jacques Dordain ESA"
+    }
+  ]
+}

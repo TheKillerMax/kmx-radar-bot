@@ -1,0 +1,28 @@
+{
+  "event_id": "08-d8d91fc560243112",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Cassini-Huygens: a Saturn success story - ESA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "esa.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Cassini-Huygens: a Saturn success story - ESA",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FanYyazQ5dzhCZElOQWpDalVWdHlVRFk0V3lQU3hxdm1mQ3JTYmpER2JkZzNOa2wyaU9YbWs5OTg3TE4wVTMwVmJ5Wkd3RC1idUgydlpnbFpmUV9aR043Uk9DZUhDQWRwV1N4N05nVU1yeUNZTnc?oc=5",
+      "domain": "esa.int",
+      "publisher": "ESA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 18 Dec 2026 10:02:02 GMT",
+      "primary_hint": false,
+      "excerpt": "Cassini-Huygens: a Saturn success story ESA"
+    }
+  ]
+}

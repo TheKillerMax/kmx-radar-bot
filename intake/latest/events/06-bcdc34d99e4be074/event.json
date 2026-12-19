@@ -1,0 +1,28 @@
+{
+  "event_id": "06-bcdc34d99e4be074",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "El telescopio espacial Nancy Grace Roman de la NASA observa crisol estelar en el complejo de la nebulosa de Carina - NASA (.gov)",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "ciencia.nasa.gov"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "El telescopio espacial Nancy Grace Roman de la NASA observa crisol estelar en el complejo de la nebulosa de Carina - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXdjJ4NXQzZ21oQnJIS2ItRkZ5Mnc4TVkxYjNsekI5UVc4dDhRUndtM0lQaWFENVFCLW96WWs2TFdKbENtUS1KdkxtR0o2RkJIVm1kQWdzRzFUaTV2dkluVG9WSXR3azVlWlhfakxjOGo5M0taYUg1YUFB?oc=5",
+      "domain": "ciencia.nasa.gov",
+      "publisher": "NASA (.gov)",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 19 Dec 2026 01:04:23 GMT",
+      "primary_hint": false,
+      "excerpt": "El telescopio espacial Nancy Grace Roman de la NASA observa crisol estelar en el complejo de la nebulosa de Carina NASA (.gov)"
+    }
+  ]
+}

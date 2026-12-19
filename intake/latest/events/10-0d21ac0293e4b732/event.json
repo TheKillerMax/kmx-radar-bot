@@ -1,0 +1,28 @@
+{
+  "event_id": "10-0d21ac0293e4b732",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Roman de la NASA captura estrellas atípicas parpadeando en la Gran Nube de Magallanes - NASA (.gov)",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "ciencia.nasa.gov"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Roman de la NASA captura estrellas atípicas parpadeando en la Gran Nube de Magallanes - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbUZZalctck5PeEF3UExrZm0yLVM3NktSckhodEFtTXo5UDI0Wk9HeElXY0lvWTVmMVNwVEd3Ti01UFlsbVkyTzVPaVJ2NWx6bXpCSWZHVGdabkVCbTkyQmdiVENzbUtkRXAyTlNZaGdSR1oyTUJlUl9NSjlGZ0ZzX18yWDgxYkpnSEJid2s3R2Nndw?oc=5",
+      "domain": "ciencia.nasa.gov",
+      "publisher": "NASA (.gov)",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 18 Dec 2026 13:13:05 GMT",
+      "primary_hint": false,
+      "excerpt": "Roman de la NASA captura estrellas atípicas parpadeando en la Gran Nube de Magallanes NASA (.gov)"
+    }
+  ]
+}
