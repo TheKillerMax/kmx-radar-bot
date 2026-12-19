@@ -1,0 +1,54 @@
+{
+  "event_id": "01-7bfb691887cc61f5",
+  "category": "MUNDO",
+  "risk": "high",
+  "canonical_title": "SaIvador Illa, \"dispuesto a colaborar\" con el próximo Gobierno de Feijóo si \"respeta\" a Cataluña - EFE - Agencia de noticias",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.555,
+  "primary_source_present": false,
+  "independent_domains": [
+    "efe.com",
+    "eldiario.es",
+    "eltriangle.eu"
+  ],
+  "high_trust_domains": [
+    "efe.com"
+  ],
+  "article_count": 3,
+  "rank_signal": 0.71,
+  "sources": [
+    {
+      "title": "SaIvador Illa, \"dispuesto a colaborar\" con el próximo Gobierno de Feijóo si \"respeta\" a Cataluña - EFE - Agencia de noticias",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV2JSLXpwUE8wNjhNaUNjblVqb2ZNekktOGpnMnpkTHdBR0xUSXNDOF9pQ21JVjlhYllFQWpqUmJ2WTVLVkpYOVRfQ2JxalpvVVZuSXd0ak9ibGtKS2FKNVV3V2Y4Yk1NQkN6R3FLeF9JenRDRzNEZDRoS29ZUWtxSw?oc=5",
+      "domain": "efe.com",
+      "publisher": "EFE - Agencia de noticias",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 19 Dec 2026 16:34:57 GMT",
+      "primary_hint": false,
+      "excerpt": "SaIvador Illa, \"dispuesto a colaborar\" con el próximo Gobierno de Feijóo si \"respeta\" a Cataluña EFE - Agencia de noticias"
+    },
+    {
+      "title": "Illa se muestra dispuesto a colaborar con el futuro Gobierno de Feijóo si \"respeta a Catalunya\" - elDiario.es",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSHJCZEZoYnM1ZTZPZlVSQ2cySnJIcncxVEZXVDV0bjhULTFQVnc4amdSalM4RExUajlPRm5QVHRKcU1CT1NZdUdtX0RkQkVROFRyY0lJblpUMnJ5SXcwRExmN2xSUW1kUFB4Q244ZHd6aFBPQW12OU94TS1UT2lsLTR3Z0tRS19PcFBaOGxySDl1RkoxWUdDOHNuZmJ3RmhRUkZGVlBLT1Y4RUhGWmZuVzcwdVJ3VW4yOTZmNVVMalhPUGtx0gHKAUFVX3lxTE5iT0pybnZvdUhUSFJXYk0xRUxRWjBERVRwT1VOaFNaUWgzNzlyQjFoZjN0SzUwZEpQMmh5NE5mTlNsSTY5TklHT2c2T3dZVWQ4akhjNlVqdTRHTnRSbGxxcHF2b2ptTlNlYkpSU2FWWV95SjZLOGtJRDVReVNwUVNEdFhWMG5iYlVJQ3Nib01lNGxKTGxqRXlvNHdaS0szU2ZuWG1aNEdCbld6YjJ4U3BpLW5oN3M0cm5LTEVkYTRGVjVRcDBlbW52YVE?oc=5",
+      "domain": "eldiario.es",
+      "publisher": "elDiario.es",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 19 Dec 2026 14:11:22 GMT",
+      "primary_hint": false,
+      "excerpt": "Illa se muestra dispuesto a colaborar con el futuro Gobierno de Feijóo si \"respeta a Catalunya\" elDiario.es"
+    },
+    {
+      "title": "Illa se abre a colaborar con un futuro gobierno de Feijóo si respeta a Cataluña - El Triangle",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSzNOck5tVGpnWnVWUEt3aWFJaS1TVlNRYTMwelZQMUg0aDlhTGVNcGdwdHdyN2J0MzZSV0hndmI3bnBaRElqYW5RX2xSTHZleEVPSW5tY2Q5VVZUZDE5WXZPdFRTaFlBY3psS0xKRmgtZ3E0QWR1eXB6d0VZamdCWVpDbTVqRnNMZFdtdlJiRzFwVlVLYlJDTS1yRl81QnlUX0tJdjMtV01rQlRBWmhJQUNnazFackFBdzRFSg?oc=5",
+      "domain": "eltriangle.eu",
+      "publisher": "El Triangle",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 19 Dec 2026 14:44:13 GMT",
+      "primary_hint": false,
+      "excerpt": "Illa se abre a colaborar con un futuro gobierno de Feijóo si respeta a Cataluña El Triangle"
+    }
+  ]
+}

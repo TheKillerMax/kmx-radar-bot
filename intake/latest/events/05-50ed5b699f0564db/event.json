@@ -1,0 +1,28 @@
+{
+  "event_id": "05-50ed5b699f0564db",
+  "category": "ECONOMÍA",
+  "risk": "medium",
+  "canonical_title": "efit-general-data - BCRA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "bcra.gob.ar"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "efit-general-data - BCRA",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PZmJrNl9FQ042SXdTT2lYUzBwaEh0czlRdVYzOUtZTnFPbmFnOHVhZU1uY05zODh1akpZV0RFbDNORFhrTjRRdXJjeHR0WmxuQUFybzJBZm0xQW5wS1JBbUhxWnZURUtO?oc=5",
+      "domain": "bcra.gob.ar",
+      "publisher": "BCRA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 19 Dec 2026 13:23:32 GMT",
+      "primary_hint": false,
+      "excerpt": "efit-general-data BCRA"
+    }
+  ]
+}
