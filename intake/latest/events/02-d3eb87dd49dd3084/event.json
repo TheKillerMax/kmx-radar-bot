@@ -1,0 +1,40 @@
+{
+  "event_id": "02-d3eb87dd49dd3084",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "La revista 'Science' elige el asalto de la IA a las matemáticas como el “avance científico del año” - elDiario.es",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "eldiario.es",
+    "fomoera.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Science elige la IA en matemáticas como avance científico del año 2026 - https://fomoera.com/",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sLWxaR19KYWhFWkdyY3lkaWpRX213cklaMDBCVkFsMUdBNVNBY2tRaV9EZmNfUVg4NzlZSDJJVFEtVnJKc2pXQjZkaWd6ZnI4OW5oWHBpcHpYcWZFMV9tdm1FbGVndw?oc=5",
+      "domain": "fomoera.com",
+      "publisher": "https://fomoera.com/",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 19 Dec 2026 06:20:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Science elige la IA en matemáticas como avance científico del año 2026 https://fomoera.com/"
+    },
+    {
+      "title": "La revista 'Science' elige el asalto de la IA a las matemáticas como el “avance científico del año” - elDiario.es",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM3h0MUNjMkdMa3RXazBVc2RWQXJRTW15SnVtVGMxMmJudHp1OW5samNfeFBGN0JTZGhRb2s0dFVaWG1fUDFiWnBfVXRuZ2RKcERaemdtSEVMdS1EbTBCZWh6VFhjR2p5dnJUYWo3VkNHYzhQSEEyOXZyTUFhZ01XOFU5WDBadmZOR19mYnV0bXFFdWxTSS1weWpPem8xc2xtV0JYNGZ5MDBaMDYwQlN0THhSaHHSAboBQVVfeXFMTUVPSW5fVFBEU2FYZmM4LU9WS3l5UTZRWU0yNzdqendCMkxTUmJpLXNyUHBmczhjMkMwcVgtZkhjd2tfWXQ3LU44aUJ4YmplTFpSV2VQMnk4UFZybUxZUjRxZlZCVVBnVnRLRHJjQ3dGQWMwcWpFZ0xaNk9rSUtjR3dZbFhJU3c2d0hBMlFZdGJqME9keW1QemFyUTNGNGZKQzZKYXpDWXFYVnlwSjNaWGszd0RmdlloYWdn?oc=5",
+      "domain": "eldiario.es",
+      "publisher": "elDiario.es",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 19 Dec 2026 16:53:06 GMT",
+      "primary_hint": false,
+      "excerpt": "La revista 'Science' elige el asalto de la IA a las matemáticas como el “avance científico del año” elDiario.es"
+    }
+  ]
+}

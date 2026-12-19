@@ -1,0 +1,28 @@
+{
+  "event_id": "08-5a8bc1050323a5f7",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "M 5.8 - 34 km ESE of Erciş, Turkey",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "earthquake.usgs.gov"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "M 5.8 - 34 km ESE of Erciş, Turkey",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
+      "domain": "earthquake.usgs.gov",
+      "publisher": "USGS Significant Earthquakes",
+      "language": "en",
+      "source_country": "",
+      "seen_at": "2026-12-19T23:42:16.341Z",
+      "primary_hint": true,
+      "excerpt": "PAGER - YELLOW ShakeMap - VIII DYFI? - IV Time 2026-12-19 21:36:22 UTC 2026-12-19 21:36:22 UTC at epicenter Location 38.910°N 43.726°E Depth 10.00 km (6.21 mi)"
+    }
+  ]
+}
