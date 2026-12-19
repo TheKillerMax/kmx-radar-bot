@@ -12,6 +12,6 @@
 ### Fuente 1: earthquake.usgs.gov
 - URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727
 - Título: M 7.1 - East of Hokkaido, Japan
-- Fecha detectada: 2026-12-18T18:59:02.742Z
+- Fecha detectada: 2026-12-18T23:52:49.560Z
 
-PAGER - YELLOW ShakeMap - VII DYFI? - VI Time 2026-12-18 12:54:45 UTC 2026-12-18 12:54:45 UTC at epicenter Location 44.026°N 147.609°E Depth 79.74 km (49.55 mi)
+PAGER - YELLOW ShakeMap - VII DYFI? - VII Time 2026-12-18 12:54:45 UTC 2026-12-18 12:54:45 UTC at epicenter Location 44.026°N 147.609°E Depth 79.74 km (49.55 mi)

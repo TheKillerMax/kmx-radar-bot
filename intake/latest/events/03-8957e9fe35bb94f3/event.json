@@ -1,0 +1,40 @@
+{
+  "event_id": "03-8957e9fe35bb94f3",
+  "category": "TECH",
+  "risk": "low",
+  "canonical_title": "Reino Unido: las autoridades alertan sobre un número sin precedentes de ciberataques - RFI",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "eju.tv",
+    "rfi.fr"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Reino Unido: las autoridades alertan sobre un número sin precedentes de ciberataques - RFI",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT2dOMmd0bzJwNm9RblA2ckl2N0t5V1hRU3RfWVBVUlo0RmxVblpYWkI1bnlVMkF1U2FMVjRJNW4zRUhSS2xqdHQ1R1k0aXQ3ZzFIZnpEZlZjUnZCZUR6U1dYUUVZdmh2UVJfdzN0VnROVUdyMXRSUU5aWGNGX2tySWpyd2J4VHpSQjhwVGJOVFVsOFBoa21aem9VV2lqZlkxd3Y4UXNTUFpUcGRyUVVYaloxMERrQUFCQ1VVRUxqVWxfZjZz?oc=5",
+      "domain": "rfi.fr",
+      "publisher": "RFI",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 18 Dec 2026 14:33:39 GMT",
+      "primary_hint": false,
+      "excerpt": "Reino Unido: las autoridades alertan sobre un número sin precedentes de ciberataques RFI"
+    },
+    {
+      "title": "Reino Unido: Las autoridades alertan sobre un número sin precedentes de ciberataques - eju.tv",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQV95ek02c0dpMXhBVF8tYXh5M2hvSnVNZUd4dFNJc0lESUJqeFNhSEhIbEt4SVFXMTlpakoySzd1eF9ETlJDTFVaTWdweENvSlJqOHZKanNFRWJvVVR5MGFJUzBSbGZGZHpqRFViUGl3M3k4NUJIR3BWWWlUZE5ZV295RnlwTExTeFhoXzlFeS05dFAxbU5rQVR4eGMwMVF4NkpRZ3JBYU9FNGs?oc=5",
+      "domain": "eju.tv",
+      "publisher": "eju.tv",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 18 Dec 2026 16:47:15 GMT",
+      "primary_hint": false,
+      "excerpt": "Reino Unido: Las autoridades alertan sobre un número sin precedentes de ciberataques eju.tv"
+    }
+  ]
+}

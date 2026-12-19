@@ -1,21 +1,31 @@
 {
-  "event_id": "01-c992eabf24bc2b2d",
+  "event_id": "01-85f2501a9c5e71fd",
   "category": "CIENCIA",
   "risk": "low",
   "canonical_title": "El impacto de la IA en las matemáticas fue elegido por la revista Science como el avance científico de 2026 - Infobae",
-  "intake_status": "EN DESARROLLO",
-  "verification_signal": 0.61,
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.495,
   "primary_source_present": false,
   "independent_domains": [
-    "ecosistemastartup.com",
     "infobae.com",
     "lawebdelasalud.com",
     "theofficer.es"
   ],
   "high_trust_domains": [],
-  "article_count": 4,
-  "rank_signal": 0.75,
+  "article_count": 3,
+  "rank_signal": 0.6,
   "sources": [
+    {
+      "title": "Impacto de la inteligencia artificial en las matemáticas, el avance científico del año: Science - La Web de la Salud",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOREQyUlBNcXBoazNJUVBrZnhhNjMyUWJYR0czaGlFQzVObmRIN0NyVm13UEROeXlPQTVpU24tYVBoX0t0eEhQQmNoSDhua1d1c2ZjWkE3TnZmQ0FTUmd1REpqODJqR3ZKUkJhcVdOb3ZfRU1nZHZiNkgtMkM1dEpsaEh1ZFdkUWFNcVZxakxjSGt5cGhTVXZKUmxOQTFHYXM1T3BYMkxxRmtaRWpab1JmbjJ3TXlOb3RtWkpOOEZn?oc=5",
+      "domain": "lawebdelasalud.com",
+      "publisher": "La Web de la Salud",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 18 Dec 2026 20:45:35 GMT",
+      "primary_hint": false,
+      "excerpt": "Impacto de la inteligencia artificial en las matemáticas, el avance científico del año: Science La Web de la Salud"
+    },
     {
       "title": "El impacto de la IA en las matemáticas fue elegido por la revista Science como el avance científico de 2026 - Infobae",
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPalUxS1ptTFZRTHlaNEk3QWxSeUtBZlZGYV9wdVVqY0dOMG8zVWVHYkU0VkJOVUdUQmJaWkxtQzJpbjA1czZ1TEZ5Y2hYZjBPTU5RSDk4alFDcFpLWnhCcEI1M1hyRUp0UUVnN0tOLURIb0xsakt3UE05c2NHUjVVZ0s1enlremR4OEtKbGdnNzlQWEhrc2FJVmtMcW1hLXJKRG95eGJwOWo3ODFaZVA4YmdaVWNiYTlxZllSNFd4TUl3NWx1alRGeVh3QWRzWTZXV0k2anNJb05VNTZua1F4eXJISkc1ZDV4UkpJZ1JuSlhPRVBtS3VZRnQ1VHhFR0NSN2fSAZwCQVVfeXFMTUUyTDFVd2FKdXB2S2o1ZFBHN09ZVVVLcDVHQ3lwM1FScTZMMGE1dHdhR3FfbVg0TjRiOHFmVVROUjVkcGE5dmVwVmhlMHRFb3F2b0pHY2kxUkZ4SFlqbHpiU2oyME96ck43RXlHbko5VzAtSmdlZkpFbWtXWVhGWmtxRzJoV0t5UzM1NmNiQW9uSlhyLUxJemNaaUpfVHcyeTAxUERPcVE3aG1FVGlKUzZGVWpMS3JkcWJoWlRQd2s0OFVoa1NCUHUyMXZoOUxyUThLZEw4U3RvRnBpdThRbmlFV1BNZmdTYTdwVWZGMWFERnBzSzdFcndoVm9DVjF3aDdBVWdzT3ljeVFLYVBVRlpWYmV2NmwtNktCY1M?oc=5",
@@ -26,28 +36,6 @@
       "seen_at": "Fri, 18 Dec 2026 11:56:00 GMT",
       "primary_hint": false,
       "excerpt": "El impacto de la IA en las matemáticas fue elegido por la revista Science como el avance científico de 2026 Infobae"
-    },
-    {
-      "title": "Science elige la IA en matemáticas como avance de 2026 - El Ecosistema Startup",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX1FrZGJ2RzF2VDgtQlBfTFVyNU42YW5TS3p6eldxLWs5aVVFUGVDX08wOGJJdGtxN09BaWV6UTJnUHREaXpiMUpzcDdGcUNPZmFnVWZ6Vk5jTzZ5ZXhkbEo5OHJvblR5U1NBbnZjaG5ZZHdpT2JEU3N6SlI5clJQbUd0UlRMQnFKc1NKaUJR?oc=5",
-      "domain": "ecosistemastartup.com",
-      "publisher": "El Ecosistema Startup",
-      "language": "es",
-      "source_country": "",
-      "seen_at": "Fri, 18 Dec 2026 08:21:28 GMT",
-      "primary_hint": false,
-      "excerpt": "Science elige la IA en matemáticas como avance de 2026 El Ecosistema Startup"
-    },
-    {
-      "title": "Impacto de la inteligencia artificial en las matemáticas, el avance científico del año: Science - La Web de la Salud",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOREQyUlBNcXBoazNJUVBrZnhhNjMyUWJYR0czaGlFQzVObmRIN0NyVm13UEROeXlPQTVpU24tYVBoX0t0eEhQQmNoSDhua1d1c2ZjWkE3TnZmQ0FTUmd1REpqODJqR3ZKUkJhcVdOb3ZfRU1nZHZiNkgtMkM1dEpsaEh1ZFdkUWFNcVZxakxjSGt5cGhTVXZKUmxOQTFHYXM1T3BYMkxxRmtaRWpab1JmbjJ3TXlOb3RtWkpOOEZn?oc=5",
-      "domain": "lawebdelasalud.com",
-      "publisher": "La Web de la Salud",
-      "language": "es",
-      "source_country": "",
-      "seen_at": "Fri, 18 Dec 2026 15:41:40 GMT",
-      "primary_hint": false,
-      "excerpt": "Impacto de la inteligencia artificial en las matemáticas, el avance científico del año: Science La Web de la Salud"
     },
     {
       "title": "Science elige la IA como avance científico de 2026 - The Officer",
