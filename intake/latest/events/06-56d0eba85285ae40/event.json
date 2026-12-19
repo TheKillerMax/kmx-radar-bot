@@ -1,0 +1,28 @@
+{
+  "event_id": "06-56d0eba85285ae40",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Jan Wörner at the Women in Aerospace Europe Round Table - ESA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "esa.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Jan Wörner at the Women in Aerospace Europe Round Table - ESA",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQjZYRGxGQlhyZTdVYzMtN3pKcXpSUWRUZ2lWbWVmTDlyV3NrMlRMcW5GMjN3bEY1NlpvSURKanBMLXVRQXZEVGNPV3Y4RzZSdXQ5dklKaEdlcXJ6OXpkVlljdHRLaWtKUkhKU1BORFhzcmwxTzBxS2F4NDk1OUxrYUJJQUhQU0phejZHNHExS2xjRFRKcXRoSmVB?oc=5",
+      "domain": "esa.int",
+      "publisher": "ESA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 18 Dec 2026 22:20:02 GMT",
+      "primary_hint": false,
+      "excerpt": "Jan Wörner at the Women in Aerospace Europe Round Table ESA"
+    }
+  ]
+}

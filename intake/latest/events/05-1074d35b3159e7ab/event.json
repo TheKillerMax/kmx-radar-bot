@@ -1,0 +1,28 @@
+{
+  "event_id": "05-1074d35b3159e7ab",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Coming soon: MTG The Next Generation - ESA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "esa.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Coming soon: MTG The Next Generation - ESA",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mT25sSWsxT3RpNmhvdldEd2Q1RVZhTll4bEo3U1VhN195Z3NEMzNReGZjWDdPRUNpdFUtSGlDbnBJeVg3aGl5UDdNWWRhNWpyNmx0elB3d0Y2ZGRuQzFwY0VxTXVJN3ltTXo0eDdZZlpxdw?oc=5",
+      "domain": "esa.int",
+      "publisher": "ESA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 18 Dec 2026 21:42:42 GMT",
+      "primary_hint": false,
+      "excerpt": "Coming soon: MTG The Next Generation ESA"
+    }
+  ]
+}
