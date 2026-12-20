@@ -1,0 +1,28 @@
+{
+  "event_id": "06-a8f1d29f879f37b6",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Farewell to Vega - ESA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "esa.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Farewell to Vega - ESA",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMUpWOHRtLWYwYXd4RFlTclJBMWdEX2dUUEFtM0JJTHFKbXc2TkFSMjJSOFdwVUpEcDNXZ2VYXzBueWRTdEdGQ1ZWTEZOUDRuZVpTejhGUTBWVjh6WmVjbXF2NTRaeWxyak1weVh6WXR3d2FybE9MU2t0bHZYb3l6WTM2aS1fN1hEeDFfVkRyRVBrZnJpNDJKUlEyWE8?oc=5",
+      "domain": "esa.int",
+      "publisher": "ESA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 19 Dec 2026 21:20:22 GMT",
+      "primary_hint": false,
+      "excerpt": "Farewell to Vega ESA"
+    }
+  ]
+}

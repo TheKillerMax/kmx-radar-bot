@@ -1,0 +1,28 @@
+{
+  "event_id": "04-909bc956b0b14355",
+  "category": "ECONOMÍA",
+  "risk": "medium",
+  "canonical_title": "Information about the structure of financial institutions - BCRA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "bcra.gob.ar"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Information about the structure of financial institutions - BCRA",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaXpZZnE0ZHBjRmxpU3hZVTlObGNhYmthX3RLcGxDUVFZRGEwVkVJUGgxZHJwc19taG9pMHlXdFdrWC0yQm5sanVMSFl6S1N6MGtJd01jTlpEdDNGQXVaOGd2UGc3dUs4NWhmMWt1Z0lIdFZYNmNGd3Q0bDcyd0VtWGtWQk8tYUw1aEc5eFBLaU8wRVN0UTdyVjRSbFRGRkZLTTQyZGdFcXFtRmFHS0lZYw?oc=5",
+      "domain": "bcra.gob.ar",
+      "publisher": "BCRA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 20 Dec 2026 10:23:39 GMT",
+      "primary_hint": false,
+      "excerpt": "Information about the structure of financial institutions BCRA"
+    }
+  ]
+}

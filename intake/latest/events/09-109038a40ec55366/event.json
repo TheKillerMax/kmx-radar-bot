@@ -1,0 +1,30 @@
+{
+  "event_id": "09-109038a40ec55366",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Díaz-Canel responde a la presión de EE.UU.: \"Nos tomamos en serio las amenazas en curso\" - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Díaz-Canel responde a la presión de EE.UU.: \"Nos tomamos en serio las amenazas en curso\" - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS0ZSUjlGdmVESTdWRjhfcUU1VTBkNjRoRTFnRml2cExvSEdsQUFkS3FtREhWN0NBaEFTaTZXMlNBYWVYZTR2dzJ6blNRYXdwLXFaeTdGMl9ZY0NXUGxoVUVtNDhyQkVnSXUwdjJKTzIxeVZ2Vk5JZEl4MTlpQzEzbjJzaWRCLW4wbnByMjR3QUI3ZWtCV3psa1JjX19zUQ?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 20 Dec 2026 12:36:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Díaz-Canel responde a la presión de EE.UU.: \"Nos tomamos en serio las amenazas en curso\" CNN en Español El próximo secretario de Prensa de la Casa Blanca dice que los cubanos se beneficiarían de una acción militar de EE.UU. CNN en Español Marco Rubio enfría las expectativas de cambio en Cuba mientras las excarcelaciones avanzan a cuentagotas El Mundo \"El infierno en la tierra\" dice Díaz-Canel que será la respuesta si EEUU entra a Cuba Telemundo Miami (51) Presidente de Cuba promete \"el infierno en la tierra\" ante eventual agresión de EE.UU. DW.com"
+    }
+  ]
+}
