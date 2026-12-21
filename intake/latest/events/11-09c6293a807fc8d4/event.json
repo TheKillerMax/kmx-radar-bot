@@ -1,0 +1,30 @@
+{
+  "event_id": "11-09c6293a807fc8d4",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "La autoridad de Trump en el Partido Republicano se resquebraja a medida que los escándalos consumen su presidencia - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "La autoridad de Trump en el Partido Republicano se resquebraja a medida que los escándalos consumen su presidencia - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb0tmcUR3N1M3Q2NLRE5LYVZOQUY3djJoM21Dc1ZGUDhSQ3ZpN015Nko2eG9PU2dsVjAtM0hkS3dKcjdVaEVLUTJoNGZ1ZFd6Y2luRmN6WFBmY2MyTWNJaFRyRlA4dEJGY2NwMk05d2JnOEdXNlNJWWdhZGEzRGJxak9BcTNWMEc2dDJiTnRVZVlicFhPMXYxS19HOA?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 18 Dec 2026 07:42:00 GMT",
+      "primary_hint": false,
+      "excerpt": "La autoridad de Trump en el Partido Republicano se resquebraja a medida que los escándalos consumen su presidencia CNN en Español La ley sobre archivos de Epstein entra en vigor en EEUU luego que Congreso anuló veto de Trump AP News Titulares de 18 de diciembre de 2026 Democracy Now! El Congreso anula el veto de Trump sobre el caso Epstein mientras se agrava la crisis de su administración World Socialist Web Site La derrota de Trump sobre los expedientes Epstein apunta a un posible debilitamiento de su control sobre los republicanos Telemundo"
+    }
+  ]
+}

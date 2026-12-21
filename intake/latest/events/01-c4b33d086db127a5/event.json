@@ -1,0 +1,52 @@
+{
+  "event_id": "01-c4b33d086db127a5",
+  "category": "ECONOMÍA",
+  "risk": "medium",
+  "canonical_title": "Informe de vuelos de Peña confirma que acudió a casa central de ueno bank horas antes del colapso - www.ultimahora.com",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.495,
+  "primary_source_present": false,
+  "independent_domains": [
+    "lanacion.com.py",
+    "novaparaguay.com",
+    "ultimahora.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 3,
+  "rank_signal": 0.6,
+  "sources": [
+    {
+      "title": "Informe de vuelos de Peña confirma que acudió a casa central de ueno bank horas antes del colapso - www.ultimahora.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbFdNQURoMjRlXzF2ZGpCcnc1S0kwUTE0SFZpbUFRT2phUm9Mbl9GSlZjVkpDMy1jVWI3U3pHQW8tMUJyUFlkZTJzQklwYUZaS2k1MUZJcl8wbUpoZ3ZoN0dCb20tcmNuWHVubTlNZno2Um9QVGhfb2FMSEJZenhCWWhCVVlYUjhObm11WW5PZVMtd0lWNDZyQmRMbnBDTFozNGdOd1FYcjJISkFvMk4tVnVCd2I5dU91Y2V0cUMtUVA3UQ?oc=5",
+      "domain": "ultimahora.com",
+      "publisher": "www.ultimahora.com",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 20 Dec 2026 21:26:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Informe de vuelos de Peña confirma que acudió a casa central de ueno bank horas antes del colapso www.ultimahora.com"
+    },
+    {
+      "title": "Antes del colapso, Peña visitó casa matriz de Ueno Bank - La Nación",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWlE3UVJQbzdPTkZxOUlHZVkwVVZ5QWZ0RmdfWHNKR2plZ3BuQ1dTZDVoYXhUSUFnS3A4eEdTNkdXUTdpaFdfbnY4OG5PZkxUa25vZG9RY0Vyc00xZGdaYnVZVElDSFNHMTNyU01sdFVwNEFOQkNMVGs0bUNHMkxPd0E5OEZzM3VtVnNmU181WWVFNklyby1tMEhCenk1UGRGYWlxQnNR?oc=5",
+      "domain": "lanacion.com.py",
+      "publisher": "La Nación",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 20 Dec 2026 21:23:10 GMT",
+      "primary_hint": false,
+      "excerpt": "Antes del colapso, Peña visitó casa matriz de Ueno Bank La Nación"
+    },
+    {
+      "title": "Informe de la FAP confirma que Santiago Peña acudió a la sede de Ueno Bank horas antes del colapso - NOVA Parguay",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYW1yYTZlSGJ4ZHBrS2lJbHpuUGdhSW0yWWFxTUxJUTRDVVY0SU1XU2lqbXVVdlMwQ1NvNkZqTkN2VzRiaDhQeDg1MEMtTXVIOTV1UmFCYUo3VzdHVU55MUNfV3pXbUNJeUc4VUd0X1kxTm5KVzhtWm16Yi1uQ0FtWWc3TTl2OWpKM3VBQ1VZWFNOazZ1eGZJTEtQa2IxX1hKNFVjdGNja1oyVHp2ajBBaTliMVZLRnlDaTNYcXNFMDQwbG9XOXBVT3V4eUF6dWtuNUptVDJtb2UtOTZESVBDeFI2b3JpRl9vRDFRSHI2aGNncG8?oc=5",
+      "domain": "novaparaguay.com",
+      "publisher": "NOVA Parguay",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 20 Dec 2026 22:40:23 GMT",
+      "primary_hint": false,
+      "excerpt": "Informe de la FAP confirma que Santiago Peña acudió a la sede de Ueno Bank horas antes del colapso NOVA Parguay"
+    }
+  ]
+}

@@ -12,7 +12,7 @@
 ### Fuente 1: el-mexicano.com.mx
 - URL: https://news.google.com/rss/articles/CBMitgFBVV95cUxOTTlFR25ZWU0wZk8wOV9XWDdDcmdQSjRRTVpBVWY0dGQtSF9OZkxnSF8wSjctRlV1ODBMTmpHQ1BzOV8zWm1XeW02YVpIaUdqMml6ellYX1ozVE1lUXk3ODJLcWlVOUhmTFkzSUQ3T0paMEJSTnRTUnc1aVlXRmxCWFZFbnB4eTU4TEdkQ1I4ZU1uRnBEdi1Gc3ZIQ1FteTlzWWtHcGs1cGhFY0NPYkZHNXhmYzRVdw?oc=5
 - Título: The War of Chiapas, videojuego mexicano con enfoque soci... - El Mexicano
-- Fecha detectada: Sun, 20 Dec 2026 16:19:12 GMT
+- Fecha detectada: Sun, 20 Dec 2026 16:28:41 GMT
 
 The War of Chiapas, videojuego mexicano con enfoque soci... El Mexicano
 

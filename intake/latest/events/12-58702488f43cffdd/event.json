@@ -1,0 +1,30 @@
+{
+  "event_id": "12-58702488f43cffdd",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Qué podría significar para la salud pública de EE.UU. que una influencer se convierta en directora general de Sanidad - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Qué podría significar para la salud pública de EE.UU. que una influencer se convierta en directora general de Sanidad - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcXNRQ3lla05YN2RDcU5RbGt1b0JvT1paTVd1cm5QSEpoRThsaU9lNWVQanVZYWpkM1NKelB0WVJQdFM3cXFUbXZieFdTUjJZYl9tWUdtZmZkdXFlTTB5cHpTLTZFY01pSFVzOUwxYm42TnZQdkVnX2hLZWprbXB6WUNHeGE0Q2JvWm53UWNR?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 20 Dec 2026 21:30:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Qué podría significar para la salud pública de EE.UU. que una influencer se convierta en directora general de Sanidad CNN en Español"
+    }
+  ]
+}
