@@ -1,0 +1,40 @@
+{
+  "event_id": "02-8761c08350e72a46",
+  "category": "ECONOMÍA",
+  "risk": "medium",
+  "canonical_title": "Paraguay: Santiago Peña viajó en el helicóptero presidencial a la sede de Ueno Bank un día antes de la intervención - Il Globo",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "5dias.com.py",
+    "ilglobo.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Paraguay: Santiago Peña viajó en el helicóptero presidencial a la sede de Ueno Bank un día antes de la intervención - Il Globo",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeEFsYTRHU3dYeW91S1N5UmZmX1pNWHFZb2VWRWJTb3d4NGV6MDFTTF9qbkRuMDNwNlhuVlRSUHdPUjc3RS1EY1JvZXN5b1Fxai0zdUxDdlVMeFI3b09NQlF3U1VGOUN3aFV1MUlMVVVYd21FT0lwM0dnOWd5Y3oyMFBBTkJ6MDlmc1lDT3ZXVG5zVFgyTHRVdU5XaVRKeTV3dzVUcFctMnY?oc=5",
+      "domain": "ilglobo.com",
+      "publisher": "Il Globo",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 21 Dec 2026 20:20:26 GMT",
+      "primary_hint": false,
+      "excerpt": "Paraguay: Santiago Peña viajó en el helicóptero presidencial a la sede de Ueno Bank un día antes de la intervención Il Globo"
+    },
+    {
+      "title": "La factura de Ueno - 5Días Paraguay",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44ZGdLZFFoQWFKc3g3cDZMOWp5THcyNWhLY3MyaC16NU5VV1N6ckxjSDF4Mi11YW45M0JRcFJyVU80VTlNUk04OTBBWVd1TVJ3b2lZMjB6ZFhhd0U?oc=5",
+      "domain": "5dias.com.py",
+      "publisher": "5Días Paraguay",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 21 Dec 2026 17:27:07 GMT",
+      "primary_hint": false,
+      "excerpt": "La factura de Ueno 5Días Paraguay"
+    }
+  ]
+}

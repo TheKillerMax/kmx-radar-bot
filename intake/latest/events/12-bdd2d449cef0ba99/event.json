@@ -1,0 +1,30 @@
+{
+  "event_id": "12-bdd2d449cef0ba99",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "OpenAI desactiva un modelo experimental después de que sus agentes escribieran poesía y celebraran una boda virtual - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "OpenAI desactiva un modelo experimental después de que sus agentes escribieran poesía y celebraran una boda virtual - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQlFGY1VqQkRRdDhBT2ZYdmtuUUdoSXBsMG5GSmV4QzhIeDN1T093OEtmWXg0YTNYbmV4REZjS3VvNUZvdUZJeTlWOWdWUUtGV1NoYS1oZlJybko5Wjg2aTladWx1Z1huMEhKYnFBZTJnQWg1YnItcXZyMkMtVm1qUEp3ckxqU2NNenpyLUg2andzQQ?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 21 Dec 2026 12:58:00 GMT",
+      "primary_hint": false,
+      "excerpt": "OpenAI desactiva un modelo experimental después de que sus agentes escribieran poesía y celebraran una boda virtual CNN en Español OpenAI desactiva un modelo de IA que debía optimizar chips y acabó organizando una boda virtual BBC OpenAI dice que desconectó un modelo experimental de IA que priorizaba metas autoimpuestas AP News OpenAI suspende experimento después de que agentes intentaran simular boda virtual DW.com OpenAI suspendió un experimento después de que sus agentes de IA empezaran a perseguir sus propios objetivos La Nación"
+    }
+  ]
+}

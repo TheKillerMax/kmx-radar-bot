@@ -1,0 +1,30 @@
+{
+  "event_id": "10-3b47d054210fbd80",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "La herramienta legal más afilada del movimiento MAGA está ahora en manos demócratas - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "La herramienta legal más afilada del movimiento MAGA está ahora en manos demócratas - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNEJQbzJtbFo3bUJpakZ6cXZvV2s4bFpMcGhvbmZHdXk0aU5aZTRmUEoxby16S25XTERxcm8tOFhhTk5kRmNoRDZvQk5uUWR5ajZLYkZjanJ6X1B2UzRNZ2hMQ0tEVFpzQkppZTExUDhmbVduUHkyaG9QVmcyRTQzSGNnbW5VMmgyLThoNmlUamM2eWNyMjdhS2Z3YVFBdw?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 21 Dec 2026 15:25:00 GMT",
+      "primary_hint": false,
+      "excerpt": "La herramienta legal más afilada del movimiento MAGA está ahora en manos demócratas CNN en Español"
+    }
+  ]
+}

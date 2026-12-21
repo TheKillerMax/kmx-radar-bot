@@ -1,0 +1,30 @@
+{
+  "event_id": "09-252582e21319c86e",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "El primer ministro de Groenlandia revela que elaboraron un plan por si EE.UU. lo capturaba a él como a Maduro - BBC",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "bbc.com"
+  ],
+  "high_trust_domains": [
+    "bbc.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "El primer ministro de Groenlandia revela que elaboraron un plan por si EE.UU. lo capturaba a él como a Maduro - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pMmRlNVRBZmlLZXpaOVRRUHZsT0RNczJaZHhhS2c4OWlZY0FiSkEwRXFuelNUTVJjUERoRTEtQUFNZUxvUGtZSnJFNWhXMS1pdW5Wb0F3TmV3ZWlh0gFiQVVfeXFMTUZNb21acmd2Q3h6endVUGpqU0RKZUhhSnNTYkFfLUk4TjBBTE1oZ2ViVGc0dGVlaUlYWFRKN2ZSSldDZ2FWQ1Z2U3BxQnA3OHdOV0x0cXM0T0R2Z0Q4OWo4Vnc?oc=5",
+      "domain": "bbc.com",
+      "publisher": "BBC",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 21 Dec 2026 17:56:26 GMT",
+      "primary_hint": false,
+      "excerpt": "El primer ministro de Groenlandia revela que elaboraron un plan por si EE.UU. lo capturaba a él como a Maduro BBC Gobierno de Groenlandia hizo preparativos por si EEUU capturaba a su primer ministro como a Maduro AP News El líder de Groenlandia revela que trazó un plan de contingencia por si Trump le capturaba al estilo de Maduro para tomar la isla EL PAÍS Groenlandia preparó un plan ante temor de que EEUU capturara a primer ministro como a Maduro RFI El primer ministro groenlandés temió que EEUU lo detuviera El Boletín"
+    }
+  ]
+}
