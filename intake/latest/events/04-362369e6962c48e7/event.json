@@ -1,0 +1,40 @@
+{
+  "event_id": "04-362369e6962c48e7",
+  "category": "SALUD",
+  "risk": "high",
+  "canonical_title": "Senado federal aprueba extensión de fondos de Medicaid para Puerto Rico - Telemundo Puerto Rico",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "foronoticioso.com",
+    "telemundopr.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Senado federal aprueba extensión de fondos de Medicaid para Puerto Rico - Telemundo Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTTMwelBZR01YWmJqNS1pc1B0bjVGa3E3ZVo0ZVFsRWpSYU5oSlk3V1Y5NGV4RDlsaVNFU0dFanE5bVZabEZyT0tpWVpQbm5QTi1JZGhFZGR4bXpkRWctVmJyS3RQQlNkVDBMODBOX1FTYWV1al9TOWVyaEFyal9DdU1yVHVEN3o4Mld6ei1YUnVVN2lHLUJDM3ZjdHdRSUFocEIxbFhjV19UV0dEaXQzbExSOFZvTEVoeEYzZVBlUkVwc1F0cDZfNnpjV0JrYmPSAdcBQVVfeXFMUHhuLXE2ZDdpUHZVTkFVT29Ta2xwWWVVV1pYZHBXOHRwZzY3SzR5bkFOM0xuRVItdFFvMS1DR3lSeWptWnJtYUd0TFllT0M3Ums5azgzd2tBa0k5NkpHR3h4alV6NHBPajZ6Wmhza3ItNkpnSWRBakswcjZCMUhoZEQ1VXJPQ1pRd1ZPRnM5bXFhQzdaMUU2NVN1WVBpZFN0MFJzTlo2SmdFWEZFbENaR3JtYjh2cnVkdHlkMEpqOWY3M3FVNDhjbzgwMGtrUEpGQmIzeGllbVk?oc=5",
+      "domain": "telemundopr.com",
+      "publisher": "Telemundo Puerto Rico",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 20 Dec 2026 12:55:20 GMT",
+      "primary_hint": false,
+      "excerpt": "Senado federal aprueba extensión de fondos de Medicaid para Puerto Rico Telemundo Puerto Rico"
+    },
+    {
+      "title": "Gobernadora anuncia aprobación del Senado federal de la extensión de tres meses adicionales de fondos federales para el Plan Vital - Foro Noticioso Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQLUktM3VjcEkwSXRBRy1BaGpLNmoxVWJhZGZjRmpFS0VlLTJyVnVjZ2J2Q1N6U3N4eVFXNVVLVVp5RktsaHN1U2dxUW42a3dNdVdMTHpmZ2lwSzd4OGViQkpQc2JESjRvTmg4alNxT2E0UG5jdXZpQVZSYjJ5ZEJvUE80MnFuck9mclVsS3NIV1F5dmlPU255OEVlMjVxeDRadnE4OGprY3JKY2tld2ZSUUhiQU84ZC1zTk1WTHg3am1CdkJXNGpyRDhuT2dMV2tLajdWb19Xdnh5d2JFcHN0NEdqX19GUTZXV3U4QWFR?oc=5",
+      "domain": "foronoticioso.com",
+      "publisher": "Foro Noticioso Puerto Rico",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 20 Dec 2026 15:35:13 GMT",
+      "primary_hint": false,
+      "excerpt": "Gobernadora anuncia aprobación del Senado federal de la extensión de tres meses adicionales de fondos federales para el Plan Vital Foro Noticioso Puerto Rico"
+    }
+  ]
+}

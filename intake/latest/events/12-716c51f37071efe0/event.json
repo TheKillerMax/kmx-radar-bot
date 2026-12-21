@@ -1,0 +1,30 @@
+{
+  "event_id": "12-716c51f37071efe0",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Al menos cuatro muertos en un nuevo ataque a una supuesta narcolancha en el Caribe - EL PAÍS",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "elpais.com"
+  ],
+  "high_trust_domains": [
+    "elpais.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Al menos cuatro muertos en un nuevo ataque a una supuesta narcolancha en el Caribe - EL PAÍS",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcmZ6UFNQZUhtTC1LUlNyb2VRTDJkVE1JNEpKWG9aWDZRRjFRU3FDT3B6U2htZnJ5aE1Vd05kX3MycFcwTnJCNkJ0QmRhN3FRQkd0WVJaMlJxYXgxNVl6UEtxMWUwSFh4aTAyWWhkZVpiVkpSdlVVSFFQeVFQS1BGQzZDek9iTXE4Z0lhcHd3QjVsUThkVER6ZDQyVDlGZjJhb3JQS2I1dUVGNF9ibUY3QW9wblZmXy03NTZpVXBTNFlDQQ?oc=5",
+      "domain": "elpais.com",
+      "publisher": "EL PAÍS",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 20 Dec 2026 21:21:15 GMT",
+      "primary_hint": false,
+      "excerpt": "Al menos cuatro muertos en un nuevo ataque a una supuesta narcolancha en el Caribe EL PAÍS 4 muertos y 3 sobrevivientes en ataques de EEUU a supuestos traficantes en el Caribe y el Pacífico AP News EE.UU. ataca una embarcación de presuntos narcotraficantes en el Caribe y mata a 4 personas CNN en Español Sobreviven tres personas a un ataque militar de EEUU contra un buque en el Pacífico Univision Ataques de Trump en el Caribe y el Pacífico: 73 bombardeos, más de 250 muertos y denuncias contra EE. UU. France 24"
+    }
+  ]
+}
