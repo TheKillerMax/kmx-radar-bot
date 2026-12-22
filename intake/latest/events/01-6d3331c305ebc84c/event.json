@@ -1,0 +1,40 @@
+{
+  "event_id": "01-6d3331c305ebc84c",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Estudiante de Univalle, en el NASA Space Apps Challenge 2026 - Universidad del Valle / Cali",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "617.news",
+    "univalle.edu.co"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "NASA Space Apps Challenge archivos - 617 News",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xTzF0REVUa1ZfUmVyX3VjLUZiRjM2dlpTSFdxQUJ1dU5ma19iMnBfQXVVbjJ6YVV4Q0pYT3lud3Zab25YdHVHbzhWWC0xdUFKa3pKcUlLa29nei1fX3c?oc=5",
+      "domain": "617.news",
+      "publisher": "617 News",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 22 Dec 2026 01:03:47 GMT",
+      "primary_hint": false,
+      "excerpt": "NASA Space Apps Challenge archivos 617 News"
+    },
+    {
+      "title": "Estudiante de Univalle, en el NASA Space Apps Challenge 2026 - Universidad del Valle / Cali",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTVlaNy1DUHlieUVERDhFSFdDbndSQ0VQc2NvMFNBMkFIV19LRTRTeHhpUWNXeVprSjJuUnVGSUJldlVhNVlCTjBhSURMOG5LeGtQS1BCVGlyV3l1enBmcTI2blFrZHhoTVNxeGdIYmNtSWxza2Y5X0p6aTR1WXNRN3JibEZtNDd6VXFhUUJHMy1TTnliWXZ6TjRlTzBCeWpnUlJXclFrcm82UnRm?oc=5",
+      "domain": "univalle.edu.co",
+      "publisher": "Universidad del Valle / Cali",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 21 Dec 2026 21:00:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Estudiante de Univalle, en el NASA Space Apps Challenge 2026 Universidad del Valle / Cali"
+    }
+  ]
+}
