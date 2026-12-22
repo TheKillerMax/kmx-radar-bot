@@ -1,0 +1,40 @@
+{
+  "event_id": "02-399e05b28d97652b",
+  "category": "ECONOMÍA",
+  "risk": "medium",
+  "canonical_title": "Extitular de la seguridad social de Paraguay se entrega a la Justicia por el caso Ueno Bank - Monitoreamos",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "europapress.es",
+    "monitoreamos.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Extitular de la seguridad social de Paraguay se entrega a la Justicia por el caso Ueno Bank - Monitoreamos",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT1pEMkpLOUN5cFJRNVlUaHRSVmJGYzZsMzkyeTBCX29Cb01fVnpoR0F1RWxfR1RkaExTN0pKenVSbzJsT0Jxb2stSy1kZXA0aktLMHZHMGNaSnN4c2QtbDdQYS1HZlQySnZITXVRRXhqVHJkMkRXX2xsYWE4M2s5a3hwSGJ4NFJOcXQ1ZzVyN0xTMkVJUHdoTGdEQkxUWlVIUlRqTnR0ZF94Y3M3S2VYZUZnWHo2X2YybmU0Y1hqNA?oc=5",
+      "domain": "monitoreamos.com",
+      "publisher": "Monitoreamos",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 22 Dec 2026 15:25:52 GMT",
+      "primary_hint": false,
+      "excerpt": "Extitular de la seguridad social de Paraguay se entrega a la Justicia por el caso Ueno Bank Monitoreamos"
+    },
+    {
+      "title": "La Fiscalía ordena la detención del expresidente de la Seguridad Social de Paraguay por el caso Ueno Bank - Europa Press",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVVczdHBhbjJwc2Q4RFZENlJkOThwRUpfMXF1QS1Nbm42OHR2aTVsVmxEWlBrVHRuR19GS3N4b3BLeWVURTA2SFBtNGNwRDUxVVNvcnplZWVuUjVvTG5wWlZkWU5Tak1mOTNQYkFWRGg2SHVBUF9PX2lKeFNnU2xEeHJnVUhNRTRqYy11aHhXd0Nnb2Vhai13bXlCOHJSbXFWQTBvcUN5RFdJRkJTX3JsQWUxcTAtR0xZekt4SW9CWWI3X3BOUEluVktkZmRydi1icEFidE5CanVDVGVDeFEyMmt3?oc=5",
+      "domain": "europapress.es",
+      "publisher": "Europa Press",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 22 Dec 2026 18:08:57 GMT",
+      "primary_hint": false,
+      "excerpt": "La Fiscalía ordena la detención del expresidente de la Seguridad Social de Paraguay por el caso Ueno Bank Europa Press"
+    }
+  ]
+}

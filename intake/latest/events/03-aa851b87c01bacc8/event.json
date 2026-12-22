@@ -1,0 +1,40 @@
+{
+  "event_id": "03-aa851b87c01bacc8",
+  "category": "ECONOMÍA",
+  "risk": "medium",
+  "canonical_title": "Banco de Inglaterra: Persia International Bank busca administración - Investing.com México - Finanzas, Bolsa y Forex",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "es.investing.com",
+    "mx.investing.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Banco de Inglaterra: Persia International Bank busca administración - Investing.com México - Finanzas, Bolsa y Forex",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQckxVQ1BSMGZSWm42cGVhT2hXUnhrVkVwcGxTeXRVS3FOSkpkbll2U084MHVWdTVsV09va2N2T3FjeHZoeDE2NU1PeFdKbmpTcFBHeFpTTmR4N1VOTVVGSVJYOU1WSFMxYXRlWE83NGJuVzZwekYwb3gwU2N6RS1ocVlYejBvcU1TYndqdUJWRnpnaG0zTFNyWURBZTNtb3pzNkNZTzRLdHdpblFHdGR2TDByYXBNLUFI?oc=5",
+      "domain": "mx.investing.com",
+      "publisher": "Investing.com México - Finanzas, Bolsa y Forex",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 22 Dec 2026 16:33:46 GMT",
+      "primary_hint": false,
+      "excerpt": "Banco de Inglaterra: Persia International Bank busca administración Investing.com México - Finanzas, Bolsa y Forex"
+    },
+    {
+      "title": "El Banco de Inglaterra informa que Persia International Bank busca administración - Investing.com España",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcXRaZVFLQ2ZkM2o3N1dnM0FrWVlldE4wZ0ZqVU5BczFjV3loY3FZMWFpaXAtbDZDc0JITDJfOWFZQTRxNzlmbXlDQV9Yalo0NE1VeFQwX29HV3QycUUzclFjVWNxZk9iSG9UdTlXdXVGUnliVzVySTRrZGhrNTFUbjc2bmxDZmpCd2p0TDhBeVZyR1UweWJIcFhhbHFtSnl1QlFZZmQ2bkdWaTVDX2lTTTRYUk1hU2s2YXRhN0RocWx2blpOTnlubGRoQS0?oc=5",
+      "domain": "es.investing.com",
+      "publisher": "Investing.com España",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 22 Dec 2026 12:20:00 GMT",
+      "primary_hint": false,
+      "excerpt": "El Banco de Inglaterra informa que Persia International Bank busca administración Investing.com España"
+    }
+  ]
+}
