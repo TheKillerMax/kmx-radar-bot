@@ -1,0 +1,30 @@
+{
+  "event_id": "09-36e6cb49cadaa8f0",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "¿Beber agua fría, tibia o caliente? Lo que dicen los expertos sobre cuál es la temperatura más saludable - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "¿Beber agua fría, tibia o caliente? Lo que dicen los expertos sobre cuál es la temperatura más saludable - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaWxaSHFLREE3eVJYNm5kNmFLYjd1WTlqZm9zSm9UX3ltX1JUV05fdkRqZk9FcXc3NDBQcTlIMktaQmlIYXl2aFNDRTE3XzN2bnFIWV94R1pBMVVYNl9YRzZmeF80V3VUelNPTmxtQ0JuU1RmaGo4ckhxWkdsNDZkbQ?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 23 Dec 2026 13:21:00 GMT",
+      "primary_hint": false,
+      "excerpt": "¿Beber agua fría, tibia o caliente? Lo que dicen los expertos sobre cuál es la temperatura más saludable CNN en Español"
+    }
+  ]
+}

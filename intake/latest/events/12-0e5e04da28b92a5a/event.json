@@ -1,0 +1,30 @@
+{
+  "event_id": "12-0e5e04da28b92a5a",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "SpaceX atrapa con éxito la nave Starship en la torre de lanzamiento, un gran paso hacia el \"santo grial de la cohetería\" - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "SpaceX atrapa con éxito la nave Starship en la torre de lanzamiento, un gran paso hacia el \"santo grial de la cohetería\" - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0xsVTlXb2o4RllESUQ4NDd2R2dvVndScWZQUDZrLWVEZHNTY21vSnFlVVFCRkQtZGVPMWs5NHh6VlRhTjBKcnpSbzdIOGQyTERWWldOeU5fZ3dydTl3U0lPeWVVZVB4SVpGOUNrdWZFNDc4UFEzcWJKWmtKZmVGc2dEankyOGRROUNJLWQ3ZXpMQzJaOUxB?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 22 Dec 2026 21:33:00 GMT",
+      "primary_hint": false,
+      "excerpt": "SpaceX atrapa con éxito la nave Starship en la torre de lanzamiento, un gran paso hacia el \"santo grial de la cohetería\" CNN en Español El cohete Starship de SpaceX despega en nuevo vuelo de prueba; el propulsor vuelve a la plataforma New Haven Register SpaceX recupera por primera vez las dos partes de su megacohete Starship en un mismo vuelo Telemundo Postergan el lanzamiento del cohete Starship de SpaceX por fuga de combustible AP News SpaceX busca hacer historia: Intenta recuperar las dos partes de Starship en un mismo vuelo Univision"
+    }
+  ]
+}
