@@ -1,0 +1,28 @@
+{
+  "event_id": "07-7799a9f0d58effc9",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "The Sun today - ESA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "esa.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "The Sun today - ESA",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PUkl5clZOTEVLM19wMFRiQ1NZdXU3bFAyNG1Ndnc5Z2NKbUxzQkdRQmVYQmR0b29qUE95QUlYaThZal9MUlpMME5lOTNYdnhhQlNtUXZKNGYxZUxUX1ZpNkhB?oc=5",
+      "domain": "esa.int",
+      "publisher": "ESA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 23 Dec 2026 00:20:18 GMT",
+      "primary_hint": false,
+      "excerpt": "The Sun today ESA"
+    }
+  ]
+}

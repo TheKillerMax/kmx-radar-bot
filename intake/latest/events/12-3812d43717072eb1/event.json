@@ -1,0 +1,30 @@
+{
+  "event_id": "12-3812d43717072eb1",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "El Gobierno de Trump propone un subsidio para progenitores casados que se quedan en casa para cuidar a sus hijos - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "El Gobierno de Trump propone un subsidio para progenitores casados que se quedan en casa para cuidar a sus hijos - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX0NuMDBhMXExdnVWQTNJMWNtWlNLVEhnSWkyMWZqcVEtTENYWmVuOWtYZ1I3MU5oV1o3Q0RrUzBOaGw4R3FQdTV0NVdITjFUQVAyMzdEeXA3dWxXT1pIbnh4d0RkVTFidWdMX09fXzFSSzRtYkpRYjRORWZYYmJRTl9nYUZBUW5VSWI0?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 22 Dec 2026 03:15:00 GMT",
+      "primary_hint": false,
+      "excerpt": "El Gobierno de Trump propone un subsidio para progenitores casados que se quedan en casa para cuidar a sus hijos CNN en Español El gobierno de Trump quiere pagar a algunos padres para que se queden en casa con sus hijos AP News Plan federal ofrece hasta $9,000 a padres, pero advierten posibles consecuencias en Jacksonville Action News Jax ¿Adiós a las guarderías? Trump plantea dar dinero a padres que cuiden a sus hijos Yahoo en Español Vida y Estilo La ayuda federal para guardería exigiría papeles también a los padres El Tiempo Latino"
+    }
+  ]
+}
