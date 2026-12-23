@@ -1,0 +1,40 @@
+{
+  "event_id": "05-38be7e84a9a25ced",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "La NASA realizará dos caminatas espaciales para reparar falla de refrigeración de la EEI - AlbertoNews",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "albertonews.com",
+    "elhorizonte.mx"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "La NASA realizará dos caminatas espaciales para reparar falla de refrigeración de la EEI - AlbertoNews",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOenJjMHZGU0FyWVZQTlNhdnVnRDBlVjhKYXU2UlFpSWwyNFJwX1ZqSTc5V0hrZzJsVGxQb3BrT0NCY05jUWRZLWNCUEVRNFdxSnJjeDg1QjMtb2QwZUZ3OUFGMG1PMExJbEtYNHpyQ19XOFB1dGhWd2x0YkVfNVFUNHYxZ1NpV2VxYmJPeDNTTlJZTUR3a0hjY1hZVkdjRFV3WXRNd1lwVm5MalJfdDZsRGplTDZDdDRKNXNPYjRuWEpXREtwdURCeA?oc=5",
+      "domain": "albertonews.com",
+      "publisher": "AlbertoNews",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 22 Dec 2026 23:40:43 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA realizará dos caminatas espaciales para reparar falla de refrigeración de la EEI AlbertoNews"
+    },
+    {
+      "title": "Prepara NASA caminatas espaciales para reparar falla de la EEI - El Horizonte",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNVlPZ0tiNlRVYW9BOHZfNXZoM2NsbkxMSVhLUlV5T2pELVFVSUJSUnRITl9GVjd6ZDVpcnlrOVVfcW9paTNYSzB1ZDJFVHA4blJKWU9nNmUxeHNoSTRVWFU3SHRCZ1dxNzA1d2JsdXdvZ0hJcHBzd2RrUUFSZlV4WFFkaXd2WUdCY1IzWFdqYTZZS0prMVJ1Mk0xYnBvOExaSVl4VW1OV3lmUUc2aTR6SEpqeC0?oc=5",
+      "domain": "elhorizonte.mx",
+      "publisher": "El Horizonte",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 23 Dec 2026 00:58:19 GMT",
+      "primary_hint": false,
+      "excerpt": "Prepara NASA caminatas espaciales para reparar falla de la EEI El Horizonte"
+    }
+  ]
+}
