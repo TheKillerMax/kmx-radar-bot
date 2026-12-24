@@ -1,0 +1,28 @@
+{
+  "event_id": "06-06ec61b82a9bdb19",
+  "category": "SALUD",
+  "risk": "high",
+  "canonical_title": "News Releases | Celebre La Llegada De 2027 Con Una De Las Casi 30 Caminatas Guiadas Del Primer Día en Los Parques Estatales, Bosques Y Sitios Históricos De Nueva Jersey (Español) (26/P059) - New Jersey Department of Environmental Protection (.gov)",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "dep.nj.gov"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "News Releases | Celebre La Llegada De 2027 Con Una De Las Casi 30 Caminatas Guiadas Del Primer Día en Los Parques Estatales, Bosques Y Sitios Históricos De Nueva Jersey (Español) (26/P059) - New Jersey Department of Environmental Protection (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VTkd4RTM2U1hEVTNVVHJfVENUM1Z6OUVvMmhpeXg4TS1yRS1tMks1c2J3bG40SW80Ni01a1NHN2JJVkx4ZWpKX3kyS0VnbEE?oc=5",
+      "domain": "dep.nj.gov",
+      "publisher": "New Jersey Department of Environmental Protection (.gov)",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 23 Dec 2026 19:43:41 GMT",
+      "primary_hint": false,
+      "excerpt": "News Releases | Celebre La Llegada De 2027 Con Una De Las Casi 30 Caminatas Guiadas Del Primer Día en Los Parques Estatales, Bosques Y Sitios Históricos De Nueva Jersey (Español) (26/P059) New Jersey Department of Environmental Protection (.gov)"
+    }
+  ]
+}

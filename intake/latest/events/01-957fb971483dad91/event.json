@@ -1,0 +1,52 @@
+{
+  "event_id": "01-957fb971483dad91",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "La Voyager 1 vuelve a enviar datos científicos tras un mes sin señal - Around Prague",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.495,
+  "primary_source_present": false,
+  "independent_domains": [
+    "aroundprague.cz",
+    "elplaneta.com",
+    "eltiempolatino.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 3,
+  "rank_signal": 0.6,
+  "sources": [
+    {
+      "title": "La Voyager 1 vuelve a enviar datos científicos tras un mes en silencio - El Planeta",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRWl2WW1OWXk3WTY1ZXZFQ05nZ0NWeVBhR0F5X1FLNHY1VTFjdS0xSkhjeVNoZ2ZQM2h2QmxNTk96QVJTZjVsLWxXa2o2Y2x1dEZkNGV0VjFmUnJ2enlDM0xBTEV0U3dwcWgwdjBIZ1l2RkNyOGdqLUpUT2pGaVpyYUkxTTQ5TWhjZmZjbHJ3Y3dNanZfcGhTb1YzUVNNVzVOSmZOUVNR?oc=5",
+      "domain": "elplaneta.com",
+      "publisher": "El Planeta",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 23 Dec 2026 22:43:23 GMT",
+      "primary_hint": false,
+      "excerpt": "La Voyager 1 vuelve a enviar datos científicos tras un mes en silencio El Planeta"
+    },
+    {
+      "title": "La Voyager 1 vuelve a enviar datos científicos tras un mes sin señal - Around Prague",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOak42ckdkUER2ZVFZS1dmc090aHo2MDMtSTc1TEZtblQ2eVBXZDgzbkV4ell0ZDRfb0Y4cXdURFZOS3VfcGxuZWpwY2xpMElEQ0FheW44T2MydFZmbXZfWThFZUlPRnlvR0ZySVo2a2Vzamw1SHU3OV9UNjRaSTl2eGo3REw1akJwTVc5TUN1NmQ4YWhlYy1LcVlKeUdVczlKejZsbDRBaTNxLXlhNExmdlJ2NzgzUC1rTVpR?oc=5",
+      "domain": "aroundprague.cz",
+      "publisher": "Around Prague",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 23 Dec 2026 19:50:51 GMT",
+      "primary_hint": false,
+      "excerpt": "La Voyager 1 vuelve a enviar datos científicos tras un mes sin señal Around Prague"
+    },
+    {
+      "title": "Voyager 1 vuelve a enviar datos científicos a la Tierra | NASA - El Tiempo Latino",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVFdPa2xLbTFJNFRBUHJXMTk4ZkNtaDV2aENTcVFPWnVLdXoxRlQtZkJYbTV1RDZlVjVMaUt0OF9MZVVOVlZtSFRORkdTekFGRkoyMVRJSk1lX0REX00zbU9mdmx1TjU4ODBpby1hU0pER0xlZDJmSG80OVFHMHZuZllKZXAyajQxbXoxdVMxb0ZSUGk3WjctcHI5LXJhRjZnOV9udVMxYTZjbUxyYWpRYmpNLWRjeHRBX2s2ZlNR?oc=5",
+      "domain": "eltiempolatino.com",
+      "publisher": "El Tiempo Latino",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 23 Dec 2026 22:24:37 GMT",
+      "primary_hint": false,
+      "excerpt": "Voyager 1 vuelve a enviar datos científicos a la Tierra | NASA El Tiempo Latino"
+    }
+  ]
+}

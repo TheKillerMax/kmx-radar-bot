@@ -1,0 +1,30 @@
+{
+  "event_id": "10-5c0dfe3ffc64668f",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Trump afirma que no tiene planes inmediatos sobre Irán tras reunirse con el nuevo primer ministro de Israel - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Trump afirma que no tiene planes inmediatos sobre Irán tras reunirse con el nuevo primer ministro de Israel - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVXA5dFo4aHJmUHZWX0lxTFI4UERfZEt1ZU1SbUNzV19ma3Jxa2xtcFZTLV9kNDA0R0hibW4zTlhERWU0azNNcGtWMXhLUlQ4RGE3TlliMEtQZlQwbzlidHNDNzNpSzBJcGhHZTFERlJ2b0F6THE5UjRDQnZFNnlFa2hyMGEyRkpr?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 23 Dec 2026 05:14:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Trump afirma que no tiene planes inmediatos sobre Irán tras reunirse con el nuevo primer ministro de Israel CNN en Español Trump dice que EEUU e Israel no tienen “ningún plan inmediato” para otra acción militar contra Irán AP News Trump y Eisenkot hablarán de Irán, Gaza y Siria en su primera reunión cara a cara San Antonio Express-News Trump se reúne con el nuevo primer ministro de Israel en Florida y otras noticias de Oriente Medio Los Angeles Times Negociación entre Trump y Eisenkot: Israel cederá terreno en Siria, ganando así la oportunidad para una nueva operación en Gaza. Al-Monitor"
+    }
+  ]
+}

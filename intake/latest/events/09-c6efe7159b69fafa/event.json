@@ -1,0 +1,30 @@
+{
+  "event_id": "09-c6efe7159b69fafa",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Sus historias se hicieron virales tras ser detenidos por ICE. ¿Qué pasó después? - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Sus historias se hicieron virales tras ser detenidos por ICE. ¿Qué pasó después? - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLUZPMTBSOE5DUkVpZF84dVB4Uk5Mei1nSEJlOHdJWmN1VVYySTNuMlRlYVh2dDdpRXA2dEt4eDBWUWNIZWVYbi1aQjQ3bEpFVjE4S0xSRXh4YXlkblBJM1NOV09xazVxeURXcFFCUTdOY1JwYU42R0pSTC1VOTdxSzU3OGZLa1hCUnhXNTJMNW9vT2pId1NIbA?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 22 Dec 2026 22:43:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Sus historias se hicieron virales tras ser detenidos por ICE. ¿Qué pasó después? CNN en Español Familia mexicana pasará la Navidad separada tras detenciones de ICE en Arizona (FOTOS) MundoNOW Autodeportación de Erika Flores para no estar más en un centro de ICE, la dejan lejos de su familia en Navidad Univision “Estábamos planeando la Navidad”: Operativo de ICE separa a un hombre de su familia en Phoenix Univision Seis miembros de esta familia han sido detenidos por ICE; mujeres enfrentan la separación en plena Navidad Univision"
+    }
+  ]
+}
