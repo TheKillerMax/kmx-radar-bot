@@ -1,0 +1,28 @@
+{
+  "event_id": "05-88e4c6cdb72dcd09",
+  "category": "SALUD",
+  "risk": "high",
+  "canonical_title": "AIRA Infodemic Trends Report 16–31 May 2026 - WHO | Regional Office for Africa",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "afro.who.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "AIRA Infodemic Trends Report 16–31 May 2026 - WHO | Regional Office for Africa",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yMm02UXJWVU81ZUlkTHREWldyeXdFeUZGaXJZWWxPTTAwb3RlTVBlLTRTanA5ZGtqQllqUXRDUTVIWUlEX0ZZRmpSNEdNRVhTb1hzVkhKbHJTSWJVZUFaMEhMYWZEUQ?oc=5",
+      "domain": "afro.who.int",
+      "publisher": "WHO | Regional Office for Africa",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 24 Dec 2026 08:21:14 GMT",
+      "primary_hint": false,
+      "excerpt": "AIRA Infodemic Trends Report 16–31 May 2026 WHO | Regional Office for Africa"
+    }
+  ]
+}

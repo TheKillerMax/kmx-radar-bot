@@ -1,0 +1,30 @@
+{
+  "event_id": "12-59772d54670f9bb3",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "El Pentágono invirtió miles de millones de dólares en participaciones de empresas de defensa y minería. ¿Fue legal? - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "El Pentágono invirtió miles de millones de dólares en participaciones de empresas de defensa y minería. ¿Fue legal? - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONWRKSUNuaGs5NU43RFpvbEQyQVlJc29VVlNISzR4alZIbzIyTWxCLWJhd0llRHAyQzVDODhfSmt5TDd4RWVtQlN0RXUtRkpFaUotTnZ2V19VV285UE1OQk9sbDQwZ3hvRG16UDJuQkZQQ2RDNE12ZW50Ylc4OFpHbHhzaFd4V2hmOFMzYmJ0VElmMDZ6UXQxag?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 24 Dec 2026 02:54:00 GMT",
+      "primary_hint": false,
+      "excerpt": "El Pentágono invirtió miles de millones de dólares en participaciones de empresas de defensa y minería. ¿Fue legal? CNN en Español Estados Unidos está aumentando la inversión gubernamental en empresas privadas. Vietnam.vn Una avalancha de proyectos del Pentágono pone bajo la lupa a un banquero de Goldman Sachs IDNFinancials"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "event_id": "09-54aff202f99068f4",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Juez desestima demanda que buscaba frenar la biblioteca presidencial de Trump en Miami - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Juez desestima demanda que buscaba frenar la biblioteca presidencial de Trump en Miami - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZW81YWUtVW16VGVxVzdXQ1Bvb1FKTkFTMXpOZHNtV3FNMF9nbDh1aDNhNHRUOW5XYzNXdFRpczZ0VzRsNnFZY25mUHlsM3d2VDZLS0tZdW1wclhBNjJzNENTSmx6WkRFZzQ5aVk5YXJuVGFCT1IwWHdnd3Z0Q244dTFLTUZZZGZpTl90a0FjanRBQTMzTlBSeXRLcEw?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 24 Dec 2026 08:50:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Juez desestima demanda que buscaba frenar la biblioteca presidencial de Trump en Miami CNN en Español"
+    }
+  ]
+}

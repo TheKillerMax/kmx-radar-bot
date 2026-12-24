@@ -1,0 +1,40 @@
+{
+  "event_id": "04-e40096104f475409",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Astronautas de la NASA salen de la Estación Espacial Internacional en plena Nochebuena por una falla - Debate",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "debate.com.mx",
+    "jornada.com.mx"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Astronautas de la NASA repararán en Nochebuena falla de estación espacial - La Jornada",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOUNlMExSb2xROXR3dXJPdUNtbGtCODlNb1Y3T3BLSWRDYUNrQzViYzhONU1mUklQdmhOME5xVjNmeFVUYmJ4eGZPQnBiU3pYbGdoeXl2dDJpQThfam1uZmdUTi1kYzhtNGNuZXpTM1ZXSFljODExdk9oSFJpdVVXQkV1OVZqczJJV3h5eUkwTzhqN3cwMG5fbnUyWmlRVVpTNE5jMUk2OFl6OUxaaFpkODlYVjlvSUt4VG9ROWlrX091enQyRHVJ?oc=5",
+      "domain": "jornada.com.mx",
+      "publisher": "La Jornada",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 24 Dec 2026 14:49:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Astronautas de la NASA repararán en Nochebuena falla de estación espacial La Jornada"
+    },
+    {
+      "title": "Astronautas de la NASA salen de la Estación Espacial Internacional en plena Nochebuena por una falla - Debate",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeTdWbzZrT3VOTFkzU01Dck8xREF2WjZlZGFYZkoxckI3QVJwemoyMnIxUEEyWXdsTkV6NThmTUd3Tlppa09Ca2c5TkZXTVF3blhBRUtRbmZkMEZZRGtEV0hsdXZxTzRlbjV1RW1hNTFScDBGVl9LUWJKZWNLX0RZdlE2MHhJVGtEeEJRRkp1MWhMTWdfUWVxTkI5WWcwRlZ5cWI5ZDQ1TjE2VUJ4ZHdJV1B4WTF3Z0RIc09tVXhJMGthajhqTVlyTHNuQloyV1NWY0ZJdU5OT2R4ZDg0SF9SOFlVc2ZoUHFnU093Qg?oc=5",
+      "domain": "debate.com.mx",
+      "publisher": "Debate",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 24 Dec 2026 17:38:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Astronautas de la NASA salen de la Estación Espacial Internacional en plena Nochebuena por una falla Debate"
+    }
+  ]
+}
