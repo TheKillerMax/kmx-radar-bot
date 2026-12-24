@@ -1,0 +1,40 @@
+{
+  "event_id": "04-5a5440629eb2b2f2",
+  "category": "MUNDO",
+  "risk": "high",
+  "canonical_title": "EEUU y China prorrogan su tregua comercial hasta julio de 2027 - Finect",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "finect.com",
+    "udgtv.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "EEUU y China prorrogan tregua arancelaria hasta el 10 de julio - UDG TV",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPalRGdHgzWlVEQmtEaXJQR18zWi1RUDFmUmtyMEpuT1BkTWU1QWdfLVg1MFZpNE9sampGMUZ4NkNPblpxbUNxOEpzZm9UdEZocUhPNkloeFBpSXhQdUxSYU1xcEQ0Q2htcFNGc0FFR1BtamRzNWF4Q0RVdjQ2U1JkWnhyR2JpWEZrUkFKN19wTUNOR2c?oc=5",
+      "domain": "udgtv.com",
+      "publisher": "UDG TV",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 23 Dec 2026 23:28:00 GMT",
+      "primary_hint": false,
+      "excerpt": "EEUU y China prorrogan tregua arancelaria hasta el 10 de julio UDG TV"
+    },
+    {
+      "title": "EEUU y China prorrogan su tregua comercial hasta julio de 2027 - Finect",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWndrM2ZKY2FSVkQxZnpwSzAxcktLaFpuQkZRd0htcGV5djJxN2dab3Joa0d6blowT2lCU01zVnVSVmctMUFiQ1JSMFNpT0JoRWxMQ1FsaFpkeDY4aEJabmc3ZDQ4eVVTUG90V0luVnJfLVV6d2RmYmxCY2FrYXdzMXlleFRWX3FrQ0gtUzFDQ1JRaDVIUUZRZW9JODQ2UTRkMHg5R0QtWENyTlF6TTUxd21NSmhBNmhK?oc=5",
+      "domain": "finect.com",
+      "publisher": "Finect",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 24 Dec 2026 08:04:00 GMT",
+      "primary_hint": false,
+      "excerpt": "EEUU y China prorrogan su tregua comercial hasta julio de 2027 Finect"
+    }
+  ]
+}
