@@ -1,0 +1,30 @@
+{
+  "event_id": "09-637a6c1e9d9a39da",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "De oficio, embolador: este salvadoreño lleva años haciendo brillar los zapatos de quienes pasan por el Capitolio - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "De oficio, embolador: este salvadoreño lleva años haciendo brillar los zapatos de quienes pasan por el Capitolio - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZFZoS1lmWk1DTjViek44LTB4dm9hMFYxR0dWMzNOOEhSYVd3T3FlNUtLV0FLNGRtVG8tY3l4QzlxbTVLSzZTbV9QT0ZZWWVySi1DUFItWTdJZVlsZVRsNGpvWHptRWhPOW5GVU9xQWs3WGc4N3haVFZxMjZMV3BFLUxuWWJPSFcydmxMdzhuZW1hRGZYLTd4bVhOb3E3Q0hDcER2bw?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 25 Dec 2026 15:33:00 GMT",
+      "primary_hint": false,
+      "excerpt": "De oficio, embolador: este salvadoreño lleva años haciendo brillar los zapatos de quienes pasan por el Capitolio CNN en Español"
+    }
+  ]
+}

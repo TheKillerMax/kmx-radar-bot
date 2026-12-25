@@ -1,0 +1,30 @@
+{
+  "event_id": "07-13a80c4cf8b31bc6",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Tormenta invernal altera los planes de Navidad en EE.UU. con inundaciones y cancelaciones de vuelos - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Tormenta invernal altera los planes de Navidad en EE.UU. con inundaciones y cancelaciones de vuelos - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcGp2OVJKX191THJpWUdGNmV0NFNIcGVBVWVQR1NBVmduN1d0VEFoN2tkNHF2ZXhpbldzS0cyS3NOdWVWSlpQaldXMTJZd09zRnV6QWxwUHpuOGxsTkI4TENuNDZlWEF4SWs5OVc1N0FSZEtZODdCazl2d3o3UnhGa185d254RFA1VkNSYlRBVDZxUmJoVnc?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 25 Dec 2026 17:37:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Tormenta invernal altera los planes de Navidad en EE.UU. con inundaciones y cancelaciones de vuelos CNN en Español Las tormentas trastocan los viajes navideños en EEUU San Antonio Express-News Tormenta en Nueva York obliga a suspender despegues y deja más de 100 vuelos cancelados Bloomberg.com Vuelos internacionales cancelados y retrasados este 25 de diciembre: miles de pasajeros varados en Navidad Univision De costa a costa, las tormentas complican la Navidad y desatan el caos en aeropuertos y carreteras Telemundo"
+    }
+  ]
+}

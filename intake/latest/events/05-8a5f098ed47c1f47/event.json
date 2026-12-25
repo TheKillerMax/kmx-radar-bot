@@ -1,0 +1,28 @@
+{
+  "event_id": "05-8a5f098ed47c1f47",
+  "category": "SALUD",
+  "risk": "high",
+  "canonical_title": "Sustaining the mental health agenda in Ghana - WHO | Regional Office for Africa",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "afro.who.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Sustaining the mental health agenda in Ghana - WHO | Regional Office for Africa",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Qand6ZVh4dFJrRW9wSVR0ajh3NXFQajY0alVkRG9QMzY1UFdoRHFZRkt4MU13d0k0ZjlpTWozMXRjWC0tdWNjbmJXRFZaTGJseHFyTUR0bU1SU05WY25ITmJnYUNldw?oc=5",
+      "domain": "afro.who.int",
+      "publisher": "WHO | Regional Office for Africa",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 24 Dec 2026 23:19:47 GMT",
+      "primary_hint": false,
+      "excerpt": "Sustaining the mental health agenda in Ghana WHO | Regional Office for Africa"
+    }
+  ]
+}
