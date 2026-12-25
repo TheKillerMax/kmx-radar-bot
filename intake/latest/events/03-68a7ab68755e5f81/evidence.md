@@ -1,4 +1,4 @@
-# Astronautas de la NASA salen de la Estación Espacial Internacional en plena Nochebuena por una falla - Debate
+# Astronautas de la NASA repararán en Nochebuena falla de estación espacial - La Jornada
 
 - Categoría: CIENCIA
 - Riesgo: low
@@ -9,16 +9,16 @@
 
 ## Evidencia recopilada
 
-### Fuente 1: jornada.com.mx
+### Fuente 1: elplaneta.com
+- URL: https://news.google.com/rss/articles/CBMisgFBVV95cUxQN3ROZFk3UnRVajdJVUF1YnNHQTVUMUhzQUFhWnVzTml1NzJvX2dzaVJlY0laYVJkcGc3cGVWOEF2Y2NPVGFRM2VSUV9RU09aQmFpbFNFSDZ5UW9KS2Q3cDNFOENVRkNBTlktRi1zMXBUajBrLXVKVmNMQXI1NTVJZlo4Umk5OGVsRW51NWhUWndqRXczc1V6dDlObDRCNlM2Q280eC05bDM4ZmJsZmRhR0p3?oc=5
+- Título: Caminata espacial de Nochebuena para reparar la estación espacial - El Planeta
+- Fecha detectada: Thu, 24 Dec 2026 22:48:36 GMT
+
+Caminata espacial de Nochebuena para reparar la estación espacial El Planeta
+
+### Fuente 2: jornada.com.mx
 - URL: https://news.google.com/rss/articles/CBMixwFBVV95cUxPOUNlMExSb2xROXR3dXJPdUNtbGtCODlNb1Y3T3BLSWRDYUNrQzViYzhONU1mUklQdmhOME5xVjNmeFVUYmJ4eGZPQnBiU3pYbGdoeXl2dDJpQThfam1uZmdUTi1kYzhtNGNuZXpTM1ZXSFljODExdk9oSFJpdVVXQkV1OVZqczJJV3h5eUkwTzhqN3cwMG5fbnUyWmlRVVpTNE5jMUk2OFl6OUxaaFpkODlYVjlvSUt4VG9ROWlrX091enQyRHVJ?oc=5
 - Título: Astronautas de la NASA repararán en Nochebuena falla de estación espacial - La Jornada
 - Fecha detectada: Thu, 24 Dec 2026 14:49:00 GMT
 
 Astronautas de la NASA repararán en Nochebuena falla de estación espacial La Jornada
-
-### Fuente 2: debate.com.mx
-- URL: https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeTdWbzZrT3VOTFkzU01Dck8xREF2WjZlZGFYZkoxckI3QVJwemoyMnIxUEEyWXdsTkV6NThmTUd3Tlppa09Ca2c5TkZXTVF3blhBRUtRbmZkMEZZRGtEV0hsdXZxTzRlbjV1RW1hNTFScDBGVl9LUWJKZWNLX0RZdlE2MHhJVGtEeEJRRkp1MWhMTWdfUWVxTkI5WWcwRlZ5cWI5ZDQ1TjE2VUJ4ZHdJV1B4WTF3Z0RIc09tVXhJMGthajhqTVlyTHNuQloyV1NWY0ZJdU5OT2R4ZDg0SF9SOFlVc2ZoUHFnU093Qg?oc=5
-- Título: Astronautas de la NASA salen de la Estación Espacial Internacional en plena Nochebuena por una falla - Debate
-- Fecha detectada: Thu, 24 Dec 2026 17:38:00 GMT
-
-Astronautas de la NASA salen de la Estación Espacial Internacional en plena Nochebuena por una falla Debate

@@ -1,0 +1,42 @@
+{
+  "event_id": "01-999d7338d0bc01c9",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "La NASA comparte una exclusiva imagen del cúmulo estelar \"Árbol de Navidad\" en vísperas de las fiestas - BBC",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.44,
+  "primary_source_present": false,
+  "independent_domains": [
+    "bbc.com",
+    "perfil.com"
+  ],
+  "high_trust_domains": [
+    "bbc.com"
+  ],
+  "article_count": 2,
+  "rank_signal": 0.56,
+  "sources": [
+    {
+      "title": "La NASA comparte una exclusiva imagen del cúmulo estelar \"Árbol de Navidad\" en vísperas de las fiestas - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KZkVOTDJlZmVOVG9RN0xBc1BqcWhkc2FlelJ4ODZrQXpTNElRM2FfbExhVmMtTkppTFhjTzFlcGJoSTZfRVhYdkt6N3F0ZU5QRWdpVEpMN1c1SGZV0gFiQVVfeXFMTjdkWXYybzVwd01xd1VGRHpZSm9wLVJZWWZ1NnFCd25GSE1sWFp5U2ZBU3RpU1RDbXkwbHBUWTh1QjgwUEhWbkFBczA2emlIbnRPU3BQbVYxdU1MeTRYeGRsalE?oc=5",
+      "domain": "bbc.com",
+      "publisher": "BBC",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 24 Dec 2026 21:41:23 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA comparte una exclusiva imagen del cúmulo estelar \"Árbol de Navidad\" en vísperas de las fiestas BBC"
+    },
+    {
+      "title": "La NASA compartió una nueva imagen del árbol de Navidad espacial: así es el cúmulo de estrellas que forma su silueta - Perfil",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOV0dqOHEtZzhjdzBUX3hBQ1ZHTVlHZTI0cXpYbDZmSjdoQjF4V1VNRmQ0OE9iQXJqbUpkcmJ5M0ZnclQ0MEdHNUlBVDVSMmg2WHlDWGpzNWZteEV4QWYtTWtyWXpZVmFEa1BVYi1uLXZFcThIdzh0OXZfZDBGVVpxenhGM1J5WjZ1bU9tNmhFNUtKZC1UemtKWjBTekFDUC1Nd1FGT0dWWGc2X0F1S0hNZU1kajJSVFMtdzNEQkdpdUZyVjYzX05OTUlobUhaaW9DSC0wOUdkWldNaERfVVVPY1ljaUpfSTVTalQ0aG5XOA?oc=5",
+      "domain": "perfil.com",
+      "publisher": "Perfil",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 24 Dec 2026 18:46:46 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA compartió una nueva imagen del árbol de Navidad espacial: así es el cúmulo de estrellas que forma su silueta Perfil"
+    }
+  ]
+}

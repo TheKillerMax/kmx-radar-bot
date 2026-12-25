@@ -1,0 +1,51 @@
+{
+  "event_id": "02-6b229b1e2562794d",
+  "category": "MUNDO",
+  "risk": "high",
+  "canonical_title": "Trump dice que no vetará el proyecto de ley de controles a la exportación - Howl.link",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.405,
+  "primary_source_present": false,
+  "independent_domains": [
+    "albertonews.com",
+    "t.co"
+  ],
+  "high_trust_domains": [],
+  "article_count": 3,
+  "rank_signal": 0.485,
+  "sources": [
+    {
+      "title": "Trump decidirá - Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5oQnlNekdXdVhldm5HbXQzem5uOFNjR3RGcWlqaTFhUWNBRG1QYlNTWklxa1lTYm5RSnBV?oc=5",
+      "domain": "t.co",
+      "publisher": "Howl.link",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 24 Dec 2026 18:53:33 GMT",
+      "primary_hint": false,
+      "excerpt": "Trump decidirá Howl.link"
+    },
+    {
+      "title": "Trump dice que no vetará el proyecto de ley de controles a la exportación - Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BTm1IRUNNVUVJZl80cXV3QllQNlFsQjFJaGpkSlg1VUNoUW05bFVHYXpsUU9CMmFvZHpF?oc=5",
+      "domain": "t.co",
+      "publisher": "Howl.link",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 24 Dec 2026 18:08:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Trump dice que no vetará el proyecto de ley de controles a la exportación Howl.link"
+    },
+    {
+      "title": "Trump decidirá «en las próximas semanas» si es necesaria una intervención militar en Cuba - AlbertoNews",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQamRoeDktSFhyTEo3cUNkYmc4R3RKT2psSlJlTnI5MUpfV3MxMHBQZWxqNWRjQWhpUldqZThSUmo2dFZIV1JaTXpEeVpib0FVRzIyR3pDWWZmRkRVSDIwSGtCOUM2aTJQSmMtVWVFcUhOVzhVNmQ3MXEzSWhhTVZiZkNpSXlCRVkxRDM0MTkwRllTaC0tZFRRdTc2TDBzdG5YZndtaUtPRVA5eXR6TGtaYWlRc19hRHU0eWhXOXFKRGRMeVJsMllpNXcxMVgtLVNpMDBBMkdERQ?oc=5",
+      "domain": "albertonews.com",
+      "publisher": "AlbertoNews",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 24 Dec 2026 19:13:31 GMT",
+      "primary_hint": false,
+      "excerpt": "Trump decidirá «en las próximas semanas» si es necesaria una intervención militar en Cuba AlbertoNews"
+    }
+  ]
+}
