@@ -14,4 +14,4 @@
 - Título: Autoridades identifican a las 3 personas que murieron en el derrumbe de un almacén en Texas - CNN en Español
 - Fecha detectada: Thu, 24 Dec 2026 19:54:00 GMT
 
-Autoridades identifican a las 3 personas que murieron en el derrumbe de un almacén en Texas CNN en Español 3 muertos y 3 heridos en Texas por derrumbe de un almacén en construcción AP News Identifican a los tres fallecidos por colapso de almacén en Texas; las causas del accidente aún se investigan Univision Derrumbe de almacén deja al menos tres muertos y dos heridos en Texas, EEUU Xinhua Español Emergencia en Texas por el colapso de un almacén VIX
+Autoridades identifican a las 3 personas que murieron en el derrumbe de un almacén en Texas CNN en Español Identifican a los tres fallecidos por colapso de almacén en Texas; las causas del accidente aún se investigan Univision 3 muertos y 3 heridos en Texas por derrumbe de un almacén en construcción AP News Dos mexicanos mueren en derrumbe de bodega en Laredo, Texas; consulado acompaña a familias Grupo Animal Derrumbe de almacén deja al menos tres muertos y dos heridos en Texas, EEUU Xinhua Español

@@ -1,0 +1,30 @@
+{
+  "event_id": "07-a303531b416c6b31",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Trump rebaja las expectativas sobre una intervención en Cuba - DW.com",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "dw.com"
+  ],
+  "high_trust_domains": [
+    "dw.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Trump rebaja las expectativas sobre una intervención en Cuba - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMEN4QXh0WURzMHZqa1hRMXRnUnJyS3k4X0dTaVlWTHZhWjc3UnB3dEpXMEZOYjFWQkFhbGh4RDA2SUt3bE4yemJ2NGl5aHh1V1pSUU56dC1BWFFtTGNyZUs4ZFVqY2lHT09QOHk5YmVQeFlFMTh6dGdrU1NlVTRQZmtobHh6S3pfazlJbUh4S2ZGWld1ekU4a19QZzRKdTDSAZ8BQVVfeXFMUDhyR001V2JXc2lyd09PZTlna1k3aWgwZUlRMUpfV2pGRDhaeHdsVmRpUlRHcXFYb1RPX254c1FTQkVoNUdDTGtkYk8tNXcxNk5VeXNURG1uaER2Vk84WFlpenk0MXpQUXdfZUJrSGE4bnlWdTBGREZVSTZmb0JOdlNmV0l6US11MEN5TDNzZGJZRU5vdEZBelFLSmlZeGhv?oc=5",
+      "domain": "dw.com",
+      "publisher": "DW.com",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 25 Dec 2026 02:11:25 GMT",
+      "primary_hint": false,
+      "excerpt": "Trump rebaja las expectativas sobre una intervención en Cuba DW.com Trump habla de una posible intervención militar en Cuba: “En las próximas semanas lo averiguaremos” Telemundo Miami (51) Trump asegura que decidirá en las próximas semanas si es necesaria una acción militar de Estados Unidos en Cuba EL PAÍS Los cubanos cierran uno de los años más difíciles en décadas entre rumores de una intervención militar de EE.UU. Telemundo Marco Rubio habría rebajado las expectativas a miembros del exilio sobre una acción inminente en Cuba Univision"
+    }
+  ]
+}

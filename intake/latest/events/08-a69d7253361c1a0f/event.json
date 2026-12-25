@@ -1,0 +1,30 @@
+{
+  "event_id": "08-a69d7253361c1a0f",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Una Navidad clave camino al Super Bowl LXI: los 5 duelos que pueden definir la postemporada - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Una Navidad clave camino al Super Bowl LXI: los 5 duelos que pueden definir la postemporada - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWmhSMW9ONkZvbXFoU0c0ODJoeGs5WVhUSnRLZzRDWUNyUjNVcVFoOUw5bnl2ZGxiR1hmVmV5dzBXeDFLelVzTnRFZFdMUjBKNlYyRTBkUHNNX0NHdHVvVE9kYmxKdHkwR2I2djJKRlU2RkQxb1BWN0VCXzZlcWFGdUdfV080aXU5QU1UOWJyMWc?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 24 Dec 2026 23:58:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Una Navidad clave camino al Super Bowl LXI: los 5 duelos que pueden definir la postemporada CNN en Español Stroud conecta con Harrison y Texans remontan ante Eagles 17-13 bajo la lluvia en Filadelfia AP News NFL: Quiniela de ESPN para los partidos de la Semana 16 ESPN Deportes Los Packers y Bears lucen distintos en su segundo enfrentamiento de la temporada Chicago Tribune La tradición navideña NFL en una versión mejorada NFL.com"
+    }
+  ]
+}
