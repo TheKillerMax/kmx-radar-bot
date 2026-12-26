@@ -1,0 +1,40 @@
+{
+  "event_id": "03-89a1af35881ac99b",
+  "category": "TECH",
+  "risk": "low",
+  "canonical_title": "Claude Opus 5.6 encabeza el índice de inteligencia con menos de la mitad del costo por tarea de Fable 5.2 - news.lavx.hu",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "ecosistemastartup.com",
+    "news.lavx.hu"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Claude Opus 5.6 lidera el índice de IA a mitad de costo - El Ecosistema Startup",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd1c4RHZLWWducGR0RDU1VlgtUTlJYk9Rbzg3ZEM1b1ZzcVdrUlpVbExLNzFlakNKb3FxNW5mNHI1OHhZOWx4X0IySTRpM2V3TEFCRTc4UlJkX3FjTUtGMVJWNlNub001cE03RDRLcUJzc21ha0VKWnF4bmYyR3Zwc2FBMDdlWWdudlF2bk1NRQ?oc=5",
+      "domain": "ecosistemastartup.com",
+      "publisher": "El Ecosistema Startup",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 26 Dec 2026 02:51:21 GMT",
+      "primary_hint": false,
+      "excerpt": "Claude Opus 5.6 lidera el índice de IA a mitad de costo El Ecosistema Startup"
+    },
+    {
+      "title": "Claude Opus 5.6 encabeza el índice de inteligencia con menos de la mitad del costo por tarea de Fable 5.2 - news.lavx.hu",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNnloNTlETHlHS3hxTmdmRk9pVXRTclRLc0xZRUZSNS1hRmVQcy1tNzhuUlVqeExtWFJwbjdQY2xGVUZCVzdjVWx3eVJDZl81YjdabjlCdTBNdl9Nb2ZXVElPTkdfcEctNk1SX3diZDZFRjZycWZ5N01DbGxINk1mRV9ueHFpQ3B4c3FHZnU4OFcwc3Ntc3ZncU1rdHJ5VmtjUURzUzZNaTlhOFU1ZGU4d0wyMjFsRUk3cXBKZ28wUm1zUy1KSkE5a0tDd2NBM01jVm5z?oc=5",
+      "domain": "news.lavx.hu",
+      "publisher": "news.lavx.hu",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 26 Dec 2026 04:01:02 GMT",
+      "primary_hint": false,
+      "excerpt": "Claude Opus 5.6 encabeza el índice de inteligencia con menos de la mitad del costo por tarea de Fable 5.2 news.lavx.hu"
+    }
+  ]
+}
