@@ -1,0 +1,28 @@
+{
+  "event_id": "03-0bf03c7c67725d60",
+  "category": "MUNDO",
+  "risk": "high",
+  "canonical_title": "Bogotá redujo a la mitad la inseguridad alimentaria grave y amplió sus comedores comunitarios - Bogota.gov.co",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "bogota.gov.co"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Bogotá redujo a la mitad la inseguridad alimentaria grave y amplió sus comedores comunitarios - Bogota.gov.co",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUEhVYTROY2J3ZEFNMWx2MmJFYlZuVTI0bV9yM1ZxVGlTT3VtYzJYdlh2MTNybC1iSmRpRVY4M0RoaWFlVkVUOWxHbm9KaGhCckM1RlBpanZkMkpzeGJqNV9Kb01KQmJXdTF5YkJRVTIxNmltNXU1UWQ4RHRwQkpCLXQtMnFqa2wyekNzUGNmSlhBZEo1QVVhbjd2S2xfYmc2NzF1WUxCdjVVYlAycHF6ZUxGOFhyeVVVU0RmcHFPSQ?oc=5",
+      "domain": "bogota.gov.co",
+      "publisher": "Bogota.gov.co",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 26 Dec 2026 18:28:12 GMT",
+      "primary_hint": false,
+      "excerpt": "Bogotá redujo a la mitad la inseguridad alimentaria grave y amplió sus comedores comunitarios Bogota.gov.co"
+    }
+  ]
+}

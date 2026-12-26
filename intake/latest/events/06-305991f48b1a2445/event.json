@@ -1,0 +1,30 @@
+{
+  "event_id": "06-305991f48b1a2445",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Gran parte de Kyiv se queda sin agua tras los ataques rusos que siguieron a la tregua de Navidad | CNN - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Gran parte de Kyiv se queda sin agua tras los ataques rusos que siguieron a la tregua de Navidad | CNN - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSHJPV1o1ZmtkeVBSOUdqX1RlYVZYNDlKT0o1OWxNeXhpa00zQ2lpSzdhLTk2NVFzSFVxMzFlSEJXd0JxcDNhTW9XYnhoMUdoNVJIQTJvTFFfRS02dEVDWkROLWtfSGJHc2xoZFJpVkRHMi1XMVVVY2I4eWdJLWxtRWRMMkZ5bGc5SEJkQlo5SWFOc0kwTnlv?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 26 Dec 2026 14:02:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Gran parte de Kyiv se queda sin agua tras los ataques rusos que siguieron a la tregua de Navidad | CNN CNN en Español Rusia ataca Kiev tras tregua navideña y Finlandia investiga presunta violación de su espacio aéreo AP News Ataque ruso mata a 2 mientras Moscú y Kiev se acusan de incumplir la tregua navideña San Antonio Express-News Ucrania: un muerto y miles de edificios sin calefacción en Kiev tras nuevos ataques rusos France 24 Zelenski pide prolongar sin interrupción la tregua con Rusia hasta el 7 de enero, respaldado por la UE DW.com"
+    }
+  ]
+}
