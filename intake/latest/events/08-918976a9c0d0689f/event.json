@@ -1,0 +1,30 @@
+{
+  "event_id": "08-918976a9c0d0689f",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Jueza ordena a ICE restablecer la información en línea sobre la ubicación de los detenidos con orden de deportación - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Jueza ordena a ICE restablecer la información en línea sobre la ubicación de los detenidos con orden de deportación - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeDNKSHJGc2lGUmxIMUVIbk1Zb3dUSEhpbTUyWkxYQ1dyOFBXNVktRjZFdkIxQTZ6blFrQ0QybS1RSWdyR3BDNUowR2hNSENvRVY3cmU0T0doZE9ESmgzckRaaFdGV1o3dDdwY3FrTzRlOHJrZ1FZVkJILWRFMklkMkhiSjBPVEMyRVhLdmRRN0s?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 25 Dec 2026 16:26:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Jueza ordena a ICE restablecer la información en línea sobre la ubicación de los detenidos con orden de deportación CNN en Español Una jueza ordena al Gobierno de Trump dejar de esconder la ubicación de algunos migrantes detenidos EL PAÍS Ordenan a ICE volver a revelar ubicaciones de detenidos luego que “desaparecieran” de rastreador Telemundo Nueva Inglaterra Jueza federal frena política de ICE que afectaba a miles de inmigrantes detenidos: beneficio para los cubanos CiberCuba Jueza ordena a ICE revelar la ubicación de miles de inmigrantes detenidos que “desaparecieron” de su registro Telemundo"
+    }
+  ]
+}

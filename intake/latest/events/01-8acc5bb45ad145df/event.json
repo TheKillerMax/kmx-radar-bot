@@ -1,0 +1,76 @@
+{
+  "event_id": "01-8acc5bb45ad145df",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Árbol de Navidad en el espacio: NASA comparte imagen de estrellas jóvenes a 2 mil 500 años luz - Grupo Animal",
+  "intake_status": "EN DESARROLLO",
+  "verification_signal": 0.635,
+  "primary_source_present": false,
+  "independent_domains": [
+    "grupoanimal.mx",
+    "lopezdoriga.com",
+    "nacion321.com",
+    "robertocavada.com",
+    "sinembargo.mx"
+  ],
+  "high_trust_domains": [],
+  "article_count": 5,
+  "rank_signal": 0.81,
+  "sources": [
+    {
+      "title": "Árbol de Navidad en el espacio: NASA comparte imagen de estrellas jóvenes a 2 mil 500 años luz - Grupo Animal",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DczdZT083MU1tano2TFVEdFRfUEhINWZ1UmZRbVI0Smx0ZVQyMjNmTW1LZDhIdDBhS3dCZC1EVnJiY1FoMmFzV0s4dWZ1b2lyS1cwQnEyT0ZvYmh3bkhlRGRFcHZlWVNJUWRiZWZNUEFqaFdFSWhaSU9R?oc=5",
+      "domain": "grupoanimal.mx",
+      "publisher": "Grupo Animal",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 25 Dec 2026 22:30:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Árbol de Navidad en el espacio: NASA comparte imagen de estrellas jóvenes a 2 mil 500 años luz Grupo Animal"
+    },
+    {
+      "title": "NASA comparte imagen de un “árbol de Navidad” en el espacio - López-Dóriga Digital",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObFVfSXdfLXJMdEkxZVRNVW1ud3UzTUxsTUFaTlFZVWFZSE10NG5vdzNlYi1fcUpvTzRuemsyMmRTbEpwbU1yYVZPLXo3MldkRkk5Y3RyQ3hSWDBMV3hDTTZ5OFhPTGhub1hNbWswMWpENUI5YzlZdXRhaXpOem5MZ19ldzBjV0lhd3prMmpyTEt1bURza19YWTNjRlFpaHFBU1RZ?oc=5",
+      "domain": "lopezdoriga.com",
+      "publisher": "López-Dóriga Digital",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 25 Dec 2026 21:32:29 GMT",
+      "primary_hint": false,
+      "excerpt": "NASA comparte imagen de un “árbol de Navidad” en el espacio López-Dóriga Digital"
+    },
+    {
+      "title": "NASA revela impresionante imagen de un ‘árbol de Navidad’en el espacio a 2 mil 500 años luz de la Tierra - Nación321",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQXNlZlFXQ2Z3ZVBHVnM5SXdsMFhFMDlmd3dJTS0yRGgyRWpLTTNiNW14eEJVNHpWVW5LeDAwSHpnOV9BdVJYMmJ3U1I1ck1naDZuRE9Rd29aZ3RmS1A5RUNsbXcxQ1ZFbXF6YTBfMkhaSE1FS1lhNjRrNDNMUHhHd3BBakI4T3ZNTXVYRXRkNnlkVDlwNEVkNTBHbnRtcTJkRVdmdXA5Nmg2Q05BSnZReWp1UjJKMXZ2Z3RXOGtiRjAyOWVLbHE2ZXRYWm9IYzIySHpXNVdYZE9CTzc1Z2tiOFpJS19FTFBiYVE?oc=5",
+      "domain": "nacion321.com",
+      "publisher": "Nación321",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 25 Dec 2026 22:26:31 GMT",
+      "primary_hint": false,
+      "excerpt": "NASA revela impresionante imagen de un ‘árbol de Navidad’en el espacio a 2 mil 500 años luz de la Tierra Nación321"
+    },
+    {
+      "title": "NASA comparte foto del árbol de Navidad espacial, un cúmulo estelar a 2500 años luz - Sin Embargo",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcFJBSm41Q3lXRVI4Zk80dG9CbmlKdWxHbFAwTDRuOU1YYVlScUZGdFJDaEJfZzFEOG5Kd19KTU05RmM1RGxRd0tycGtYaEc1bVFXalA4NXRxVnZVb0xGSVFoRlAxRU43ZWEycWlodnVGX0F1alhIbEZ1OXpxcWFyR3BxVy1pdFRjUTJabW52bkV0M3R3U1hHVGFSWmNsZDUtZ0RJX0lIa1BCZ3lZQVQxcGxQVVdSczNX?oc=5",
+      "domain": "sinembargo.mx",
+      "publisher": "Sin Embargo",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 25 Dec 2026 19:30:50 GMT",
+      "primary_hint": false,
+      "excerpt": "NASA comparte foto del árbol de Navidad espacial, un cúmulo estelar a 2500 años luz Sin Embargo"
+    },
+    {
+      "title": "La NASA comparte imagen de un «árbol de Navidad» cósmico a 2,500 años luz de la Tierra – RC Noticias - RC Noticias",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX0QydWQ5bjlJUnQ0OEF3UDBNb3VFMGN1TF95VG5kcU01OUJXbFdKQ25PZF85Tnk5Z2xWZ2h2eWxuQ1dRNFFtSnFoN0h6d1hEWldjakJNdkdxa3hHbWl0LWlXV3lIX1d1MDdIVy1OWnJCZTc5UUVVamtrVEdaLUJJZFF3M1BDbjVBSFc0QkVYbHVEQXotWkRwMElaZXAxMExsYktpZE1Da0xBQ0lQT3lz?oc=5",
+      "domain": "robertocavada.com",
+      "publisher": "RC Noticias",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 25 Dec 2026 21:07:47 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA comparte imagen de un «árbol de Navidad» cósmico a 2,500 años luz de la Tierra – RC Noticias RC Noticias"
+    }
+  ]
+}

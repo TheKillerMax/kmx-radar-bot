@@ -1,0 +1,30 @@
+{
+  "event_id": "11-aea767c46f8155c8",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Las nuevas cámaras de reconocimiento facial en tiempo real de Londres desdibujan la línea entre seguridad y privacidad - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Las nuevas cámaras de reconocimiento facial en tiempo real de Londres desdibujan la línea entre seguridad y privacidad - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX3ZuX1U4WkRFdlhoLUJEX1E4UnpoUDl4ZVAxVDdlb21PemdXNkFoUmMyQU1lMVNXLTJ6czU3cEZnelJncEF2VVhzN2pnNEJZU2hFR2JQYlJYTE90eVNsYWZpZVdzU0hCb1ZTSjZ1VEV6SjF6OVNRNTZ1ZHJHdlRUanpZWXlhZUtOZlR0bDhVOHRKRldNR1RId0NhdlFJTmVaTFE?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 24 Dec 2026 23:22:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Las nuevas cámaras de reconocimiento facial en tiempo real de Londres desdibujan la línea entre seguridad y privacidad CNN en Español"
+    }
+  ]
+}
