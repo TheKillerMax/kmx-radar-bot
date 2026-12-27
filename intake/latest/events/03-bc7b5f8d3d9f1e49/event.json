@@ -1,0 +1,63 @@
+{
+  "event_id": "03-bc7b5f8d3d9f1e49",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Tras la caminata espacial de Nochebuena, dos astronautas de la EEI realizan una segunda salida para una misión crucial - NTN24",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.52,
+  "primary_source_present": false,
+  "independent_domains": [
+    "elnuevoherald.com",
+    "ntn24.com",
+    "reforma.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 4,
+  "rank_signal": 0.635,
+  "sources": [
+    {
+      "title": "Tras la caminata espacial de Nochebuena, dos astronautas de la EEI realizan una segunda salida para una misión crucial - NTN24",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNRVRBNWtZLU1XUlBVVUF3UXA1VWxSOGRCMDBUaUtHdzdSeFN1dUJHalRVOGFCR3UzMGhpS2cwb0RablU0cXR0WV9BeG9yQmFkY0JWQ1lNUlNXM3NoV2dxcW5rY3Z6eGx0Y3Ytd0VyZlJHT3pXWldhbk1EUEZGaVRpTFN2bExFekg1dWxxaVdpbndDUnNybVkxN2tIeEZodk9HZzE0b2dxVkZoRHdPN2hZTndLY2xqS3VpNEdrNFkxVjh5Rk1FbFZpZ2U5UWlIQzIwZEJiT2ZybEZCbUlxOHh6M3NhWkdQTFpMdldzMXFXczNSTWFVdzhFeFNqN29zY3dtRHpNTW1Kd9IBhwJBVV95cUxPRU53WEs2ajR2SDk1TmllSl9IdUxQSHNscFlzdmZRUld5UjM4blQxcTNwd211QjktN0dQZDdTdEV3ZVZBbldiMFpnVTZYWm5xa3hsdFNoTkdoZ2NRUFlIV3UyMzJBS0dSSGxLN0NYNHZUa2Q0ZGlCVGRTMHpCX2VnUzRYWVkyV1hFWGtsbG81VS03RXZqN1ZWanY5SzlFNFB4aTY2bUtLZnhBVEg5UURSdVFMdmhRblJvMmRycGFwdWV5cy1RcEd4RlNGQ1ZtdHpMd1NlQTdoR1RWdzZPeGVnTG9CMGk5SlJ0cTRRV1FjMkJESFJ6dTNQRGlWVXNlSHRjN0MzRTdJdw?oc=5",
+      "domain": "ntn24.com",
+      "publisher": "NTN24",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 27 Dec 2026 16:52:56 GMT",
+      "primary_hint": false,
+      "excerpt": "Tras la caminata espacial de Nochebuena, dos astronautas de la EEI realizan una segunda salida para una misión crucial NTN24"
+    },
+    {
+      "title": "Astronautas de la EEI realizan segunda caminata espacial para reparar bomba de refrigeración - El Nuevo Herald",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TeTJPVTZZaGJCdktkRlhQTTdwaDktYzVaSWpzcDFrSDF6TEpxTnFXalFYa3QxamtjSlpTVXc3cXJETEdXUGxQOXpkRFNiUlIzcUJWRHZfYTdQMjZPSXM4UkVBRWF6VXlwYVRsZDZvcEVTNDd60gF0QVVfeXFMTlNTR1NOeERXZ0hKZ3d5a2RNY0dCOXhmOThuUHBlY2dVc2I0RGc3RFRfZXdwOV9MMW53alJZM00xVTdaV1lRaEVCbXJYTklVeFR6N2dQZUd3MTZEWDdjOFRCT093MVZIUW95S0Q0VVM1bDRkcW4?oc=5",
+      "domain": "elnuevoherald.com",
+      "publisher": "El Nuevo Herald",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 27 Dec 2026 13:19:07 GMT",
+      "primary_hint": false,
+      "excerpt": "Astronautas de la EEI realizan segunda caminata espacial para reparar bomba de refrigeración El Nuevo Herald"
+    },
+    {
+      "title": "Realizan astronautas de la EEI segunda caminata espacial - Reforma",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd3E1X1JON01aOXBPX1c2Z2dTbHJqNEFOSU5uelJYWlR1VmU4YjZfejFEdHJKSVM3RGppNGQwdU9mZS04OHU1NEQtYVBzOTFXQ3RXS0dtbEN6QVpmb24xUHVnYzVNMWxqYUNXZUQyckpZY0t2QkYyR2JWN29aY3hTdUpMMnBZNzJkWmdUcHJ1MHpzZmRu?oc=5",
+      "domain": "reforma.com",
+      "publisher": "Reforma",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 27 Dec 2026 14:08:50 GMT",
+      "primary_hint": false,
+      "excerpt": "Realizan astronautas de la EEI segunda caminata espacial Reforma"
+    },
+    {
+      "title": "Completan astronautas de la EEI segunda caminata espacial - Reforma",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUjZlYUhGeTBFX3RGSG4wNmxEOTh4VWRqY2hZeVhPM2dTejF1T3pPQ29ERzI4REtKeHFlNzRGR3lrOE1kUy1hcFpBTmwxZm9OUFEyNTJCaUdXRnljd3lQa1RrSW96TFV3N2xxUEtRRHVnd0ZhaUk4Mmo0Vk9rRHF6V1o0empWd2RXbkI2ZnFyNHh4eE50OEE?oc=5",
+      "domain": "reforma.com",
+      "publisher": "Reforma",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 27 Dec 2026 19:28:17 GMT",
+      "primary_hint": false,
+      "excerpt": "Completan astronautas de la EEI segunda caminata espacial Reforma"
+    }
+  ]
+}

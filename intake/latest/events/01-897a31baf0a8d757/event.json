@@ -1,0 +1,148 @@
+{
+  "event_id": "01-897a31baf0a8d757",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "La NASA realiza este domingo su segunda caminata espacial para reparar una avería en la Estación Espacial Internacional - EL UNIVERSAL",
+  "intake_status": "EN DESARROLLO",
+  "verification_signal": 0.74,
+  "primary_source_present": false,
+  "independent_domains": [
+    "20minutos.es",
+    "abc.es",
+    "eldiario.com",
+    "elheraldoslp.com.mx",
+    "elhorizonte.mx",
+    "elminnesotadehoy.com",
+    "eluniversal.com",
+    "laprensa.hn",
+    "news.jkn.co.kr",
+    "radiomitre.cienradios.com",
+    "yucatan.com.mx"
+  ],
+  "high_trust_domains": [],
+  "article_count": 11,
+  "rank_signal": 1.05,
+  "sources": [
+    {
+      "title": "NASA POSPONE PARA EL DOMINGO SEGUNDA CAMINATA ESPACIAL PARA REPARACIONES EN LA EEI - El Minnesota de Hoy",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTTMwcDAycXJ4TTlUNXJOdWhjUk51MW9raXNWenI5bEVvcF9MaDRwV1E4TkxfMGNLdTNvUFlBMDNNaDVteG54cFd0TkpGcUVoN0Y4T1NFNFBiRldkMWdoaFZ3WjVGN3RZRE9BSWV2UXFibk5KcFZENmMwTjJrdWszNFlhNTJEMFFUamZhUXdMcnFsMVpIRTJlaVVucjF5ZDh2ZTltYnUwNGJnN0dGMkJHRUxoTmlfc28?oc=5",
+      "domain": "elminnesotadehoy.com",
+      "publisher": "El Minnesota de Hoy",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 27 Dec 2026 15:00:45 GMT",
+      "primary_hint": false,
+      "excerpt": "NASA POSPONE PARA EL DOMINGO SEGUNDA CAMINATA ESPACIAL PARA REPARACIONES EN LA EEI El Minnesota de Hoy"
+    },
+    {
+      "title": "La NASA inició una segunda caminata espacial para reparar una avería en la EEI - El Diario Venezuela",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PdDBpVjdOQUxXbEJhR3UwWUo0amVOSHUtcGw5aUhwcTdqekFQczUtMmk5d2c4XzNRVFFUaFpUOXF3Z2hLcDJCRWJmcjVlV2hhTkhnbWEwUEs1LVpGc0lHMWt0NmtrSkQzbVRDQi1ZVFhwdzRBVDhQbVdR?oc=5",
+      "domain": "eldiario.com",
+      "publisher": "El Diario Venezuela",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 27 Dec 2026 14:44:32 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA inició una segunda caminata espacial para reparar una avería en la EEI El Diario Venezuela"
+    },
+    {
+      "title": "La NASA realiza una segunda caminata espacial para reparar una avería en la EEI - Diario de Yucatán",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb3JEd0cwaWRXOU1NbE1GUm1LOTlCSG1Sb0RPT3UzN1RlREdKdHMtR0dSd0UyRFpweTZ5LURReHk3a0V3UG9rX0VZU3JsZ0tlbWw1Q3ZnbENrZ2xWVWUyUVAweDJrMHVfLUJLaUk0NkJBZVlnOTFfZjlNUXJkRkxRdFVEQkxjaXY0MWQ1MEQyVHhfdDNyRlpzeHd0bU1aTXY4Uy1JY25hczFORTUyNHFtdmZUX192YkxTV0xfVDBHdnFHdm9rZHBN?oc=5",
+      "domain": "yucatan.com.mx",
+      "publisher": "Diario de Yucatán",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 27 Dec 2026 16:30:51 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA realiza una segunda caminata espacial para reparar una avería en la EEI Diario de Yucatán"
+    },
+    {
+      "title": "La NASA inicia una segunda caminata espacial para reparar una avería en la EEI - www.laprensa.hn",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ1BBcmxiNHJURm9UdU5DOVJkS3JJdHVOQlFHM1llZldjaTRNNk42Tkw2TDBHRW01TC1iM2V6WUxuY2pBM0xtR2w1X3Y0NFFTYkxFazZUYW9SRGVoS2xkUnlQcTlnbDRjaDNlRzg5eVA2MUZtV0lyR3U1WjFzVEYwNjdmRlYwZS16dVBXWkY2ZFg1MzNycVlxdA?oc=5",
+      "domain": "laprensa.hn",
+      "publisher": "www.laprensa.hn",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 27 Dec 2026 14:43:00 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA inicia una segunda caminata espacial para reparar una avería en la EEI www.laprensa.hn"
+    },
+    {
+      "title": "NASA realiza segunda caminata espacial para reparar sistema - El Horizonte",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOemp0M2lMWE9iREpnRzFrRmFoQWVOMEtHYUxWWDFkcEJMRW9ReWVxdkhZRFhkbnhKZ0hHeEZBeGNGS2pVYW5uWjR2NG8zYnE2VWxOTWxiQldKc2dhVGkyajhEa0pIN2ZUZmF4NW40RjFHQ0Jac29Bcjc3V3UxWDVkM0xyb0FvdmhQenYtVmVsU19RZUZSVFRodHY2TTl1V28ySndRdXFBYUxBMHFkamFkYQ?oc=5",
+      "domain": "elhorizonte.mx",
+      "publisher": "El Horizonte",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 27 Dec 2026 17:38:02 GMT",
+      "primary_hint": false,
+      "excerpt": "NASA realiza segunda caminata espacial para reparar sistema El Horizonte"
+    },
+    {
+      "title": "La NASA inicia una segunda caminata espacial para reparar una avería en la Estación Espacial Internacional - 20 Minutos",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUHZHY081a2JjMkRJLTJWSHZFNmlyTzNxV2dKUTdWR0xGeU1GVVI3TTRHRzZ4MmNwV1VUYlpTSXhDSFNiN19SOEc3N1paay11bW5XS2dKSThucHRTY1ZkV2Y0enJ3d2RyMjJpU21CNVA5RlJFeTBSanFPMGhGWmVUV0RoVi1nLWsta0FhS1RXUkppVUNKREhQMGlzbVpRWnJYdnlERGxwQVBvOVBjeE1aTnI1RzhNQXZVRktfOGVTcGtjai0tZVF5TjU0aksweXphSzFsRF9xcktIMkpwM2laMk4zR0M2ZFFaZHJPRTlnTHg?oc=5",
+      "domain": "20minutos.es",
+      "publisher": "20 Minutos",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 27 Dec 2026 16:09:02 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA inicia una segunda caminata espacial para reparar una avería en la Estación Espacial Internacional 20 Minutos"
+    },
+    {
+      "title": "La NASA realiza este domingo su segunda caminata espacial para reparar una avería en la Estación Espacial Internacional - EL UNIVERSAL",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdnE1aVhoWU55MnFsMGZHUWY5Wmw1aGV3ZzFkTHJSY0tlQVppd3lZRENraHR5Q0ZRR1lMQU9oaWtDUV9mSS1ZTld3blZKdVpvZGt6TEpHMnBMQTF5eWZxdTBRMUNhcGp0U1JKVWMxblNXYk1USWswOVlweElpeHZwT0Z3a3phQ0FYdExLVTdCcXlOMzJfVGNUd2hRUE9Fbk9qZGRlenQtRTJMZEUyby1HNEtDYVVqN0hPcEpwRUNIRjQwWU1RTkE3YlJxQWIxZy1KYnRxQks0YXFaaXdkSGUw?oc=5",
+      "domain": "eluniversal.com",
+      "publisher": "EL UNIVERSAL",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 27 Dec 2026 17:16:38 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA realiza este domingo su segunda caminata espacial para reparar una avería en la Estación Espacial Internacional EL UNIVERSAL"
+    },
+    {
+      "title": "La NASA inicia una segunda caminata espacial para reparar una avería en la EEI - ABC",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORXRnLW5pUU5pX1dUQzgxTlIzQTdVMHRDRzQwWGE4VmJDaGhDbFZiT3haSllYdnc3bUZiemxzbjRlVmN4MVo1dGd6Rk85U3NwaDNDTnBtcFlsZ3lxMFllaWNpUWJGYVZkOGZtLU5CUk1ZUlhtVDZTTlFSYXBLb2dyT2xCcElzRUNoYnJFdXc3cVdXUjI5dUlmWFFtS2pGR0pXajNmRNIBqgFBVV95cUxNYWd1NU5YeVJvM09xZTBYdkp2d1BBdGlBdlRiVHJTNEdoZzBlbXBVUWQ2YVZRemFkMU5XQU1zWWZYNF9Ec3o1UjBPWlBzVkFBc3ZKdFJXemVZRXFVek12Q21GdzFobWFzdnp1dzBMcF90cklyb25xSVBTaEdmYVJocEt0NjFuRGR6TW90aDhjaDRxbXc3cTJGc2tLTnVnN3ppY1pRR3lETE9GUQ?oc=5",
+      "domain": "abc.es",
+      "publisher": "ABC",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 27 Dec 2026 17:39:22 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA inicia una segunda caminata espacial para reparar una avería en la EEI ABC"
+    },
+    {
+      "title": "La NASA y la Agencia Espacial Canadiense realizan un segundo paseo espacial para reparar el sistema térmico de la Estación Espacial Internacional - 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wUGozVHhZT3lXTmtpTW45LUNDRDYwVUJmVllJSVJ4b0g2LTF3TzhFQTdtMWhja2dxSFVyWGRJQkRINTFpRVJLdnEtd1dHRXBsN0dpOHFSblRUQ0lVSWt1WFpn?oc=5",
+      "domain": "news.jkn.co.kr",
+      "publisher": "재경일보",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 27 Dec 2026 18:01:00 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA y la Agencia Espacial Canadiense realizan un segundo paseo espacial para reparar el sistema térmico de la Estación Espacial Internacional 재경일보"
+    },
+    {
+      "title": "NASA PREPARA SEGUNDA CAMINATA ESPACIAL PARA REPARAR SISTEMA DE REFRIGERACIÓN DE LA EEI - El Heraldo de San Luis Potosí.",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOHZjZ3czSlQ4bk1xNkgxcXVJVmxyRi1Ld0dTZko3VnZOOXpEU3c2MEpSMV84U293YW5DcGRaUVBTUllIZmxTM1doX25LRk5YSmJwR19ka0Y3NUhkT3NGckcydDlVaVoyVS0wbGlFemI5ZkhvMzRTUktlX3NFX1dSMlpUYmVjRGlTeVlOVXFJMi1mZk5aTFVmUnBMTHZjYTJHYzQxaThXWVZPaTNWSGxERldGZUNmemc2VmNFMVhVcHg0clR5RFhqaS13?oc=5",
+      "domain": "elheraldoslp.com.mx",
+      "publisher": "El Heraldo de San Luis Potosí.",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 27 Dec 2026 15:52:09 GMT",
+      "primary_hint": false,
+      "excerpt": "NASA PREPARA SEGUNDA CAMINATA ESPACIAL PARA REPARAR SISTEMA DE REFRIGERACIÓN DE LA EEI El Heraldo de San Luis Potosí."
+    },
+    {
+      "title": "Alarma en la Estación Espacial Internacional: la NASA ordenó una segunda caminata de emergencia para reparar una falla - Radio Mitre",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZ1g4Z0ZTc2FCelVrUEdHVnVObUswWHBMeG4za0FGUkNTZlZiWXJWU0JSeWtjd3M5dDN5blMyUmoxRnRZZFUySVNKQlhvWUxsUUZJUXZNUlBYNU0xWFk3QzlzRmxTT2ZweWlUMUtrRUJINVJjMTdzckxwNm9xdHFuTXY0R0hzaEh3cVdUQ0l4azBSWkdsamlXb0NIb0RLeV9vMVlpXzVkbWgwV3k3cVktZ2ZCNWZ3U1ZuX1Izak1tWV9sMEpHYmhhSGRCRnF0TjJ1a0JvN2xJNXc2d3R6LWNhS1lmMXFqcklSb1Awbk9VUXNCZGFGUWc?oc=5",
+      "domain": "radiomitre.cienradios.com",
+      "publisher": "Radio Mitre",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 27 Dec 2026 18:02:37 GMT",
+      "primary_hint": false,
+      "excerpt": "Alarma en la Estación Espacial Internacional: la NASA ordenó una segunda caminata de emergencia para reparar una falla Radio Mitre"
+    }
+  ]
+}
