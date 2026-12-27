@@ -1,0 +1,40 @@
+{
+  "event_id": "02-225f586c4bfc44f0",
+  "category": "MUNDO",
+  "risk": "high",
+  "canonical_title": "Embajador de EE.UU. ante la ONU asegura que el régimen cubano está más aislado que nunca - Perú 21",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "peru21.pe",
+    "yucatan.quadratin.com.mx"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Embajador de EE.UU. ante la ONU asegura que el régimen cubano está más aislado que nunca - Perú 21",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaXFqRVdNd3dRcjN1b3M4ZVI4UjVYQjJaZENmeU9mYTFvNTdoV05KYVFsVkphcnBoQ2d0bGVZV1FqYWFlT3BvWnVPZTgySDVIQ2NoMXhZcC1aNHBxWXNaVk9oYXN4Q2lxMTVHNkxTVnY3UXdGMndISERDaXBlMVBJSHpGeE5rMUp0d0xJc3N4MjJ4WGF2VENidGJvUi01M2E2djNtcmstaFpVWkFsWDdHYg?oc=5",
+      "domain": "peru21.pe",
+      "publisher": "Perú 21",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 27 Dec 2026 02:41:28 GMT",
+      "primary_hint": false,
+      "excerpt": "Embajador de EE.UU. ante la ONU asegura que el régimen cubano está más aislado que nunca Perú 21"
+    },
+    {
+      "title": "Asegura embajador de EU ante ONU que Cuba está más aislada que nunca - Quadratín Michoacán",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ1RIZFhRVHdFdHVDVnh6dEhqNEtiSU5fWnhzbEM4VkRtUTNydlZ0OThBcDN5STJCZHVCdW96RC1MSlNLZTNrSk9CTzkzRTB0X1NCYWVabDVFcW02MVNKNVNHdFRxTG5oQk9SZUF4MlJCWG5mYXVaVHFSZ3BNaGNJMV9ENXhSMUlPa1hkbmNVbG54UVNQaEZFVTZhakh1WF80MXpaZWp1MXNQRjdOVjh6WUppdUFsSUU?oc=5",
+      "domain": "yucatan.quadratin.com.mx",
+      "publisher": "Quadratín Michoacán",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 27 Dec 2026 02:00:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Asegura embajador de EU ante ONU que Cuba está más aislada que nunca Quadratín Michoacán"
+    }
+  ]
+}

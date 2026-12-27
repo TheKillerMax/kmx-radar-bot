@@ -1,0 +1,30 @@
+{
+  "event_id": "08-a3d70ea6c1e7d5c6",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Tres niños pequeños y una mujer mueren tras ser apuñalados en un apartamento en Florida, informa la policía - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Tres niños pequeños y una mujer mueren tras ser apuñalados en un apartamento en Florida, informa la policía - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUzlKZHhwOEZxMUpBYllhVWNCOGJpYTRnN3N0OU50Z29QYm5JMDZmZ3ZBTDVFVXpZbS1JQzNORHhYYXdZUnZkOHJobFZmYldON29JZFlQdnJUWkJyalR0RmJPZTlIb0VtVHFjSFBiTHhHM3JabWVKVXJXeFY0bk9oaEg3T05QRFZtbFRyUDVGMmo0RXc?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 26 Dec 2026 22:04:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Tres niños pequeños y una mujer mueren tras ser apuñalados en un apartamento en Florida, informa la policía CNN en Español \"Escena horrible\": policía halla a una mujer y tres niños muertos en St. Petersburg Univision Un hombre asesina a puñaladas a su esposa y tres de sus hijos en Florida El Mundo Un hombre llamó al 911 y confesó haber matado a su familia: cuatro personas murieron en Florida Infobae FLORIDA: Tres niños y una mujer asesinados en una tragedia familiar. ¿Quién cuida a los chicos ante la violencia criminal? Bullying Sin Fronteras"
+    }
+  ]
+}

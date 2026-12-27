@@ -1,0 +1,30 @@
+{
+  "event_id": "06-87b35295fcec4b7f",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "EE.UU. exhibe su poder militar mientras Trump evalúa un posible ataque contra Cuba - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "EE.UU. exhibe su poder militar mientras Trump evalúa un posible ataque contra Cuba - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbWEwUGg1b3pDN3hOdjJLNG1uUUZRbXhhZE11OGhLa18zbGxfSlNHVVZyY3hhNG1KazdqejdVSVNxSnJMaXBFT0x6bzIydTNKZEI2N0tSMmUxbWY2T3NRNEFKSThOSVEzWVVOQml1Y04tMGZQYVNzVDM5UF9hZkpwdWczNnNvZlF6M1hBOGFQb1Q?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 26 Dec 2026 21:48:00 GMT",
+      "primary_hint": false,
+      "excerpt": "EE.UU. exhibe su poder militar mientras Trump evalúa un posible ataque contra Cuba CNN en Español Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla BBC Administración Trump va por Cuba: asfixia económica y agresión militar EL PAÍS Ejército de Estados Unidos reposiciona aviones militares en Florida, cerca de Cuba DW.com Actividad militar de EE.UU. cerca de Cuba plantea interrogantes sobre un posible ataque WPLG Local 10"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "event_id": "03-b6e3b90ea76c0700",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "N° 43-2026: MTG-I2 completa la nueva generación de satélites meteorológicos de Europa - ESA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "esa.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "N° 43-2026: MTG-I2 completa la nueva generación de satélites meteorológicos de Europa - ESA",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSTMtUFBuYk4xMDhJSEpCSnprclFNS3hFUFVGckJ4aVZvdE5nYldzaTBzdG1jR0hTcFp2QklSc01LN2ZCLWNnTmYtSlRpNVBqTWdmM1RXNllfZU5QdGpvRDNmd0xHckoxdlpzV0s1LXNJRzFjOGJuWFowajRxR3hvQXhxbWgwQVlQekloNUx0bE1OU0xzdnZ5OWhJRUdBVGhxMkMwRmVnZU14ZWViMVRxYTVRSVl1c0hfUk1oZWV6NW1oVXhWUEFqNXd6WG1UR0w3SEFVenhpZ3ZUb0V0NG1CSjltYXQ2MHhKX0plR2JB?oc=5",
+      "domain": "esa.int",
+      "publisher": "ESA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 26 Dec 2026 19:02:00 GMT",
+      "primary_hint": false,
+      "excerpt": "N° 43-2026: MTG-I2 completa la nueva generación de satélites meteorológicos de Europa ESA"
+    }
+  ]
+}

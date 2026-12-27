@@ -1,0 +1,30 @@
+{
+  "event_id": "10-6167877f827fa619",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "¿Llegó el fin de la era de los “influencers”? - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "¿Llegó el fin de la era de los “influencers”? - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00aExFd1RyWjg1SGtmdHU1Wms1MVN3c1RVbHpEeVdianZoZ2U1RUVENklJQjhUNlNqWU5nUWVLd0NUSUxGR3M2VWpoR1JOc05GYk5GdXA2UnU3NWtkZW9haGZzU2dDRnRxUHYxTUZYRGk5SnhYQWNyM2N3?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 27 Dec 2026 02:03:00 GMT",
+      "primary_hint": false,
+      "excerpt": "¿Llegó el fin de la era de los “influencers”? CNN en Español La caída de ingresos de los influencers enciende las alarmas: menos campañas y más competencia Qué.es CNN en Español se pregunta si llegó el fin de la era influencers: el sector, en crisis Qué.es"
+    }
+  ]
+}

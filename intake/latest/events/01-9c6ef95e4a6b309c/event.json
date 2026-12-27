@@ -1,0 +1,112 @@
+{
+  "event_id": "01-9c6ef95e4a6b309c",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "La NASA prepara una segunda caminata espacial para reparar el sistema de refrigeración de la Estación Espacial Internacional - El Viajero Digital",
+  "intake_status": "EN DESARROLLO",
+  "verification_signal": 0.74,
+  "primary_source_present": false,
+  "independent_domains": [
+    "abc.es",
+    "diariodemexico.com",
+    "diariohoy.net",
+    "diariolasamericas.com",
+    "elviajero.com.do",
+    "holanews.com",
+    "t.co",
+    "yucatan.com.mx"
+  ],
+  "high_trust_domains": [],
+  "article_count": 8,
+  "rank_signal": 1.02,
+  "sources": [
+    {
+      "title": "La NASA pospone la segunda salida espacial para reparar la EEI - Diario Las Américas",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMVR1SU55amQ0RGVpZW9tdkFXQkRXdnYtdWtEbmJmVVpmYXZ1Q3NrY25rdGlURWs2bU1lcXJHdGlCQ3pYWC1xMTdPMi1NcFE3LUFLbkZVNnlVYXhtN0g2VkxZVkxwcktXaU5RRkxmaC1abk9PaDhJRV9sNS1KVjM4UXdDUVo3UGJualByZmc4ZnREdXNuYlh4OEdKeGpSdk41OWxRNUdjYkzSAa4BQVVfeXFMT1c5emloMnBnY01QUjhWeXJmRFNpekdOS3FKMGFuc0lDcnVMaVQyMUR6N2F4bklLRnM0dWlPSGFIQktVZUVLS2s2MG1FTEVjTlZ5amlpcWRZMUxFUG90NXNxZXlTRmVBa0VpQUx4dUhMNTVDako2U3dzRXhCMGJZSUs3bHBXZGRrOVBhZ0Jfc1JEN0RESEZLRWZLNWNvNTBoclFOWTlYUmxyY3daUU9B?oc=5",
+      "domain": "diariolasamericas.com",
+      "publisher": "Diario Las Américas",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 26 Dec 2026 23:35:00 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA pospone la segunda salida espacial para reparar la EEI Diario Las Américas"
+    },
+    {
+      "title": "NASA pospone para el domingo segunda caminata espacial para reparaciones en la EEI - HolaNews",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUVllVGI5aUk1Wnk4cE5fU2pSSWxKSWNaZUppSTdTZGxzZzBOT1VPSXZZMU9HQVI4ZTdNX0F5RHBKR3hxalN1QUtvZS1PWXh2a0Zoc21HMC16Ulg1UWQ2Z3VhYW1mVnh0SDVPa3FnUi05MGVmRWQ2aVRVVG5nQlAwbkpmS1VfSHJ5RC1RTFpKSVk0TDFuU2Rfd2F0U2hQU2tuZmFMMlVUUQ?oc=5",
+      "domain": "holanews.com",
+      "publisher": "HolaNews",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 26 Dec 2026 22:36:07 GMT",
+      "primary_hint": false,
+      "excerpt": "NASA pospone para el domingo segunda caminata espacial para reparaciones en la EEI HolaNews"
+    },
+    {
+      "title": "La NASA transmitirá mañana la segunda caminata espacial para reparar la EEI - Diario de Yucatán",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN3pQTVlNcUdBdzdRTGxtTDNweHlYQWV2d0FGbFhISHpuS1RkRGM3cjItamlIVjE3WDNOR1pNX2ZPMUV5eEpLZF82TVVHRWMxM29hV2Jma0s2bVZtLVFUVUE0b3phOERpWFE0N3BHdUwyZmFIenRFWnMzQ2ZwVFd5cnQ5NW5OZEtnOFo5MDFLQWVJbEpYbGNMTmV2OHhfeDN0VXEyV3ZBWGpmUHc0QkZvWTdzVWhoaE9fNFNFV0pQTFZoZw?oc=5",
+      "domain": "yucatan.com.mx",
+      "publisher": "Diario de Yucatán",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 26 Dec 2026 23:22:19 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA transmitirá mañana la segunda caminata espacial para reparar la EEI Diario de Yucatán"
+    },
+    {
+      "title": "NASA alista segunda caminata espacial para reparar falla en la EEI este domingo - Diario de México",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV0N4ZnozRF9pNTNNdS1GWXpnNWV6NEdBZGlLdnlYUWZvMjNSRzh6S25zYndvb1FfV3FEVHR5cUdfVHdxbVFoUTdXS2pmbUpxdUx0MXplM1NnY0JnSXp4TGVxb21EZlBSZG1jWklDSzhCQ2VlTHJ4ODcteUNqR1NldG9jcy1neEZKWThhRmVOaWREMWozeGdwdWh4cmloRnVwaGQ1YWs3Y3ZpdndJVFFjUDRwONIBuAFBVV95cUxPWktOZVNVZDBXMmtlWGF5QkZ2UHFBNU5PUXBwQVhtN2JiVlpzLUVTQlZpOFlnMS1TSzdycnpSeXpOV3B1STliaEtUVFhLdFBmelRvaGRLeXk0WDl0dVEyNUhvTy1TUHM0SVNRcnk0LS1rUUxyU255eWJiaXJ2UzZocl9nZWZ1MjY1dFRRN2F5VExSdGlWOXRENEVJU05xMGc3WWlMWTdYandiU1ZZNmd0VHltME1lRGE3?oc=5",
+      "domain": "diariodemexico.com",
+      "publisher": "Diario de México",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 26 Dec 2026 23:13:22 GMT",
+      "primary_hint": false,
+      "excerpt": "NASA alista segunda caminata espacial para reparar falla en la EEI este domingo Diario de México"
+    },
+    {
+      "title": "La NASA prepara una segunda caminata espacial para reparar el sistema de refrigeración de la Estación Espacial Internacional - El Viajero Digital",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQNktWRXF3ZDd0UlpQUVd2bVVBQktsVTR0TlZwaFNEWUFJVHNwZ2NJZEhjODFTNDFzNlkxbzJNYjk2ajRZUDdsemhzQi1DRFFJUHA0d1N3RWhTU3lzR19scUZwNHIyVjM5cWRYM0ZqWkUzV0FrVUJmblYzSVIzY0VFSXNOUUNKeXNFVXcxVEdPVGlsR1RGam12QTcyMkRyMWxxd1d2dkNmRjRXbzRpdm5FYnBxQUxfQnJXdzkwcHJOME5VajhwaktGZkFVM0I2RU56cXpyNHVFNlk4d3l5R3RITkxncmFET2taT3UxUmFRZFRWRHJPcTUtMDk5SkhpSXlW?oc=5",
+      "domain": "elviajero.com.do",
+      "publisher": "El Viajero Digital",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 27 Dec 2026 04:25:39 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA prepara una segunda caminata espacial para reparar el sistema de refrigeración de la Estación Espacial Internacional El Viajero Digital"
+    },
+    {
+      "title": "La NASA realiza una nueva caminata espacial para reparar la Estación Espacial Internacional - Diario Hoy En la noticia",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX0trQzllb2xUWmhJUjBIbUNkWHZWTFBuaUhkdEF0cUh4MWZTS0laWjY5ZUZHek11RjZ2MkY3R19xVDFZVEZLQlhGejVsazlDSGVseFBNUnRqVC1nZkEySUEwdjJEejRIVnpzZkRkRnprXzhDZHFTOWxHQVNsM0k0T3hHMFBoTHBXa25KQTZzMHV2RmNIR3RPZXdSOEt3WGFJVlBDYXdvS2xSbTVEMF9pOEc3MVdBb0xRS0dWdlY4MUowWVZkSXJGQkd5Ty0xQWRBTWfSAdcBQVVfeXFMUG03VTI1ajFFN05IRzgtbFBnZzBGWVpuR1hpNFdEOEVRYTBmekJLcTEwOWJCRnhXSF9UcTdDaU9GN012bXEyM3dkZmpHOWttQVVUUkVmM1N0LXJJb3ZPY2twZ2x2Si1ZcC1Oa2FOZkMtSER3NDd5dU5Gb3JYUDRUUE1sdkotSXRNNndQUjA1OVRkSWlIYkdNWThkVVpZdFV6WWFZMWt6d3ctWXlFR3FpajBvVkQ4b2tBMTVuVHFJZkNyWG5GMndpSF92Z2pTYkJnLU9wZjM5dEU?oc=5",
+      "domain": "diariohoy.net",
+      "publisher": "Diario Hoy En la noticia",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 27 Dec 2026 03:00:00 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA realiza una nueva caminata espacial para reparar la Estación Espacial Internacional Diario Hoy En la noticia"
+    },
+    {
+      "title": "NASA prepara otra caminata espacial para reparar el sistema de enfriamiento de la Estación Espacial Internacional - Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA5QlMtcGctNVAyMURRSHVQWi16aGNNMmdBaC1IZkxlcWhTRDdTNjloTXF6SzRsS2JtaDVv?oc=5",
+      "domain": "t.co",
+      "publisher": "Howl.link",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 26 Dec 2026 22:18:20 GMT",
+      "primary_hint": false,
+      "excerpt": "NASA prepara otra caminata espacial para reparar el sistema de enfriamiento de la Estación Espacial Internacional Howl.link"
+    },
+    {
+      "title": "La NASA realizará al menos dos caminatas espaciales para solucionar la incidencia en la Estación Espacial Internacional - ABC",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRFE2QWYxRDJhU18zYklocUZSTUppVHFmTnJ4aHRoeGUwNnhtZVNWVUs2M0dWaVRmYlhNc0IxQjVOaWdWRG5jTEdUR3RyU0VELVZXUE5MRHR2QjBIOGZFUDRVYmJSMTIwRWRLLVdDRW9IaTlZRU9scHFLSG16alNiUEVjOVFCLWFsSmtjbUFzM1d1Rkl2VW9zajNSRmJNdElscl85WERITVJtU0pURVhKONIBtgFBVV95cUxOUVBsbGhjLXU5RjVXeXpnbkFDZ2dDY0dybVpBT08tLUluVFVyUEN2VkpxbWlqa0xIdHZSdjg1b04zdGFtUE9jYlREQVJwUDkteXVCYlQ2SFpvcElNTFppLS1uZmZBd0NOdmNiMkY5bldmbkpVWF9jY1FuWEhNRU8wTl96YlpyMDIxWk1fVWw3SHdybU1SbmFQeDlUSVdCblpna29RZHE0NmtYWFVmOTdBQUJGYVFmQQ?oc=5",
+      "domain": "abc.es",
+      "publisher": "ABC",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 26 Dec 2026 20:10:20 GMT",
+      "primary_hint": false,
+      "excerpt": "La NASA realizará al menos dos caminatas espaciales para solucionar la incidencia en la Estación Espacial Internacional ABC"
+    }
+  ]
+}

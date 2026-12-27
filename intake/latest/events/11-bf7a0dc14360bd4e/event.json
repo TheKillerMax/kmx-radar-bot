@@ -1,0 +1,30 @@
+{
+  "event_id": "11-bf7a0dc14360bd4e",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Taybeh, el último pueblo enteramente cristiano de Cisjordania que vive bajo los ataques de colonos judíos - BBC",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "bbc.com"
+  ],
+  "high_trust_domains": [
+    "bbc.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Taybeh, el último pueblo enteramente cristiano de Cisjordania que vive bajo los ataques de colonos judíos - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15N2swQVJKZzh4UUtJYXBmWFRqWncwZGZGSjFPbWlzV0NUQTZBTUNUX3l2RUNtTVB4V2RtMnduQ1FjOFFQVkpsTWRDWG9IcHBCOFZwLUpIeTUxTXZT0gFiQVVfeXFMTmRDeThRYnBzQ3RXWk44bTBaLXJ6ZWR3WFJVMDkzWkRWY29iUXVLczhnUkFnN3RJUWJ5cGRySU5XTEJiaEotWFNaNmNhWUI1RmJ5eFc3U0Y4X0VVN1BvSXFJWkE?oc=5",
+      "domain": "bbc.com",
+      "publisher": "BBC",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 25 Dec 2026 05:13:22 GMT",
+      "primary_hint": false,
+      "excerpt": "Taybeh, el último pueblo enteramente cristiano de Cisjordania que vive bajo los ataques de colonos judíos BBC Belén retoma la Navidad en la Iglesia de la Natividad tras tres años por guerra en Gaza Univision Miles se reúnen por la Navidad en Belén con cautelosa esperanza Chicago Tribune Calles vacías y tiendas cerradas en Belén por Navidad: las visitas han caído un 95% desde el inicio de la guerra en Gaza El Español Navidad en Belén: Vivir la Esperanza que Celebramos www.lpj.org"
+    }
+  ]
+}
