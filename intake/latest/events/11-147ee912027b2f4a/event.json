@@ -1,0 +1,30 @@
+{
+  "event_id": "11-147ee912027b2f4a",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "La inteligencia artificial les da consejos sexuales a los niños y enciende las alarmas entre los padres - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "La inteligencia artificial les da consejos sexuales a los niños y enciende las alarmas entre los padres - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQWVodUI3U2FEWjRXNklLcVEtNmZxNncwNHV2cUU2RGNUdGx3bUswTTRBbFBVU2VLQ2JLNk5mSklfUVBGTjhVYzRYQmtyRDJtcTJZSUtOdld3VExZNVpPSTN6QUNvVDZYdTIwQ1RIWF9BaHBkbDF0ZTNJbjVqXzFPWHVEUDh6VW52dndubnR3djBpYV9FRV84TTNKTQ?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 27 Dec 2026 15:29:00 GMT",
+      "primary_hint": false,
+      "excerpt": "La inteligencia artificial les da consejos sexuales a los niños y enciende las alarmas entre los padres CNN en Español Alertan sobre consejos sexuales de la IA a menores y sus riesgos Quadratin Jalisco Campaña Alerta por Riesgos en Respuestas y Consejos Peligrosos de Chatbots de IA a Menores en Estados Unidos Diario CAMBIO22"
+    }
+  ]
+}

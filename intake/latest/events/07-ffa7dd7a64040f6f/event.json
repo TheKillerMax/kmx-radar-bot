@@ -1,0 +1,30 @@
+{
+  "event_id": "07-ffa7dd7a64040f6f",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Un potente \"nor'easter\" amenaza con fuertes lluvias, nieve y viento en todo el noreste de EE.UU. - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Un potente \"nor'easter\" amenaza con fuertes lluvias, nieve y viento en todo el noreste de EE.UU. - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQODFLQWhRYU02S196RmNLMjhvTWIyRTBvcU0zWlQzR2tZdTU0RXpLcXpPcXhNc1JCOTVITjhTbzhlTUIxNlZ6NUhkS2plUXR4bzZTVi1EeXBMMnRzTEpHOW9XaWRHNzNOQ0JUbS1SMF9PTzF3cFJYNWdQYTkzMHFSdkozWmgzbjlsSUF1d3g2WTNxRXZ2TV9SY1BLMHZDN0J2Um1VX3lHYw?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 27 Dec 2026 23:32:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Un potente \"nor'easter\" amenaza con fuertes lluvias, nieve y viento en todo el noreste de EE.UU. CNN en Español Tormenta golpeará 14 estados del noreste de EEUU al inicio de la última semana del año AP News Nor'easter en Nueva York: alertan por lluvias intensas, inundaciones y fuertes vientos Univision Mejora el clima en EEUU, pero se prevén más tormentas para el lunes Greenwich Time Tormenta deja nevadas, inundaciones y miles de vuelos afectados en EEUU Spectrum News"
+    }
+  ]
+}
