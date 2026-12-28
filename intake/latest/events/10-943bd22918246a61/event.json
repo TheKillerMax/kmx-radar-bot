@@ -1,0 +1,30 @@
+{
+  "event_id": "10-943bd22918246a61",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Así es la estructura de poder en Cuba en medio de una de las crisis más importantes de su historia - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Así es la estructura de poder en Cuba en medio de una de las crisis más importantes de su historia - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTG8xWWlGYXFpMTlYUjhXODRLSVFaN0FFTVVKcHVIaFR1Mm1Pd0h6WC1UTWEtal9XM0t2a0F6SktSR09MVW1Odm44UFgybGw4a0ZSS2o4RVAyUXJfZFRJZ25Vakw4U1o1OHF2cG94VTM3VjFhbnJIV2wwLTh0UDVmOUUtVjdIRjRtMUZITV9YVVM1N3ppM1BGWktKTkk?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 28 Dec 2026 09:53:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Así es la estructura de poder en Cuba en medio de una de las crisis más importantes de su historia CNN en Español Quiénes integran la estructura de poder de la dictadura cubana Infobae ¿Quién se queda y quién se va? El dilema de Washington y Miami ante una transición en Cuba CiberCuba ¿Quién gobernaría Cuba tras la salida del poder de Raúl Castro y Díaz-Canel? Diario Las Américas ¿Está Cuba ante el fin del régimen? Analizamos las posibilidades de una transición democrática Yahoo"
+    }
+  ]
+}

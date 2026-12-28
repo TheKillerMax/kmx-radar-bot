@@ -1,0 +1,40 @@
+{
+  "event_id": "03-8b5f3c6f6407ff46",
+  "category": "MUNDO",
+  "risk": "high",
+  "canonical_title": "Los 34 videojuegos que marcarán 2027: vuelven 'God of War', 'Final Fantasy' y 'Kingdom Hearts' - Metro Puerto Rico",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "metro.pr",
+    "notitarde.com.ve"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Los 34 videojuegos que marcarán 2027: vuelven 'God of War', 'Final Fantasy' y 'Kingdom Hearts' - Metro Puerto Rico",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObndQS1dPVHljRWtKdE93cmIzUExvUTJhUTFCTUlpSy1yNjAzRndOLXBqcUg5Ul9aV00wTWx1TzVmNk5sR3g3SHo3WWZtdUg2em93bGZMeEU3aU9sMHF5WXZRbERkdVotVTByT1JYRVVNOWh0Z1hLdTFaWFdxWHladXQtZUVWMHJUdEJISHh1RUwwenlRYzMtT181cC1GNDg0NlZKUk9zUmRrNDBNX3dQT2xLbU1fTndpNXNqTjktSW45RkF6ei01Nm9TZHlrMDVP?oc=5",
+      "domain": "metro.pr",
+      "publisher": "Metro Puerto Rico",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 28 Dec 2026 00:08:22 GMT",
+      "primary_hint": false,
+      "excerpt": "Los 34 videojuegos que marcarán 2027: vuelven 'God of War', 'Final Fantasy' y 'Kingdom Hearts' Metro Puerto Rico"
+    },
+    {
+      "title": "2027 será el año de los grandes regresos en los videojuegos: ‘God of War’, ‘Final Fantasy’ y ‘Kingdom Hearts’ lideran la lista - Notitarde",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMnp6N05DUjRGakw3MzgwNy1ZVksxRTlGdHJuQk1PZnNXZFZNVUhKZnVXY0lHdDl5NDZmdF9XdG1Md3hDOEd4MU5Cc2pYd21xb2l1VFlsa3M1QTktR05QOFNRZERmWjk3MnplbmNGQWx5allicVNjc3liVmpMc1hITDVNanJ0Nmd3RjYwQzVZSEZuOFkycGpCV1pPeFl2b1J0b0YtcWM2c0RpUjR6clJmSjdRMC1TVldDdTB4eUdieEo0MzdSbFRZdXU2dmhUTG5aclZmTEdWQWhuQ3J3YV9jMw?oc=5",
+      "domain": "notitarde.com.ve",
+      "publisher": "Notitarde",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 28 Dec 2026 01:11:44 GMT",
+      "primary_hint": false,
+      "excerpt": "2027 será el año de los grandes regresos en los videojuegos: ‘God of War’, ‘Final Fantasy’ y ‘Kingdom Hearts’ lideran la lista Notitarde"
+    }
+  ]
+}
