@@ -1,0 +1,28 @@
+{
+  "event_id": "04-0936c884d1836b39",
+  "category": "MUNDO",
+  "risk": "high",
+  "canonical_title": "President Delcy Rodríguez delivered Christmas message of hope, reunification, and growth for Venezuela - Radio Nacional de Venezuela - RNV",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "rnv.gob.ve"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "President Delcy Rodríguez delivered Christmas message of hope, reunification, and growth for Venezuela - Radio Nacional de Venezuela - RNV",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZkpzcVM1SHYwekNXUmRjRDdhdFowU3dTOWdldGZXbmpxN2hTZUhMNzZtRjItQ1hKVWJaNkpxcWlJdXRvcV9fNEw5cFBJTjFhSXJzbThtTDNqSEh0ZHNWZTkxYUVMSTZPQXdCUDEzcDl1ODVyeVVkc2RGR00wV2VYMENoZWRCdFUySXVmSDVOZnlmYmtiNTFLRDYxR1g1bXJRZmlrY0VONERWQmhKdXY2c1NOUEc1eFdIaFU2MQ?oc=5",
+      "domain": "rnv.gob.ve",
+      "publisher": "Radio Nacional de Venezuela - RNV",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 28 Dec 2026 20:01:25 GMT",
+      "primary_hint": false,
+      "excerpt": "President Delcy Rodríguez delivered Christmas message of hope, reunification, and growth for Venezuela Radio Nacional de Venezuela - RNV"
+    }
+  ]
+}

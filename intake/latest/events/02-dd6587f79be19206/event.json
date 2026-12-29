@@ -1,0 +1,40 @@
+{
+  "event_id": "02-dd6587f79be19206",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Siga esa estrella... - Tribuna de León.",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "tribunaleon.com",
+    "tribunapalencia.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Siga esa estrella... - Tribuna de León.",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vQUpTdGpTeUE5TlAwS19KMC1LMnRwREplUnRQbFU4dl91SVdKU3BjSUd0eTA5V2lFdHl0QUE3aE5PM01td2JlNHlHMnctVnJaOUN4cDAtLWc1UG1ETk8xZkJDV29lWEZoMks2eGlB?oc=5",
+      "domain": "tribunaleon.com",
+      "publisher": "Tribuna de León.",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 28 Dec 2026 23:42:51 GMT",
+      "primary_hint": false,
+      "excerpt": "Siga esa estrella... Tribuna de León."
+    },
+    {
+      "title": "Siga esa estrella... - Tribuna de Palencia.",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5bGhFbU5paXpfUXZLUlBGT2pkQ3pEWHM2eVMtSFhMRDJEVFVXUzBRMUJ1ZDJsTFBLSnpvamlYemV6R2piUGY2b0NZeHpJelJTYjFOX2NkN0szTGxjd0QxUTk2b3ZDdWRRdHJlNlhhWUw2aFU?oc=5",
+      "domain": "tribunapalencia.com",
+      "publisher": "Tribuna de Palencia.",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 28 Dec 2026 23:02:50 GMT",
+      "primary_hint": false,
+      "excerpt": "Siga esa estrella... Tribuna de Palencia."
+    }
+  ]
+}
