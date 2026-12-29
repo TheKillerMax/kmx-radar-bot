@@ -1,0 +1,40 @@
+{
+  "event_id": "07-1da87b936fe856b8",
+  "category": "VERIFICACIÓN",
+  "risk": "medium",
+  "canonical_title": "Cómo detectar noticias falsas y engaños con inteligencia artificial en el Día de los Santos Inocentes - Potosinoticias.com",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "eltiempomx.com",
+    "potosinoticias.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Cómo detectar noticias falsas y engaños con inteligencia artificial en el Día de los Santos Inocentes - Potosinoticias.com",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ZYUxReTJKdkdTdko0cDZpS1A0d3NRdl85OEFFMFZWQlNUVmhmcjk3V3NKYWxTTmJGS3cxYlc0amJOZWduMDR4alFtc00?oc=5",
+      "domain": "potosinoticias.com",
+      "publisher": "Potosinoticias.com",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 28 Dec 2026 11:00:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Cómo detectar noticias falsas y engaños con inteligencia artificial en el Día de los Santos Inocentes Potosinoticias.com"
+    },
+    {
+      "title": "Día de los Santos Inocentes: cómo detectar noticias falsas y deepfakes con IA - eltiempomx.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR2tNbHZ3SDZlb1dXbnlNRS1uZjkwX19lOFpsVmVtNTVBQnAzSUVld1hfR2pVTFFxeEZBOFh0clFIdHUtbjM2cUxhMGlnVm5LRXAzRmUwejh3WWFkdWtFcXFLQl9zdGh5a1QtWkxURXE5Ti1wMGhPbXpDZ1hfQm9tQVJLeUZVanFDelJLN3Bxem80TUhEQVlseU1wcHrSAZABQVVfeXFMTzVqZWs4d0I0MXR0eFFtS19xak5kdG96TVZUWVZ4dlVhbWk4MWhDbDkxV1poaGR2VzhKUmFoeEFVa1dnRmpRZktVWm5mbUtQbVdXOEVqcTA2MC1TekE3eldqdGFPQ2ZNVnI5YW9MdDlCWlRGT3ljQmpDOXV4NFZRNmRIOVlrWEJHYUdpcWFqdzJQ?oc=5",
+      "domain": "eltiempomx.com",
+      "publisher": "eltiempomx.com",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 28 Dec 2026 02:01:17 GMT",
+      "primary_hint": false,
+      "excerpt": "Día de los Santos Inocentes: cómo detectar noticias falsas y deepfakes con IA eltiempomx.com"
+    }
+  ]
+}

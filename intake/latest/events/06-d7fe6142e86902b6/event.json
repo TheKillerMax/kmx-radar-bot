@@ -1,0 +1,40 @@
+{
+  "event_id": "06-d7fe6142e86902b6",
+  "category": "TECH",
+  "risk": "low",
+  "canonical_title": "Acciones canadienses: energía sube; mineras de oro y cannabis caen - Investing.com México - Finanzas, Bolsa y Forex",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "es.investing.com",
+    "mx.investing.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Acciones canadienses: energía sube; mineras de oro y cannabis caen - Investing.com México - Finanzas, Bolsa y Forex",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSHBscFlZWFpJVUFCcmp6a3h0VWZjb1ZteWNYRWRoazFzMnl0ZmlpcXFPQkJOY2FFSWdIRUZLMlFPMXdxQ29Qdi1pSm5Fd1FSU2E2RmctZjdCVU0tamFQUE9uV3NHU2VZbzNlOXNBZldDRTJkVk9Wdk5qcGpXcWNLaDFnaUoyM1haOWlPUmcxQTFrcWlhNDVfd0Q0dDhUdVI1eVYzTTExZ1BGeHFDMGhFU0FmdHY3X21NcDBLTQ?oc=5",
+      "domain": "mx.investing.com",
+      "publisher": "Investing.com México - Finanzas, Bolsa y Forex",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 29 Dec 2026 20:06:43 GMT",
+      "primary_hint": false,
+      "excerpt": "Acciones canadienses: energía sube; mineras de oro y cannabis caen Investing.com México - Finanzas, Bolsa y Forex"
+    },
+    {
+      "title": "Acciones canadienses: el petróleo sube mientras mineras de oro y cannabis caen - Investing.com España",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMDZDQlFJYS1ySEo0RENZcTBRMkVzbXYtdzUybnF1Tk5ST2VmcFVieFZPSWQ1YUtXdWhfOHpqc3NIOVBBNEhUekpUR3M0MzFMWTIzd19rU1lRejN5N2xyYXZGY2JIREtqNE5Sb2JxYkhkZnpuWVFlaEZmcDUwQkJqRThzVUdUTHJCNHJFck5ZQW85NzJVbTRXcmJzZUM0RndQdnZsbWdvbDVScGpaVGJjcUw3NDlBalVnRzdoaGVYcVI5X3RoWTB4VDdxRDYxQQ?oc=5",
+      "domain": "es.investing.com",
+      "publisher": "Investing.com España",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 29 Dec 2026 19:50:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Acciones canadienses: el petróleo sube mientras mineras de oro y cannabis caen Investing.com España"
+    }
+  ]
+}
