@@ -1,0 +1,40 @@
+{
+  "event_id": "06-1f9874311945e09c",
+  "category": "VERIFICACIÓN",
+  "risk": "medium",
+  "canonical_title": "Día de los Santos Inocentes 2026: ¿cómo detectar noticias falsas y engaños creados con inteligencia artificial? - El Economista",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "eleconomista.com.mx",
+    "potosinoticias.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Día de los Santos Inocentes 2026: ¿cómo detectar noticias falsas y engaños creados con inteligencia artificial? - El Economista",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSURvc04xUlhjcDlXYlNIcnI5UHRXSVpsbjVYQ3NONDV5cXJNTXdkalA4VVFOUkpxTWlzeXllNzhKSk9SNHdMWkNCd3prVlc1Qk14bnU1STIzVWRzRjl1Qk5Ra3NVeFRUZFQxWXlqRU9MakpYc2NiSHpRRFhnQ2c4ZnozN1VNczkwU0E2cDl0cVhSS3BlTHNaVklOdV9MeWh6X3BLY2RzS21KYmVOVlhCV2I3Tm8xYVRoVUR1Qlc1UFRYd0l3TkFxb3RMTU5mbE52bTlQcUNKX3ZWZlVQR0hLWFB4aVI0X1RNWHpJ0gHwAUFVX3lxTFBKZzFtVDR3dHBTcnBwbUtxTXB2MnZkdlMteEJoZ2dCckJVbXQ1WVpUWWxpeFR4Zm9EYlJ6ZmxRX1N5MmQ4WWJwaVZHajBmYkFtRjFFbXBibkQ1NEtBeU5NcWlydlRfT2dhYXZ5SmRQY1dQTmJJR2V3ZkF3dnBxNS1Va0ZwTDlFS0NGSGJlM0RLRzVlOE1lMEMtSURWQjExdlVhc3VNb3ZiWl9FMHNkbENNcWdycWdiSkNFOEszdGZaUk01dGtyMmI5YVJGdHVSYllKaGRKRkVrZ295a1BUZGRoWEF3NUNTQS1iMkxWRjBSTQ?oc=5",
+      "domain": "eleconomista.com.mx",
+      "publisher": "El Economista",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sun, 27 Dec 2026 14:00:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Día de los Santos Inocentes 2026: ¿cómo detectar noticias falsas y engaños creados con inteligencia artificial? El Economista"
+    },
+    {
+      "title": "Cómo detectar noticias falsas y engaños con inteligencia artificial en el Día de los Santos Inocentes - Potosinoticias.com",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ZYUxReTJKdkdTdko0cDZpS1A0d3NRdl85OEFFMFZWQlNUVmhmcjk3V3NKYWxTTmJGS3cxYlc0amJOZWduMDR4alFtc00?oc=5",
+      "domain": "potosinoticias.com",
+      "publisher": "Potosinoticias.com",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 28 Dec 2026 11:00:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Cómo detectar noticias falsas y engaños con inteligencia artificial en el Día de los Santos Inocentes Potosinoticias.com"
+    }
+  ]
+}

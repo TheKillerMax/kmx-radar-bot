@@ -1,0 +1,28 @@
+{
+  "event_id": "07-0aaa8b8c236b4a4b",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Don Kessler - ESA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "esa.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Don Kessler - ESA",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOc1RCekJkczNidFhST1k2TGdEdFU4MDFxQzJXWjk2UFZKeThseGpiQXRKSlR1ZGtUdXREeHQxem1aZ2NHM29MbGUyX3BodHRROUE?oc=5",
+      "domain": "esa.int",
+      "publisher": "ESA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 28 Dec 2026 15:07:45 GMT",
+      "primary_hint": false,
+      "excerpt": "Don Kessler ESA"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "event_id": "04-b57d3f29d05a5193",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "El jefe de la NASA advierte de que los astronautas necesitarán protección militar para volver a la Luna - AstroAventura",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "astroaventura.net",
+    "eluniverso.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "El jefe de la NASA advierte de que los astronautas necesitarán protección militar para volver a la Luna - AstroAventura",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMFVpRmR2Q3Fpdy04Uzhwa2xGZmp6cktfUkotVXFpc3NTUEVqbG1BNkZrMHFGYThHMnM1MF96cGw3X3lPWWZxdUUzUWZoVjlrNHJDMTBJUGhOZWQ1RTRVUUtzdkFtNlpUQkI1R3BLclNabjlUOUd0WV9ERTMzR3JRZE9wR0h1NmtOdEpKcmZKUE1RakV3elRkRQ?oc=5",
+      "domain": "astroaventura.net",
+      "publisher": "AstroAventura",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 29 Dec 2026 09:31:41 GMT",
+      "primary_hint": false,
+      "excerpt": "El jefe de la NASA advierte de que los astronautas necesitarán protección militar para volver a la Luna AstroAventura"
+    },
+    {
+      "title": "Director de la NASA dice que astronautas necesitan protección militar en el espacio - El Universo",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcXAyV0NJUXNiN3M3bEMtMDFfbFJ4S1JLYW1PZ2s4Tm8xZ3hUQTN2bEt6WGUtUmpGM3N2N2E2dWl3NzVQYUdvMDRzVDY5Q3lyNW4xcU0xdVhEYWJnYWc5ZkhyNURVRVhPd1Ewczk1c1dyTks0Y0FIaHdWSjBxVDhRUlZfdGE2OVJBVW80QUNWWEo0WnRIOXRCRGNld1JLd09HU016Q1NiSXAzdVB0Tlhqa2hQdkV3WV9mVG9PY28xZTgwTGVsaUVpSFBnRTFiRXdXLWdIOFJNdVBBYjBwOGfSAfIBQVVfeXFMT19mTHVMZEpROWkzVktQYUlzeVJQVnBxTjJIUnd5UnQ1V3RXeTdnN0ZkWVVhcGFDalRRVUZZd1VXQkpsWTg0QjlENmJwWElPcGVSMkdydmpKdTh4UURHNnJWUmZpSkpDWjVEQjFVd2hWbk9tTTVjdDhyOVhVX2k3MGNTUVZCNHJicGFXVmNWYjFqaTVSVXBkcU03UGpNaGd3Y01ka2NMRWV2WU4xSmZwTHB1QjJxR3BTZno5aG1XX3JtMlk1WXllMnV0bnBDMm9QNmhrWjZwTFNyUVF2UUFYZEkwZTlBeEQ2eFMtakVnY3RRLVE?oc=5",
+      "domain": "eluniverso.com",
+      "publisher": "El Universo",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 29 Dec 2026 03:22:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Director de la NASA dice que astronautas necesitan protección militar en el espacio El Universo"
+    }
+  ]
+}

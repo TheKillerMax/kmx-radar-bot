@@ -1,0 +1,40 @@
+{
+  "event_id": "03-74cc800b5caf32a6",
+  "category": "MUNDO",
+  "risk": "high",
+  "canonical_title": "Why has the US attacked Cuba and what could happen next? - Asociación Almendrón",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "almendron.com",
+    "elobrero.es"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Why has the US attacked Cuba and what could happen next? - Asociación Almendrón",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTmFXQ0dLTEQtZ0tpRTBpSEZNTTh4Y2JiOHVfcmRzOHU1aldfc2k0aFdOZ2NwbnFnZ256cDI1UFBZMThZSk8xQmk4eHR2eWo5bVEzWEhGSXJGNmctblktTThTZG9KcGFFd25MQ1FmenhWUmswNmRLOHJPYXVWY1o1Qm9YbUJiYVoyOE9rNlFjR1dxdHVf?oc=5",
+      "domain": "almendron.com",
+      "publisher": "Asociación Almendrón",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 29 Dec 2026 05:14:53 GMT",
+      "primary_hint": false,
+      "excerpt": "Why has the US attacked Cuba and what could happen next? Asociación Almendrón"
+    },
+    {
+      "title": "Why has the US attacked Cuba and what could happen next? - elobrero.es",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU213LW5hUTIyOThCR25qTTQ4aVZCQldCZnJzRDdKb0VaRzZkVlFibzJaOE5jaFRzYVlVRjVHOUlxemFWQ00zelRmUl9DVWgya0phNTE1RS03Q1pZSXctbGRxY1BfWWFmZUxycDRQN0xSdE02SS1pTkpIVjQ3S09NQnMzVlVWMWlNWWM4ejFpWUhBMFRoWGc?oc=5",
+      "domain": "elobrero.es",
+      "publisher": "elobrero.es",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Mon, 28 Dec 2026 23:10:56 GMT",
+      "primary_hint": false,
+      "excerpt": "Why has the US attacked Cuba and what could happen next? elobrero.es"
+    }
+  ]
+}
