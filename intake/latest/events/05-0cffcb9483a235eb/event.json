@@ -1,0 +1,28 @@
+{
+  "event_id": "05-0cffcb9483a235eb",
+  "category": "ECONOMÍA",
+  "risk": "medium",
+  "canonical_title": "Requieren al MEF nómina y montos de fondos públicos depositados en Ueno Bank - diputados.gov.py",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "diputados.gov.py"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Requieren al MEF nómina y montos de fondos públicos depositados en Ueno Bank - diputados.gov.py",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CUkRPY1FCLTVESS1JT0FXNDBVOVU0NVFKWThOSlExWUpIbncxNjVMWnVnNGFsN0FSWl9MZ1cxTkxldlpydWZNam4zNTRLLVpsaERGcXJDNkd6bzA?oc=5",
+      "domain": "diputados.gov.py",
+      "publisher": "diputados.gov.py",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 30 Dec 2026 18:03:30 GMT",
+      "primary_hint": false,
+      "excerpt": "Requieren al MEF nómina y montos de fondos públicos depositados en Ueno Bank diputados.gov.py"
+    }
+  ]
+}

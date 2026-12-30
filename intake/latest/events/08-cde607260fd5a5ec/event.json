@@ -1,0 +1,28 @@
+{
+  "event_id": "08-cde607260fd5a5ec",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "El concurso - ESA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "esa.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "El concurso - ESA",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeFo5Vjdlb3N2YmFVc2RDZVl6NU9RZkdWUUpNSnBMcEQzVWRhdUtLUHFON0hsRUxtOVdlcW9UT01VTnlTcXhLbjMtS2hFMWpKTXkza0FCbXZRUEJOVWFqQmNOYnMyWUVNSkRGaGpoemtnN2xZR3g1OElpRE5sWmlrWHFOQ1FjYjh2SUZDallNQl9wVUpCcUJXclZkdw?oc=5",
+      "domain": "esa.int",
+      "publisher": "ESA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 30 Dec 2026 00:34:40 GMT",
+      "primary_hint": false,
+      "excerpt": "El concurso ESA"
+    }
+  ]
+}
