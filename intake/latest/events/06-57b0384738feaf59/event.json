@@ -1,0 +1,28 @@
+{
+  "event_id": "06-57b0384738feaf59",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Tecnología - ESA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "esa.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Tecnología - ESA",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tazB4aXg4c0Znb1NWN1VzTHVkVUNUX1UyMlp6R1JMMlF5TjVhNXl1bkszX2lwazJoeEhtZ2Z4Z2RzOHVxVFhrSlpZUDMxSmFPWHNxSg?oc=5",
+      "domain": "esa.int",
+      "publisher": "ESA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 29 Dec 2026 20:17:45 GMT",
+      "primary_hint": false,
+      "excerpt": "Tecnología ESA"
+    }
+  ]
+}

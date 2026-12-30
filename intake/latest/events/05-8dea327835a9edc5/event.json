@@ -1,0 +1,28 @@
+{
+  "event_id": "05-8dea327835a9edc5",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Collision: Comet Shoemaker Levy 9 - ESA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "esa.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Collision: Comet Shoemaker Levy 9 - ESA",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWSlhfay0wWGwtZ1g3VnllZG1YR0VPT3NtNi1uLWp0QzlFbzFZbFBkYXg2MVZ3eS1LS3U1cnpHb19ZT1RhNTNDd3lHX1dqT3pNbVNOUGdwZzMtYVl1VENWWGViOG90bk54Unlld3RjWjRpZS1MVWR4dzhFaw?oc=5",
+      "domain": "esa.int",
+      "publisher": "ESA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Tue, 29 Dec 2026 19:38:45 GMT",
+      "primary_hint": false,
+      "excerpt": "Collision: Comet Shoemaker Levy 9 ESA"
+    }
+  ]
+}

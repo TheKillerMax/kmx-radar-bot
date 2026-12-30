@@ -1,0 +1,40 @@
+{
+  "event_id": "02-9250613fcd371de9",
+  "category": "TECH",
+  "risk": "low",
+  "canonical_title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says - La Nación",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "lanacion.com.ar",
+    "malaysia.news.yahoo.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says - La Nación",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWUNRT29IRFpHcUtFODhsZGdmejdTeGtfYUNKd09jN0tJRFJqM3dYMGRuOTVfZjM2MnVTSjVJd3hMdGxPZE0xY0ZYR3lsbENMdEdxVDkzN1loODBaTFhXRFJIdjVWWGRvWnhVSjM4aDJpczZ6NlBTLWxIbmNORUtVeDhMYjBKeTViZVBCX19nbUxPRVNaZEp6NkxjS0VTWnFzSHN0ZHBnWDZ0ZEdPVEE?oc=5",
+      "domain": "lanacion.com.ar",
+      "publisher": "La Nación",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 30 Dec 2026 08:01:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says La Nación"
+    },
+    {
+      "title": "Google says hacker stole code behind two of its Gemini AI models - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT3ppWnZOa0J3b19CS3U5V25pNzZRNDRkR0lqSFlFSklac2RPTWFWUWFOdWhINTFyWUd2bVZ4OVlaUkJrMjcxM0FlYmFvVnVIdjd3cmxUZkY4R3JmYVlJX09ET1lRUXc0UTFzMkwzWDBvT0RHNGU5OHk4NkVGOHhjMUtR?oc=5",
+      "domain": "malaysia.news.yahoo.com",
+      "publisher": "Yahoo",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 30 Dec 2026 07:38:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Google says hacker stole code behind two of its Gemini AI models Yahoo"
+    }
+  ]
+}
