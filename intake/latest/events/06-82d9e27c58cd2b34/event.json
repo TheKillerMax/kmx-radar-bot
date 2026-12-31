@@ -1,0 +1,40 @@
+{
+  "event_id": "06-82d9e27c58cd2b34",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "¡Esa mano! Protagonizan Perry y Trudeau momento muuuy íntimo - El Diario de Chihuahua",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "eldiariodechihuahua.mx",
+    "elnorte.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "¡Esa mano! Protagonizan Perry y Trudeau momento muuuy íntimo - El Norte",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZHVOdGMtUHMtX29Xb2kwc2h4QUh5NFpqNjgxZ3B4ZDQwM1oxaENNR3Ztam9mdlJTaFlLR0lFWTBxcElzRWxxNExCVUdDMGdlX2hHTHVpYUVabkpVV1A1am1YNkU0cC0zd0R1R0lRT3pYazh4amV5S29SM19uUnhnaVFkMnpick15bkhWQTk5cW1WTXZsaFBN?oc=5",
+      "domain": "elnorte.com",
+      "publisher": "El Norte",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 31 Dec 2026 17:28:05 GMT",
+      "primary_hint": false,
+      "excerpt": "¡Esa mano! Protagonizan Perry y Trudeau momento muuuy íntimo El Norte"
+    },
+    {
+      "title": "¡Esa mano! Protagonizan Perry y Trudeau momento muuuy íntimo - El Diario de Chihuahua",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNFk3VmZrUl9uZE9URWQxNWZKbDZfMnNNcm5La3l1QVZReF92M1NnSHFNTkVWQWt4Z0tsbWc1QkRoT0tmcnVTSjBzLTBDOTJ2NVpscGRSSWRRMHJScjMtZGxZMG9fSEI5aUVrSDdBUjBITkFZRFhnRTI4WHhhX3VMVDZWb05VZ0xKc19TcTNVNXkzOC1TdEJtNWx1MzlaNzMybThBc3lXeU9lSy10Tnh6RnhIYWRRd0M2bDhfZG0wdUtQLVhlaUxFY0V30gHPAUFVX3lxTE5qZU5qcGdEZnhDZmxZY2Q1SjYxWkRWQUNISE5JUkZTR0lnc3VuVjJOaGp2UTFCNUhGdUhBR01CNnBNWlRDekJMemh4aW0tUmFfWUpVcDJ5alJXdHVUb1ZCa0RlRXBESlRqbm5ENjg2dk54S1M0ckNXV1IwdllqeEUyWW5nX3NURldmOS1XZzBhdnVwUi16NkxuZkVTUlVRNW9jQWVQc3JMT0YzTUdqeHBJUldLQTRraDctNEExd2s5VGRwRXRPMkZsR2hod2c2TQ?oc=5",
+      "domain": "eldiariodechihuahua.mx",
+      "publisher": "El Diario de Chihuahua",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 31 Dec 2026 18:45:00 GMT",
+      "primary_hint": false,
+      "excerpt": "¡Esa mano! Protagonizan Perry y Trudeau momento muuuy íntimo El Diario de Chihuahua"
+    }
+  ]
+}

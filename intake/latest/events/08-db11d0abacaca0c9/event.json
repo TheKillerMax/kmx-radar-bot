@@ -1,0 +1,28 @@
+{
+  "event_id": "08-db11d0abacaca0c9",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Artemis II launch - ESA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "esa.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Artemis II launch - ESA",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FamdNV3FTRkx5VE0xLXBHNF9QWEc2V3NPUGNSb1I4a1ctX1E5d1BrX0VMMHJzLWFsZXpsY1NLdllqazJJcVZSOGdUUDhDa1MyTDlpZGdicWl4RGh0ZjhwdXVHTmpwcHM?oc=5",
+      "domain": "esa.int",
+      "publisher": "ESA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 31 Dec 2026 17:01:32 GMT",
+      "primary_hint": false,
+      "excerpt": "Artemis II launch ESA"
+    }
+  ]
+}
