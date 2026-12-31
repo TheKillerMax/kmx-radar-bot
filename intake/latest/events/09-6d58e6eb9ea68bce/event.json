@@ -1,0 +1,28 @@
+{
+  "event_id": "09-6d58e6eb9ea68bce",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Let’s Smile - ESA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "esa.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Let’s Smile - ESA",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BVk1yTklSLWpaVGN4bk9sMW5lTG9TYXQ0elVNWjJRQjZXelpCX0JTMEIwbzBCa1JGa2ZFVXVYVWx2dU1kdXRtYm5mVFBOODhMUGJJTmxXekR6a0hHVzl3VQ?oc=5",
+      "domain": "esa.int",
+      "publisher": "ESA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 30 Dec 2026 11:17:29 GMT",
+      "primary_hint": false,
+      "excerpt": "Let’s Smile ESA"
+    }
+  ]
+}

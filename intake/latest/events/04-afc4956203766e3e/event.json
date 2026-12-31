@@ -1,0 +1,28 @@
+{
+  "event_id": "04-afc4956203766e3e",
+  "category": "ECONOMÍA",
+  "risk": "medium",
+  "canonical_title": "efit-detail-public-private-titles - BCRA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "bcra.gob.ar"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "efit-detail-public-private-titles - BCRA",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ3N1UVVnbDVXbG56UVQ1dWtMd3RPazZBb3haU3hnaENzM2dnRWVMM0hPLXQwYWJJUlE2ZzBUaEFXU2hkbTJ0UHZBXzFKQXZneHExeTBJdFJubVZXcERLQmIwN0oyeXI5Um1DYTgtM0JWQXFEdGtwNEtHSnFsaF80cVFoQk05SU9YR3pNT3o0ZWhkSW9IdlZ6VGRIUWhBOGtKS0I4?oc=5",
+      "domain": "bcra.gob.ar",
+      "publisher": "BCRA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 31 Dec 2026 02:33:58 GMT",
+      "primary_hint": false,
+      "excerpt": "efit-detail-public-private-titles BCRA"
+    }
+  ]
+}

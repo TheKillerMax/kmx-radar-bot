@@ -1,0 +1,28 @@
+{
+  "event_id": "05-94c4d53a6954fce7",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Cassini movie shows blazing trails in Saturn’s F-ring - ESA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "esa.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Cassini movie shows blazing trails in Saturn’s F-ring - ESA",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdk9qaWhtSlktZnV4WkNTSnBkRmZBUTFlSVA5bjFWcWZ5VG91MnhKckszWWN4UDBmZmhHVy1QN2JLRFNBNmtpY1R1Y1JyNkRzYVkxX2oxa3pUcXBYMnh4Tm1iUUw4RXRIU3FmSmtlTWVtM0N2ZWgwbWdwMDRrS1ZXeWkzdmtuZ0tJb2Q3YTJjbHVIWVMxdEpnUjB4QWVpWWJ1NkNJdURHWjRJeG1oeHhwZkp4dnFiUGY4T1hGdjFEa3kySnlYTW5va3A3VQ?oc=5",
+      "domain": "esa.int",
+      "publisher": "ESA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 31 Dec 2026 00:16:16 GMT",
+      "primary_hint": false,
+      "excerpt": "Cassini movie shows blazing trails in Saturn’s F-ring ESA"
+    }
+  ]
+}
