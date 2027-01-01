@@ -1,0 +1,51 @@
+{
+  "event_id": "02-99df52e1f3eb6236",
+  "category": "TECH",
+  "risk": "low",
+  "canonical_title": "Duro comienzo de año para los palestinos en Gaza con al menos 18 muertos en ataques israelíes - The Morning Call",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.405,
+  "primary_source_present": false,
+  "independent_domains": [
+    "chicagotribune.com",
+    "mcall.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 3,
+  "rank_signal": 0.485,
+  "sources": [
+    {
+      "title": "Duro comienzo de año para los palestinos en Gaza con al menos 18 muertos en ataques israelíes - The Morning Call",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVEkwVDZfVDBwZ21aWGtnUjAxQV8xSU1wUWhMWFpvd2RfUTZGSkxXNDROcmJDWi1SMEpjV0t5LTlQdGFYYlliMXF1eXl1ZEE3NnJ2bmVIVFk0VGs5TjdnYlBiMGs3SXR4XzNvcnZ0dzJzczVLWkp4dWxhRFhMUm9JNm9nUVhNTmZGazNfZXdUZ0ZFWlpxNmNJVWN3Nkp1bktUekVtS2o4aHZZeEZCMjZVX1ZKaE9LQVVrYU80VTB4WGM1amc?oc=5",
+      "domain": "mcall.com",
+      "publisher": "The Morning Call",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 01 Jan 2027 16:53:46 GMT",
+      "primary_hint": false,
+      "excerpt": "Duro comienzo de año para los palestinos en Gaza con al menos 18 muertos en ataques israelíes The Morning Call"
+    },
+    {
+      "title": "Duro comienzo de año para los palestinos en Gaza con al menos 14 muertos en ataques israelíes - Chicago Tribune",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOazVJSkhPczkzT3ZIY3EyRnhnUTk3aVlVT2k4YzNocS0xSHZwODJMcGFxOXRDM1Q1LTBaSENSczZmU3lmRy1pcWRzWTdINFg0Z2VoTTRQTTRDYTNic3lENmhaV1FwY2I4azJIMDlxdzhuektWTC01M213YmVkY3pVcGhTSUxYV1lwMDJ6el9HVDNxYy1qdjY2UjEzaVlQSk5xdTZKS3RZbmxlQ25lVjl5TmJib05MMU1pSVNPUDFhS0pvSHh5dVpNZHBnNnRSY2M?oc=5",
+      "domain": "chicagotribune.com",
+      "publisher": "Chicago Tribune",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 01 Jan 2027 10:47:38 GMT",
+      "primary_hint": false,
+      "excerpt": "Duro comienzo de año para los palestinos en Gaza con al menos 14 muertos en ataques israelíes Chicago Tribune"
+    },
+    {
+      "title": "Ataques israelíes matan a 14 palestinos y otras noticias de Oriente Medio - Chicago Tribune",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVTJ2WHJudk0yaXNuSGVVTHdOOHNNd09ObTY4aTdURjFVOF9qWjZaZDZHMTFOaFVNbUl4YW56eERoMXVhZllGb1k4bDE0aDJDbHhYQ2dPVzFJeExjc1ZDempJSE1uS3Y1T2NoMnZiY19jRnI0VWt2MUI1SjlJNVFabU0xZEZ1UlNoUF9SSUswUUVfbXducFg0TkZraFdvWGtxZDI5VnRuOUEwbzQ4ek91d2xFOXVGUQ?oc=5",
+      "domain": "chicagotribune.com",
+      "publisher": "Chicago Tribune",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 01 Jan 2027 09:45:10 GMT",
+      "primary_hint": false,
+      "excerpt": "Ataques israelíes matan a 14 palestinos y otras noticias de Oriente Medio Chicago Tribune"
+    }
+  ]
+}

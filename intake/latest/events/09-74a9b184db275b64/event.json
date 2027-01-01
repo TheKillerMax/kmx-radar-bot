@@ -1,0 +1,28 @@
+{
+  "event_id": "09-74a9b184db275b64",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "How GIOVE’s signals show way for Galileo - ESA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "esa.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "How GIOVE’s signals show way for Galileo - ESA",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9UZUoySmhMVHhmSDdSaVcyY0l6d0JCeUFBemQyNkhSVlZ5YWVhZkpTak14NDhuYkc5TmdQczBxTnRQZ2pEUnlnMDg0UmJtVkg3SWZRd25yY1dNMl9ZSk9aMTVpNVA5T0UyZThkVXJKOXJMTzhKdzk4Y05yU1k?oc=5",
+      "domain": "esa.int",
+      "publisher": "ESA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 01 Jan 2027 06:05:17 GMT",
+      "primary_hint": false,
+      "excerpt": "How GIOVE’s signals show way for Galileo ESA"
+    }
+  ]
+}

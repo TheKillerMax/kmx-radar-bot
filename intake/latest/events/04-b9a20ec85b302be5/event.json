@@ -1,0 +1,40 @@
+{
+  "event_id": "04-b9a20ec85b302be5",
+  "category": "TECH",
+  "risk": "low",
+  "canonical_title": "La tormenta Éric azota Francia y complica desplazamientos festivos con viento, lluvia y nieve - The Morning Call",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "chicagotribune.com",
+    "mcall.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "La tormenta Éric azota Francia y complica desplazamientos festivos con viento, lluvia y nieve - The Morning Call",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWHNIR09ud2cwcWVKcEJvUjFEWFYxVGNHLXUxbDhIcEtac2s4cmQ3MDlrN0VKeVhXTmo4WXEtLTJFd2U1clh4djRiU0I4dUtPdF9yUVZkOUx1QjRwS01hTzIxTnNYelo1Tm9wSlpVTUNrYnA5cGgxeHhFQ0t3b2xLYjNqcWNsNlpqMnc5eHd2WGZKS3ZFSXVnalA5akJONldZX2tHdWtTRDJSdTFuQWVjc1Uxdzl0Mk01VjE5Z2JseWVfTDg?oc=5",
+      "domain": "mcall.com",
+      "publisher": "The Morning Call",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 01 Jan 2027 13:32:46 GMT",
+      "primary_hint": false,
+      "excerpt": "La tormenta Éric azota Francia y complica desplazamientos festivos con viento, lluvia y nieve The Morning Call"
+    },
+    {
+      "title": "Tormenta Éric azota Francia y complica desplazamientos festivos con viento, lluvia y nieve - Chicago Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNklnRFpuazNPbXQ0U3JrNnFBWkRqR0dJWDFCYkxBa3Bsd1lvcndldGlyanhlU3hEb2pzS2MybGE2aGZKMDV6VG1WVVBqejRnQ3dva2xBbkJ6YS1HdFdFM3VQOUVpY21KYmI3OW50cUFEMTYyVzNyZHRNYzRNTWtUUm1TWndFTm01TWthVlFGZjgweE50ekJSandYc0J1YlJQTnJKakNlVEoxZ19pWjUyb3lPR0dPU0hZT0FydF9zWV9YWXZaRnJRcDAwRQ?oc=5",
+      "domain": "chicagotribune.com",
+      "publisher": "Chicago Tribune",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 01 Jan 2027 11:35:31 GMT",
+      "primary_hint": false,
+      "excerpt": "Tormenta Éric azota Francia y complica desplazamientos festivos con viento, lluvia y nieve Chicago Tribune"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "event_id": "07-0426861270b76610",
+  "category": "ECONOMÍA",
+  "risk": "medium",
+  "canonical_title": "Financial Statements - BCRA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "bcra.gob.ar"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Financial Statements - BCRA",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQW5NXzJGakVUbVBqazVvc25IYXpXRTIwb1hRQTBVREhqSnppWEg1c3cxeTJ6Z3hsVHNQYUxyWjBBVmJSOXVfUzZocW1ZejNwT1QtbVoyUFdlZEhDTVNTM3BNdWFCQkRabGdvNm41bE9LWG9KbjZoZFUyQ3NDaG16RUFmS2VEQXlNRktiNkRabnh2NHgwZGtMVG5KN2J0aDlBNUM0SmliSFZWVnQ1MGp5MlcxLWtlUDhJS21kNWNB?oc=5",
+      "domain": "bcra.gob.ar",
+      "publisher": "BCRA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 01 Jan 2027 12:31:15 GMT",
+      "primary_hint": false,
+      "excerpt": "Financial Statements BCRA"
+    }
+  ]
+}

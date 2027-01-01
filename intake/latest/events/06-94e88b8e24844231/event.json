@@ -1,0 +1,28 @@
+{
+  "event_id": "06-94e88b8e24844231",
+  "category": "ECONOMÍA",
+  "risk": "medium",
+  "canonical_title": "efit-assistance-linked - BCRA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "bcra.gob.ar"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "efit-assistance-linked - BCRA",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWERfLUU4RjZqRkh2U0c5YlAzcDhkLU9VUUNkZnVndlQ5blQxa20yWmlpNF9raUNydWV4NUJKV3ZwWmlZTWh4UGFDX1lYajZLV1gzM1JLS0tjOGszVG5CLXVNbHhHdGZkUW9YZVBXVnZIX28zTGd4TnlxdFRYTkE4VUttb3dMMXB5a3FkNDMwTjVOdzNK?oc=5",
+      "domain": "bcra.gob.ar",
+      "publisher": "BCRA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 01 Jan 2027 12:17:35 GMT",
+      "primary_hint": false,
+      "excerpt": "efit-assistance-linked BCRA"
+    }
+  ]
+}
