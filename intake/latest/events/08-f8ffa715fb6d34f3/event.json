@@ -1,0 +1,28 @@
+{
+  "event_id": "08-f8ffa715fb6d34f3",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Prometheus to power future launchers - ESA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "esa.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Prometheus to power future launchers - ESA",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaGJYeGlnU2tPRVROMkFkYjdWMGI1YzRjVW8wTEVnY1F0TmRvMlgtNlNwOHM2b2xwS2tTT1R0UVZRV2xUQ2swaVd1VWYzb2J1UDlBbHFMWWhjZnZsQ0ZvSGpabS1DbXNGamczWm90RDBFTFU4cFl5ZkxLa09QeGdsbkFpY29EZFJ0c01XeThXVlE1TS1DTFZpSXV5X1JLanRHbTg3cGJtb0NqT2ZSSFc0NA?oc=5",
+      "domain": "esa.int",
+      "publisher": "ESA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 31 Dec 2026 20:48:31 GMT",
+      "primary_hint": false,
+      "excerpt": "Prometheus to power future launchers ESA"
+    }
+  ]
+}

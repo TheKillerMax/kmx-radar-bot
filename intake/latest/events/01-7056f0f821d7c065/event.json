@@ -4,15 +4,16 @@
   "risk": "high",
   "canonical_title": "Alcalde Eder designa a Álvaro José Pretel como nuevo secretario de Seguridad y Justicia de Cali - Alcaldía de Santiago de Cali",
   "intake_status": "EN DESARROLLO",
-  "verification_signal": 0.6,
+  "verification_signal": 0.715,
   "primary_source_present": true,
   "independent_domains": [
     "cali.gov.co",
-    "cwmas.com.co"
+    "cwmas.com.co",
+    "elpais.com.co"
   ],
   "high_trust_domains": [],
-  "article_count": 2,
-  "rank_signal": 0.77,
+  "article_count": 3,
+  "rank_signal": 0.92,
   "sources": [
     {
       "title": "Alcalde Eder designa a Álvaro José Pretel como nuevo secretario de Seguridad y Justicia de Cali - Alcaldía de Santiago de Cali",
@@ -26,15 +27,26 @@
       "excerpt": "Alcalde Eder designa a Álvaro José Pretel como nuevo secretario de Seguridad y Justicia de Cali Alcaldía de Santiago de Cali"
     },
     {
-      "title": "Álvaro José Pretel es el nuevo secretario de Seguridad de Cali - CW+",
+      "title": "Álvaro José Pretel es el nuevo secretario de Seguridad de Cali - CW+ Noticias",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRTJLek5oRzQ3aVRLbkpzampheGJTWjdmMHctb2xaVnhiR0VqU0JhUGpjdGk4WmsyVWdEbTZsX3hPb1ljUFQ2VVhBVzFaQk96ZENZcVdjRmduUXJZSFZ1akVsRTBMakpHcEtpV3dvU0lBenJra3RUdnpsNkRWRWRSdWo1R0dzY0tMT1pISUg4T2hHdFl5?oc=5",
       "domain": "cwmas.com.co",
-      "publisher": "CW+",
+      "publisher": "CW+ Noticias",
       "language": "es",
       "source_country": "",
       "seen_at": "Thu, 31 Dec 2026 20:12:28 GMT",
       "primary_hint": false,
-      "excerpt": "Álvaro José Pretel es el nuevo secretario de Seguridad de Cali CW+"
+      "excerpt": "Álvaro José Pretel es el nuevo secretario de Seguridad de Cali CW+ Noticias"
+    },
+    {
+      "title": "Cali tiene nuevo secretario de Seguridad y Justicia: Álvaro José Pretel fue designado por el alcalde Eder - El País",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOHY1cFdOZVRzLUtEYmRGbEdHRzRBdUotX0JZWnh5T3AxWFQ4eUZ1TTNnSkkwekM3X3kzNVVua01tMUV5MDNrMDBDSzZvNHd3dWwzRWM0dmRZX0pCTmhuVWI1X08zUldIMkJNQjdkTzdyaklpZFlVTURXZGZrSVRzRF9nNzA3OWZqWHBkNmNsUFk3cGp6LTZFUjNqZDIwTk1HMlVfYzdSdlhRQXJxMlNLc1NBdUlmQUxZSjlrZE1PNHkwdXhrOU9VYl8yUC02MUxJVFhpR1NqbjlGU1B2VFHSAeMBQVVfeXFMUGF0WmNyWldSNmdQblRLc0lrNkxDV0labkszS0ZBNW0zOGQ0X3Boa1V0WVlrekh3MGYzM1ktQ3F2RU0yazVoRXBLYnZxV0luMVVNeVZVM1pfaDBLZGthZWtKOGpiTm9zQmZOUXZZU1BjSzQweUZZbzA5RGpuSmVMLTlfZ1FSbkRWMXR2V3BEb3M2Q25rTlNyZDJBd09EeFZJdUdKaXFHZE5oSzJQVnBpWHJNczRqc2NzQXZTUW9vNXFtdElJTkJGNkdYMXVtbWhoTDlBVHhxd056YmI5RWoxM2xXdzg?oc=5",
+      "domain": "elpais.com.co",
+      "publisher": "El País",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Thu, 31 Dec 2026 16:49:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Cali tiene nuevo secretario de Seguridad y Justicia: Álvaro José Pretel fue designado por el alcalde Eder El País"
     }
   ]
 }

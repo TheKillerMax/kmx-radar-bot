@@ -1,0 +1,28 @@
+{
+  "event_id": "04-9a080858f831f436",
+  "category": "MUNDO",
+  "risk": "high",
+  "canonical_title": "Appropriators Press Lutnick on His Department’s Role in Facilitating Scheme to Use $300 Million TikTok Settlement to Fund Trump’s Vanity Projects - Merkley (.gov)",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "merkley.senate.gov"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Appropriators Press Lutnick on His Department’s Role in Facilitating Scheme to Use $300 Million TikTok Settlement to Fund Trump’s Vanity Projects - Merkley (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOdzhvdTBDTFFYUnRFa19wWXN4cmJvcDlOaU05Yi04NDQ5eTBrOFB1UG1aZTBCNy1qazQ1SmhLTzhRV1NoTzJ2M1BhWF9UZVpReDZ0MHhjdmFvU2FHQWMwQ3ktcW1WM3IxTUpKV0FfSFN3bU9DeHhqTTFlZ0M4VGpkeXFVMzNWaWoyWnc0RXkyc0dzQW11UjZVTk5mOW83TFZsX1dNbHRsOWg1NVlheHQ5UTdYRWFQbHBkMFhLMjJabnJMMmdjbEREeERRMW8yMkNIWWR4U2RWdTRkWm9EcFh4SDMtVVJqXzJXVF8yUXAtVFpMYklPN3hNRHJrS3ZUVGRhM3RsQ2F5TzU?oc=5",
+      "domain": "merkley.senate.gov",
+      "publisher": "Merkley (.gov)",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 01 Jan 2027 05:46:53 GMT",
+      "primary_hint": false,
+      "excerpt": "Appropriators Press Lutnick on His Department’s Role in Facilitating Scheme to Use $300 Million TikTok Settlement to Fund Trump’s Vanity Projects Merkley (.gov)"
+    }
+  ]
+}

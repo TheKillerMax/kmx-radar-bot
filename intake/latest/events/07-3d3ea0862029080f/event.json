@@ -1,0 +1,28 @@
+{
+  "event_id": "07-3d3ea0862029080f",
+  "category": "ECONOMÍA",
+  "risk": "medium",
+  "canonical_title": "EFIT-Balances-Foreign-Currency - BCRA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "bcra.gob.ar"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "EFIT-Balances-Foreign-Currency - BCRA",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZDVyaFhpREc1NjBrVFhJRWNIV2F1ZzhBZGdLU1Y0Nm1HaHI5elozNFAtQ3JMWXE5Ykk5VG9jWFNnMnlyUENmTUtyOGt5ak81XzFLZzluNHF6bVpvVWRoR0o4ZHdDeWJsdF93eVFNczhub2YyVWVmbnhrTkZITWFYN3dBaTNPUUlxNXQwQ2VTU0hjc0o2RlRSbUktMkpxUE5m?oc=5",
+      "domain": "bcra.gob.ar",
+      "publisher": "BCRA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 01 Jan 2027 07:05:20 GMT",
+      "primary_hint": false,
+      "excerpt": "EFIT-Balances-Foreign-Currency BCRA"
+    }
+  ]
+}
