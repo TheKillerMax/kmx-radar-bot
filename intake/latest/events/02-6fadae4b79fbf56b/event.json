@@ -1,0 +1,40 @@
+{
+  "event_id": "02-6fadae4b79fbf56b",
+  "category": "SALUD",
+  "risk": "high",
+  "canonical_title": "Reino Unido prohíbe la venta de tabaco a quienes nacieron a partir del 1 de enero de 2009 - El Diario Ecuador",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "eldiario.ec",
+    "panoramaecuador.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "Reino Unido prohíbe la venta de tabaco a quienes nacieron a partir del 1 de enero de 2009 - El Diario Ecuador",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOY1BIVlZmcVo4WF8xdjBzNkRHb09QeTZ1YWs1NVVhbnZVMXE5RHRLV3Nmd3ZORk8zdTc1YUpKX2M1dWcyZURXUlN1Z1ZZb1d0QjE2UklWaGhHQ1YyN1VTdVpaS2tNS0hQNDE2UE1mUnNDSmtpT0NkVE9ob2RUUFJteURYWWpaelFHSHV2UDJZWkZYTjZTdkV2T3dFeE5qQ1VXNWJpc3V0azkxRm9vcjRrbzhBLWt4WFZSYk1WVmxuX092Y0ZKOWhaZw?oc=5",
+      "domain": "eldiario.ec",
+      "publisher": "El Diario Ecuador",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 02 Jan 2027 00:03:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Reino Unido prohíbe la venta de tabaco a quienes nacieron a partir del 1 de enero de 2009 El Diario Ecuador"
+    },
+    {
+      "title": "Reino Unido prohíbe de por vida el tabaco a nacidos desde 2009 - Panorama Ecuador",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQnR0VExiWVNRZkh3dDduY3dOaXBaX0Z6SUxocGZVZTBDcXhmN3NwUDZUNk93ZXcyUkFQQjZ2aW9tSTNtSXNPang4dHFYbUpDb0xDVE0zUDNuZlZoSE5sWnJVWjdWZDA2ZGhfQ3pSeTFzcWttdTJxLVUxWmZ5QTNTRjY1UjBLa1lXNkpUV2p2czlBLTh2Z0dmaTFjNUhkcTNGUDZzRWxqMHo3WFlRS2c?oc=5",
+      "domain": "panoramaecuador.com",
+      "publisher": "Panorama Ecuador",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 02 Jan 2027 01:26:35 GMT",
+      "primary_hint": false,
+      "excerpt": "Reino Unido prohíbe de por vida el tabaco a nacidos desde 2009 Panorama Ecuador"
+    }
+  ]
+}

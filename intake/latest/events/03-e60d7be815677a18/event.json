@@ -1,0 +1,28 @@
+{
+  "event_id": "03-e60d7be815677a18",
+  "category": "MUNDO",
+  "risk": "high",
+  "canonical_title": "Statement by President Costa and President von der Leyen on the situation in the Middle East - Council, European Union",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "consilium.europa.eu"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Statement by President Costa and President von der Leyen on the situation in the Middle East - Council, European Union",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdXV1UHZzNnBNV1Yxb3V4RVg2bHBUWDdjdFM5aHRzZGVNZ1BmUDg1OXZCTXBIM1NyTF92Zm9kekEyamc4MFowSFVSdGZGdHZkUThEVUQ2ZGZQUVJYREtTVXVNa1pMV01CejUwdVpHOWFnT25BWUFoR0hDaGJHak5JRGJVdW1yYkthT0wzNXpTYmROOTRpZ1AyNC1sZzVfTnZIeHBzVjFtOGloSkF0U0VweDRmcjBObndmZUJGVkJxY2JBMDZxbXRQbzNaMi11TzJsS1F5SGlqWlJFTUFUaTFBVVlSdWNMSEhvOXRaajh5ZGQ4UQ?oc=5",
+      "domain": "consilium.europa.eu",
+      "publisher": "Council, European Union",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 02 Jan 2027 10:05:46 GMT",
+      "primary_hint": false,
+      "excerpt": "Statement by President Costa and President von der Leyen on the situation in the Middle East Council, European Union"
+    }
+  ]
+}

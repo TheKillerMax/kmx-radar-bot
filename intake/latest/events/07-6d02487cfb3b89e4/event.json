@@ -1,0 +1,28 @@
+{
+  "event_id": "07-6d02487cfb3b89e4",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "La nave rusa soyuz - ESA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "esa.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "La nave rusa soyuz - ESA",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92UkJrSXZBYW13eHhfQ1JlUHcwY29JOTl0TXMtTEJPaTFtZDFSZ0ExYURpZWJMR2JEVktJMDJBRjBVUFBtZUVlT01wRWpMaFRCQUZIMjRRbnR4aG1wVlNr?oc=5",
+      "domain": "esa.int",
+      "publisher": "ESA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 01 Jan 2027 23:23:51 GMT",
+      "primary_hint": false,
+      "excerpt": "La nave rusa soyuz ESA"
+    }
+  ]
+}

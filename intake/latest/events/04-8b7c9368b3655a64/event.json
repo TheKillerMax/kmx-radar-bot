@@ -1,0 +1,28 @@
+{
+  "event_id": "04-8b7c9368b3655a64",
+  "category": "MUNDO",
+  "risk": "high",
+  "canonical_title": "Bomberos atienden incendio forestal en Soacha: capa de humo alcanza sectores de Bogotá - Bogota.gov.co",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "bogota.gov.co"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Bomberos atienden incendio forestal en Soacha: capa de humo alcanza sectores de Bogotá - Bogota.gov.co",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaFo1dmk0NTFmZXc1RWhxZUI0cVRNSjE5RmxVbVVySHY4NUlSdy1EZ3dobXl6aFpKMjYxcnV5QnVEM3p6MWV6M1RVZXVEa09fTEVWR29uR2dJYjNpMDJScElqaEN5UTdyOFpjQ1ByYVJfdElLUW15NEUwWGtHd21jR0lOSUdLYmFBTGpQWXg0MFBmR1RYYWExNDZVMFV2MExpUnhmcGJ1cFdhRUNRdmdNQUFMU1BEZw?oc=5",
+      "domain": "bogota.gov.co",
+      "publisher": "Bogota.gov.co",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 02 Jan 2027 00:18:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Bomberos atienden incendio forestal en Soacha: capa de humo alcanza sectores de Bogotá Bogota.gov.co"
+    }
+  ]
+}

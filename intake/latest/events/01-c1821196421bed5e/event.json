@@ -1,0 +1,40 @@
+{
+  "event_id": "01-c1821196421bed5e",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "La mano de Nate Bittle dice \"saca esa bola de aquí\" y estampa un tapón rotundo - ESPN Deportes",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.38,
+  "primary_source_present": false,
+  "independent_domains": [
+    "espn.com.ar",
+    "espndeportes.espn.com"
+  ],
+  "high_trust_domains": [],
+  "article_count": 2,
+  "rank_signal": 0.45,
+  "sources": [
+    {
+      "title": "La mano de Nate Bittle dice \"saca esa bola de aquí\" y estampa un tapón rotundo - ESPN Deportes",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWWdKZXcwcXozR0VvYnNHOGd2YXRHX0JCM0dHUVVfMVpqQnNOYW9uQlY5UndxWmswQXhaaXNCcGMxbHpZNzFEb0hCMGtsbTNDMVVUUGoyZy0wSS0zTUQ5cmNCaW9BNXAyUFJRMW1hQmI5emtQdExLcElfRWp0NG5WeGM5TzZabnpmN0t6eWNFMG5lems4OS1UdWxOOXNhX2hsY0xsX2JzUkVKVVdMS3NFcmZuNmg0alg2LTJXdWtjZW9MRVRhQzFxMFFycw?oc=5",
+      "domain": "espndeportes.espn.com",
+      "publisher": "ESPN Deportes",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 02 Jan 2027 02:46:05 GMT",
+      "primary_hint": false,
+      "excerpt": "La mano de Nate Bittle dice \"saca esa bola de aquí\" y estampa un tapón rotundo ESPN Deportes"
+    },
+    {
+      "title": "La mano de Nate Bittle dice \"saca esa bola de aquí\" y estampa un tapón rotundo - ESPN Argentina",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd1k5ZTV0TW5NU0FrSGdDakJoQmxVMzVRd3dLaVBpN3VVRUxWR0k0VmpjbEdDTlZoTFk0ZVY3SjNPUFVPYmNxM0h1cGNueDE5S0R4ZUxGYlJqaXpmd2JpUVFCV29JeWZOVmZfQU5ENEtLT192Y3YxSHZwVFVrVEV0RFpWcFBldzVJTHZkcjBPekhzUVZxY01OX2ZNVUtwZXluRzZZWXFQazRmU1JoOWUwSk5rX1FUZjM4Umgxdm5VV0ZJS2c?oc=5",
+      "domain": "espn.com.ar",
+      "publisher": "ESPN Argentina",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Sat, 02 Jan 2027 02:46:05 GMT",
+      "primary_hint": false,
+      "excerpt": "La mano de Nate Bittle dice \"saca esa bola de aquí\" y estampa un tapón rotundo ESPN Argentina"
+    }
+  ]
+}

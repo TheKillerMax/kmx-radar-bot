@@ -1,0 +1,28 @@
+{
+  "event_id": "08-2e9979115df18e99",
+  "category": "CIENCIA",
+  "risk": "low",
+  "canonical_title": "Solar Orbiter animations - ESA",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.305,
+  "primary_source_present": true,
+  "independent_domains": [
+    "esa.int"
+  ],
+  "high_trust_domains": [],
+  "article_count": 1,
+  "rank_signal": 0.44,
+  "sources": [
+    {
+      "title": "Solar Orbiter animations - ESA",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BTDFOVUNlNlkwZ1o1bWVhUzY2X3dDTGhJcEFRalR4cC1OeTlhX2plczR1TUtuaGlqNFdhbnhnaVEtcVE4NDNRTGVGbG1mR0FaaWpLQjlRWlY1NG1Ic1l6NWF5S3B6aHVGZloycnVHaHVZUQ?oc=5",
+      "domain": "esa.int",
+      "publisher": "ESA",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Fri, 01 Jan 2027 19:26:43 GMT",
+      "primary_hint": false,
+      "excerpt": "Solar Orbiter animations ESA"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "event_id": "11-69389b0dd61d5c6a",
+  "category": "MUNDO",
+  "risk": "medium",
+  "canonical_title": "Mientras Rubio asume un papel protagonista en las iniciativas sobre Cuba, la ausencia de Vance llama la atención - CNN en Español",
+  "intake_status": "SIN CONFIRMAR",
+  "verification_signal": 0.145,
+  "primary_source_present": false,
+  "independent_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "high_trust_domains": [
+    "cnnespanol.cnn.com"
+  ],
+  "article_count": 1,
+  "rank_signal": 0.23,
+  "sources": [
+    {
+      "title": "Mientras Rubio asume un papel protagonista en las iniciativas sobre Cuba, la ausencia de Vance llama la atención - CNN en Español",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOUhRRW1NNHdxbjZndi1tTlVEZE1FMkRaREVwd0FjOS1PUE1ydDJ0MERkMHVRUzdUckNQQ0YwLUxjRWRGSVZIckl5d0w2a1ZXaGloUXF6NXJsRnZzaDRZaC1OdVdQT0tidUJLUTcyX0RwUmpaZUdwN1RYem4yTFJ0eHpQUkdyMGc?oc=5",
+      "domain": "cnnespanol.cnn.com",
+      "publisher": "CNN en Español",
+      "language": "es",
+      "source_country": "",
+      "seen_at": "Wed, 30 Dec 2026 02:03:00 GMT",
+      "primary_hint": false,
+      "excerpt": "Mientras Rubio asume un papel protagonista en las iniciativas sobre Cuba, la ausencia de Vance llama la atención CNN en Español Del «No quiero hablar de eso ahora» al «No, en absoluto»: Trump responde sobre JD Vance, ausente durante... CiberCuba Vance no participó de manera significativa en los planes para atacar Cuba, según medios Yahoo 4 momentos impactantes del discurso de Trump sobre Cuba: ira y JD Vance ausente The Mirror US en Español Vance Se pierde la segunda gran rueda de prensa militar de Trump en un año tras los ataques de « Cuba », mientras que Rubio apoya a Trump Yahoo"
+    }
+  ]
+}
